@@ -163,7 +163,7 @@ spiceprefix=X
 }
 C {vgnd_loc.sym} 300 240 3 1 {name=l11 lab=VGND}
 C {devices/title.sym} -370 470 0 0 {name=l12 author="Sylvain Munaut <tnt@246tNt.com>"}
-C {devices/lab_pin.sym} 210 0 0 0 {name=pbulk1 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 210 -240 0 0 {name=pbulk2 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 210 360 0 0 {name=pbulk3 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 210 120 0 0 {name=pbulk4 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 210 -40 0 0 {name=pbulk1 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 210 -200 0 0 {name=pbulk2 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 210 320 0 0 {name=pbulk3 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 210 160 0 0 {name=pbulk4 sig_type=std_logic lab=VAPWR}

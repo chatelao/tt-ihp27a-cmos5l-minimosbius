@@ -1,7 +1,7 @@
 magic
 tech ihp-sg13cmos5l
 magscale 1 2
-timestamp 1796575822
+timestamp 1797233938
 << checkpaint >>
 rect -1438 64256 37438 64750
 rect -1438 63602 81252 64256
@@ -371,6 +371,10 @@ rect 33526 60220 33584 60229
 rect 33526 60180 33535 60220
 rect 33575 60180 33584 60220
 rect 33526 60171 33584 60180
+rect 1236 29126 1360 29136
+rect 1236 29086 1310 29126
+rect 1350 29086 1360 29126
+rect 1236 29026 1360 29086
 rect 3561 25720 3619 25729
 rect 3561 25680 3570 25720
 rect 3610 25680 3619 25720
@@ -1777,6 +1781,7 @@ rect 58819 42268 58859 42308
 rect 61819 42268 61859 42308
 rect 65419 42268 65459 42308
 rect 68419 42268 68459 42308
+rect 1310 29086 1350 29126
 rect 3570 25680 3610 25720
 rect 6570 25680 6610 25720
 rect 9570 25680 9610 25720
@@ -29365,23 +29370,23 @@ rect 20148 0 20748 200
 rect 25044 0 25644 200
 rect 29940 0 30540 200
 rect 34836 0 35436 200
-use diff_n  diff_n_0 /work/mag
+use diff_n  diff_n_0
 timestamp 1796574837
 transform 1 0 39800 0 1 41600
 box 40 10 9800 5148
-use diff_p  diff_p_0 /work/mag
+use diff_p  diff_p_0
 timestamp 1796574838
 transform 1 0 1400 0 1 50800
 box 40 10 14600 7600
-use mirror_n  mirror_n_0 /work/mag
+use mirror_n  mirror_n_0
 timestamp 1796574838
 transform 1 0 50400 0 1 41600
 box 40 10 11900 5148
-use mirror_p  mirror_p_0 /work/mag
+use mirror_p  mirror_p_0
 timestamp 1796574839
 transform 1 0 17000 0 1 50800
 box 160 10 20900 5600
-use mosbius_asw_3v3  mosbius_asw_3v3_0 /work/mag
+use mosbius_asw_3v3  mosbius_asw_3v3_0
 timestamp 1796574833
 transform 1 0 1400 0 1 3200
 box 230 10 2860 3530
@@ -30049,7 +30054,7 @@ use mosbius_asw_3v3  mosbius_asw_3v3_166
 timestamp 1796574833
 transform 1 0 31400 0 1 24800
 box 230 10 2860 3530
-use nmos_prog  nmos_prog_0 /work/mag
+use nmos_prog  nmos_prog_0
 timestamp 1796574836
 transform 1 0 1400 0 1 41600
 box 40 10 8900 5148
@@ -30057,11 +30062,11 @@ use nmos_prog  nmos_prog_1
 timestamp 1796574836
 transform 1 0 11000 0 1 41600
 box 40 10 8900 5148
-use ota_n  ota_n_0 /work/mag
+use ota_n  ota_n_0
 timestamp 1796574840
 transform 1 0 63000 0 1 41600
 box 40 10 12830 7300
-use pmos_prog  pmos_prog_0 /work/mag
+use pmos_prog  pmos_prog_0
 timestamp 1796574836
 transform 1 0 20600 0 1 41600
 box 160 10 8900 5600
@@ -30069,11 +30074,15 @@ use pmos_prog  pmos_prog_1
 timestamp 1796574836
 transform 1 0 30200 0 1 41600
 box 160 10 8900 5600
-use sg13cmos5l_inv_16  sg13cmos5l_inv_16_0 /work/mag
+use sg13cmos5l_antennanp  sg13cmos5l_antennanp_0
+timestamp 1796575009
+transform 1 0 1160 0 1 28800
+box 0 -56 288 834
+use sg13cmos5l_inv_16  sg13cmos5l_inv_16_0
 timestamp 1316812557
 transform 1 0 32691 0 1 60200
 box -48 -56 1872 834
-use sg13cmos5l_tielo  sg13cmos5l_tielo_0 /work/mag
+use sg13cmos5l_tielo  sg13cmos5l_tielo_0
 timestamp 982420480
 transform 1 0 2592 0 1 60200
 box -48 -56 432 834
@@ -30165,7 +30174,7 @@ use sg13cmos5l_tielo  sg13cmos5l_tielo_22
 timestamp 982420480
 transform 1 0 19488 0 1 60200
 box -48 -56 432 834
-use shift_reg_len6  shift_reg_len6_0 /work/mag
+use shift_reg_len6  shift_reg_len6_0
 timestamp 1796575010
 transform 1 0 52400 0 1 28800
 box 0 -56 2976 9396
@@ -30173,7 +30182,7 @@ use shift_reg_len6  shift_reg_len6_1
 timestamp 1796575010
 transform 1 0 55400 0 1 28800
 box 0 -56 2976 9396
-use shift_reg_len7  shift_reg_len7_0 /work/mag
+use shift_reg_len7  shift_reg_len7_0
 timestamp 1796575010
 transform 1 0 7400 0 1 28800
 box 0 -56 2976 9396
@@ -30205,7 +30214,7 @@ use shift_reg_len7  shift_reg_len7_7
 timestamp 1796575010
 transform 1 0 67400 0 1 28800
 box 0 -56 2976 9396
-use shift_reg_len8  shift_reg_len8_0 /work/mag
+use shift_reg_len8  shift_reg_len8_0
 timestamp 1796575009
 transform 1 0 1400 0 1 28800
 box 0 -56 2976 9396

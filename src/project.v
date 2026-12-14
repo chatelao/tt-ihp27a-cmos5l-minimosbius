@@ -9,7 +9,7 @@
 (* blackbox *)
 module tt_um_mosbius (
     input  wire       VGND,
-    input  wire       VDPWR,    // 1.8v power supply
+    input  wire       VDPWR,    // 1.2v power supply
     input  wire       VAPWR,    // 3.3v power supply
     input  wire [7:0] ui_in,    // Dedicated inputs
     output wire [7:0] uo_out,   // Dedicated outputs
