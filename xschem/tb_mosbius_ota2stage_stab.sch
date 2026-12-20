@@ -53,7 +53,7 @@ lab=vinp}
 N 660 -1010 740 -1010 {
 lab=g,g}
 N 660 -990 700 -990 {
-lab=GND}
+lab=g,v}
 N 150 380 150 400 {
 lab=GND}
 N 150 280 150 320 {
@@ -117,7 +117,7 @@ lab=g,g,v}
 N 140 -300 300 -300 {
 lab=v,v,v,v,v,v}
 N 140 -990 300 -990 {
-lab=v,v,g,g,g,g}
+lab=bus_b[6:1]}
 N 140 -970 300 -970 {
 lab=g,g,v}
 N 140 -950 300 -950 {
@@ -200,7 +200,7 @@ N 680 -0 680 20 {
 lab=vinp}
 N 1660 -700 1680 -700 {
 lab=GND}
-N 700 -1060 700 -640 {
+N 700 -970 700 -640 {
 lab=GND}
 N 660 -910 740 -910 {
 lab=v,v}
@@ -273,7 +273,7 @@ lab=#net5}
 N 2080 -770 2080 -720 {
 lab=#net5}
 N 660 -300 820 -300 {
-lab=v,v,v,v,v,v}
+lab=g,g,g,g,g,g}
 C {mosbius.sym} 300 -240 0 0 {name=x1}
 C {devices/vsource.sym} 100 150 0 0 {name=VAPWR value=3.3}
 C {devices/gnd.sym} 100 180 0 0 {name=l1 lab=GND}
@@ -379,7 +379,7 @@ C {devices/lab_wire.sym} 230 -850 0 0 {name=p57 sig_type=std_logic lab=g,g,v}
 C {devices/lab_wire.sym} 230 -890 0 0 {name=p58 sig_type=std_logic lab=g,g,v}
 C {devices/lab_wire.sym} 230 -300 0 0 {name=p25 sig_type=std_logic lab=v,v,v,v,v,v}
 C {devices/lab_wire.sym} 740 -1010 0 0 {name=p14 sig_type=std_logic lab=g,g}
-C {devices/lab_wire.sym} 230 -990 0 0 {name=p11 sig_type=std_logic lab=v,v,g,g,g,g}
+C {devices/lab_wire.sym} 230 -990 0 0 {name=p11 sig_type=std_logic lab=bus_b[6:1]}
 C {devices/lab_wire.sym} 230 -970 0 0 {name=p15 sig_type=std_logic lab=g,g,v}
 C {devices/lab_wire.sym} 230 -950 0 0 {name=p7 sig_type=std_logic lab=g,g,g,v,g,g}
 C {devices/lab_pin.sym} 840 80 1 0 {name=p8 sig_type=std_logic lab=vout}
@@ -413,8 +413,8 @@ C {devices/lab_pin.sym} 2560 -720 2 0 {name=p34 sig_type=std_logic lab=vinp_ref}
 C {devices/lab_wire.sym} 1820 -680 0 0 {name=p35 sig_type=std_logic lab=g,g
 }
 C {devices/lab_wire.sym} 1820 -700 0 0 {name=p36 sig_type=std_logic lab=Ibias_ref}
-C {pad_model.sym} -50 -1130 0 0 {name=x2[5:1]}
-C {devices/lab_wire.sym} -220 -1150 0 0 {name=p9 sig_type=std_logic lab=g,vout,vcomp,vinm,vinp}
+C {pad_model.sym} -50 -1130 0 0 {name=x2[6:1]}
+C {devices/lab_wire.sym} -220 -1150 0 0 {name=p9 sig_type=std_logic lab=g,g,vout,vcomp,vinm,vinp}
 C {pad_model.sym} -50 -1030 0 0 {name=x2}
 C {devices/lab_pin.sym} -260 -1050 0 0 {name=p6 sig_type=std_logic lab=Ibias}
 C {devices/gnd.sym} -220 -1100 0 0 {name=l14 lab=GND}
@@ -478,4 +478,5 @@ value=1000
 footprint=1206
 device=resistor
 m=1}
-C {devices/lab_wire.sym} 750 -300 0 0 {name=p70 sig_type=std_logic lab=v,v,v,v,v}
+C {devices/lab_wire.sym} 750 -300 0 0 {name=p70 sig_type=std_logic lab=g,g,g,g,g,g}
+C {devices/lab_wire.sym} 700 -990 0 0 {name=p_otan_mode sig_type=std_logic lab=g,v}

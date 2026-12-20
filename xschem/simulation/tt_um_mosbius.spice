@@ -68,10 +68,11 @@ xtie_oe[3] uio_oe[3] VDPWR VGND sg13cmos5l_tielo
 xtie_oe[2] uio_oe[2] VDPWR VGND sg13cmos5l_tielo
 xtie_oe[1] uio_oe[1] VDPWR VGND sg13cmos5l_tielo
 xtie_oe[0] uio_oe[0] VDPWR VGND sg13cmos5l_tielo
+xant0 ui_in[0] VDPWR VGND sg13cmos5l_antennanp
 **.ends
 
 * expanding   symbol:  shift_reg.sym # of pins=8
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/shift_reg.sym
+** sym_path: xschem/shift_reg.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/shift_reg.sch
 .subckt shift_reg VPWR dat ena clk rstb VGND reg[191] reg[190] reg[189] reg[188] reg[187] reg[186] reg[185] reg[184] reg[183]
 + reg[182] reg[181] reg[180] reg[179] reg[178] reg[177] reg[176] reg[175] reg[174] reg[173] reg[172] reg[171] reg[170] reg[169] reg[168]
@@ -132,7 +133,7 @@ x32 VPWR out clkb chain_30 rstb ena VGND reg[191] reg[190] reg[189] reg[188] reg
 
 
 * expanding   symbol:  mosbius.sym # of pins=54
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mosbius.sym
+** sym_path: xschem/mosbius.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mosbius.sch
 .subckt mosbius cfg_bus_pwr[6] cfg_bus_pwr[5] cfg_bus_pwr[4] cfg_bus_pwr[3] cfg_bus_pwr[2] cfg_bus_pwr[1] VAPWR bus_B[6] bus_B[5]
 + bus_B[4] bus_B[3] bus_B[2] bus_B[1] VDPWR VGND bus_A[6] bus_A[5] bus_A[4] bus_A[3] bus_A[2] bus_A[1] cfga_otan_inp[3] cfga_otan_inp[2]
@@ -402,6 +403,17 @@ XM4 net2 net3 VDD VDD sg13_lv_pmos w=1.045u l=130.00n ng=1 m=1 mm_ok=1
 .ends
 
 
+* expanding   symbol:  sg13cmos5l_stdcells/sg13cmos5l_antennanp.sym # of pins=1
+** sym_path: /foss/pdks/ihp-sg13cmos5l/libs.tech/xschem/sg13cmos5l_stdcells/sg13cmos5l_antennanp.sym
+** sch_path: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/sch/xschem/sg13cmos5l_antennanp.sch
+.subckt sg13cmos5l_antennanp A VDD VSS
+
+*.ipin A
+XD1 VSS A dantenna l=0.78u w=0.78u
+XD2 A VDD dpantenna l=1.34u w=1.05u
+.ends
+
+
 * expanding   symbol:  sg13cmos5l_stdcells/sg13cmos5l_inv_16.sym # of pins=2
 ** sym_path: /foss/pdks/ihp-sg13cmos5l/libs.tech/xschem/sg13cmos5l_stdcells/sg13cmos5l_inv_16.sym
 ** sch_path: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/sch/xschem/sg13cmos5l_inv_16.sch
@@ -415,7 +427,7 @@ XM2 Y A VDD VDD sg13_lv_pmos w=17.92u l=130.00n ng=16 m=1 mm_ok=1
 
 
 * expanding   symbol:  shift_reg_len6.sym # of pins=8
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/shift_reg_len6.sym
+** sym_path: xschem/shift_reg_len6.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/shift_reg_len6.sch
 .subckt shift_reg_len6 VPWR out clkb dat rstb ena VGND data[5] data[4] data[3] data[2] data[1] data[0]
 *.ipin clkb
@@ -443,7 +455,7 @@ x5 out clk reg[4] rstb VPWR VGND sg13cmos5l_dfrbpq_1
 
 
 * expanding   symbol:  mirror_n.sym # of pins=9
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mirror_n.sym
+** sym_path: xschem/mirror_n.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mirror_n.sch
 .subckt mirror_n VAPWR VDPWR ibias iout_fixed iout_1 iout_2 ictrl_1[1] ictrl_1[0] ictrl_2[1] ictrl_2[0] GND
 *.iopin ibias
@@ -472,7 +484,7 @@ XM4 GND GND GND GND sg13_hv_nmos w=20u l=1u ng=4 m=1 mm_ok=1
 
 
 * expanding   symbol:  mosbius_asw_3v3.sym # of pins=6
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mosbius_asw_3v3.sym
+** sym_path: xschem/mosbius_asw_3v3.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mosbius_asw_3v3.sch
 .subckt mosbius_asw_3v3 VGND VDPWR VAPWR ctrl mod bus
 *.ipin ctrl
@@ -488,7 +500,7 @@ XM2 bus tgon_p mod VGND sg13_hv_nmos w=24u l=0.45u ng=4 m=1 mm_ok=1
 
 
 * expanding   symbol:  ota_n.sym # of pins=10
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/ota_n.sym
+** sym_path: xschem/ota_n.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/ota_n.sch
 .subckt ota_n VAPWR VDPWR inp outp outm inm ctrl_tail[1] ctrl_tail[0] ctrl_mode[1] ctrl_mode[0] vbias GND
 *.iopin vbias
@@ -518,7 +530,7 @@ XM11 itail itail itail GND sg13_hv_nmos w=10u l=0.5u ng=2 m=1 mm_ok=1
 
 
 * expanding   symbol:  mirror_p.sym # of pins=8
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mirror_p.sym
+** sym_path: xschem/mirror_p.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mirror_p.sch
 .subckt mirror_p VAPWR VDPWR ibias iout_1 iout_2 ictrl_1[1] ictrl_1[0] ictrl_2[1] ictrl_2[0] GND
 *.iopin ibias
@@ -546,7 +558,7 @@ XM9 VAPWR ibias VAPWR VAPWR sg13_hv_pmos w=5u l=1u ng=1 m=1 mm_ok=1
 
 
 * expanding   symbol:  diff_n.sym # of pins=10
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/diff_n.sym
+** sym_path: xschem/diff_n.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/diff_n.sch
 .subckt diff_n VAPWR VDPWR outp outm inp inm ctrl_tail[1] ctrl_tail[0] ctrl_source vbias GND
 *.iopin vbias
@@ -572,7 +584,7 @@ XM3 itail itail itail GND sg13_hv_nmos w=10u l=0.5u ng=2 m=1 mm_ok=1
 
 
 * expanding   symbol:  diff_p.sym # of pins=10
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/diff_p.sym
+** sym_path: xschem/diff_p.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/diff_p.sch
 .subckt diff_p VAPWR VDPWR outp outm inp inm ctrl_tail[1] ctrl_tail[0] ctrl_source vbias GND
 *.iopin vbias
@@ -598,7 +610,7 @@ XM2 itail itail itail itail sg13_hv_pmos w=20u l=0.5u ng=4 m=1 mm_ok=1
 
 
 * expanding   symbol:  nmos_prog.sym # of pins=8
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/nmos_prog.sym
+** sym_path: xschem/nmos_prog.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/nmos_prog.sch
 .subckt nmos_prog VAPWR VDPWR Vd Vg Vs ctrl_source ctrl_width[1] ctrl_width[0] GND
 *.ipin ctrl_width[1],ctrl_width[0]
@@ -620,7 +632,7 @@ XM4 Vs Vg Vs GND sg13_hv_nmos w=20u l=0.5u ng=4 m=1 mm_ok=1
 
 
 * expanding   symbol:  pmos_prog.sym # of pins=8
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/pmos_prog.sym
+** sym_path: xschem/pmos_prog.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/pmos_prog.sch
 .subckt pmos_prog VAPWR VDPWR Vs Vg Vd ctrl_source ctrl_width[1] ctrl_width[0] GND
 *.ipin ctrl_width[1],ctrl_width[0]
@@ -715,7 +727,7 @@ XM32 net4 clkneg net3 VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 m=1 mm_ok=1
 
 
 * expanding   symbol:  lv2hv.sym # of pins=6
-** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/lv2hv.sym
+** sym_path: xschem/lv2hv.sym
 ** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/lv2hv.sch
 .subckt lv2hv VGND VDPWR VAPWR in out_p out_n
 *.iopin VAPWR

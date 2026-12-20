@@ -60,7 +60,7 @@ lab=ctrl_tail[1]}
 N -490 570 -490 590 {
 lab=ctrl_tail[0]}
 N -390 570 -390 590 {
-lab=ctrl_mode[1:0]}
+lab=ctrl_mode[0]}
 N 390 -230 470 -230 {
 lab=Vout}
 N 460 -230 460 -210 {
@@ -106,9 +106,25 @@ C {devices/vsource.sym} -490 620 0 0 {name=VCT0 value=1.2}
 C {devices/gnd.sym} -490 650 0 0 {name=l10 lab=GND}
 C {devices/lab_pin.sym} -590 570 3 1 {name=p13 sig_type=std_logic lab=ctrl_tail[1]}
 C {devices/lab_pin.sym} -490 570 3 1 {name=p14 sig_type=std_logic lab=ctrl_tail[0]}
-C {devices/vsource.sym} -390 620 0 0 {name=VCD value=1.2}
+C {devices/vsource.sym} -390 620 0 0 {name=VCM0 value=1.2}
 C {devices/gnd.sym} -390 650 0 0 {name=l13 lab=GND}
-C {devices/lab_pin.sym} -390 570 3 1 {name=p15 sig_type=std_logic lab=ctrl_mode[1:0]}
+C {devices/lab_pin.sym} -390 570 3 1 {name=p15 sig_type=std_logic lab=ctrl_mode[0]}
+C {devices/vsource.sym} -290 620 0 0 {name=VCM1 value=0}
+C {devices/gnd.sym} -290 650 0 0 {name=l14 lab=GND}
+C {devices/lab_pin.sym} -290 570 3 1 {name=p20 sig_type=std_logic lab=ctrl_mode[1]}
+N -290 570 -290 590 {
+lab=ctrl_mode[1]}
+C {devices/lab_pin.sym} 390 -210 0 1 {name=p21 sig_type=std_logic lab=Voutm}
+C {devices/capa.sym} 420 -180 2 0 {name=C2m
+m=1
+value=10p
+footprint=1206
+device="ceramic capacitor"}
+N 390 -210 420 -210 {
+lab=Voutm}
+N 420 -150 420 -130 {
+lab=GND}
+C {devices/gnd.sym} 420 -130 0 0 {name=l15 lab=GND}
 C {devices/vsource.sym} -110 -80 0 0 {name=VIN value="AC 1"}
 C {devices/lab_pin.sym} -110 -160 0 1 {name=p16 sig_type=std_logic lab=VIN}
 C {devices/ind.sym} 570 -230 1 0 {name=L6
@@ -126,7 +142,7 @@ C {devices/code_shown.sym} 790 -240 0 0 {name=NGSPICE only_toplevel=true value=
 *****************************************
 * OTA CMRR Test
 *****************************************
-* plots the CMR of the 5T OTA for various tail currents
+* plots the CMR of the 5T OTA for various tail currents (TNT mode 01: open-loop)
 *****************************************
 .control
    save all
@@ -136,7 +152,8 @@ C {devices/code_shown.sym} 790 -240 0 0 {name=NGSPICE only_toplevel=true value=
    alter VCM 2
    alter VCT1 0
    alter VCT0 0
-   alter VCD 0
+   alter VCM1 0
+   alter VCM0 1.2
    repeat 2
       repeat 2
          ac dec 51 10k 10G

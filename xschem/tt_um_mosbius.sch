@@ -33,6 +33,8 @@ N -400 140 -340 140 {lab=uio_out[7:0]}
 C {sg13cmos5l_stdcells/sg13cmos5l_tielo.sym} -400 180 0 0 {name=xtie_oe[7:0] VDD=VDPWR VSS=VGND prefix=sg13cmos5l_ }
 C {devices/opin.sym} -340 180 0 0 {name=ptie_oe lab=uio_oe[7:0]}
 N -400 180 -340 180 {lab=uio_oe[7:0]}
+C {sg13cmos5l_stdcells/sg13cmos5l_antennanp.sym} -340 220 0 0 {name=xant0 VDD=VDPWR VSS=VGND prefix=sg13cmos5l_ }
+C {devices/lab_pin.sym} -430 220 0 0 {name=pant0 sig_type=std_logic lab=ui_in[0]}
 C {devices/lab_pin.sym} 320 -510 0 0 {name=p_VAPWR sig_type=std_logic lab=VAPWR}
 C {devices/lab_pin.sym} 320 -490 0 0 {name=p_VDPWR sig_type=std_logic lab=VDPWR}
 C {devices/lab_pin.sym} 320 480 0 0 {name=p_VGND sig_type=std_logic lab=VGND}

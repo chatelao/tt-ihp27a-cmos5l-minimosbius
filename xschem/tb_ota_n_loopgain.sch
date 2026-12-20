@@ -64,7 +64,7 @@ lab=ctrl_tail[1]}
 N -650 570 -650 590 {
 lab=ctrl_tail[0]}
 N -550 570 -550 590 {
-lab=ctrl_mode[1:0]}
+lab=ctrl_mode[0]}
 N -100 -160 -100 -70 {
 lab=VIN}
 N 390 -230 470 -230 {
@@ -109,9 +109,25 @@ C {devices/vsource.sym} -650 620 0 0 {name=VCT0 value=1.2}
 C {devices/gnd.sym} -650 650 0 0 {name=l10 lab=GND}
 C {devices/lab_pin.sym} -750 570 3 1 {name=p13 sig_type=std_logic lab=ctrl_tail[1]}
 C {devices/lab_pin.sym} -650 570 3 1 {name=p14 sig_type=std_logic lab=ctrl_tail[0]}
-C {devices/vsource.sym} -550 620 0 0 {name=VCD value=0}
+C {devices/vsource.sym} -550 620 0 0 {name=VCM0 value=1.2}
 C {devices/gnd.sym} -550 650 0 0 {name=l13 lab=GND}
-C {devices/lab_pin.sym} -550 570 3 1 {name=p15 sig_type=std_logic lab=ctrl_mode[1:0]}
+C {devices/lab_pin.sym} -550 570 3 1 {name=p15 sig_type=std_logic lab=ctrl_mode[0]}
+C {devices/vsource.sym} -450 620 0 0 {name=VCM1 value=0}
+C {devices/gnd.sym} -450 650 0 0 {name=l14 lab=GND}
+C {devices/lab_pin.sym} -450 570 3 1 {name=p21 sig_type=std_logic lab=ctrl_mode[1]}
+N -450 570 -450 590 {
+lab=ctrl_mode[1]}
+C {devices/lab_pin.sym} 390 -210 0 1 {name=p22 sig_type=std_logic lab=Voutm}
+C {devices/capa.sym} 420 -180 2 0 {name=C2m
+m=1
+value=10p
+footprint=1206
+device="ceramic capacitor"}
+N 390 -210 420 -210 {
+lab=Voutm}
+N 420 -150 420 -130 {
+lab=GND}
+C {devices/gnd.sym} 420 -130 0 0 {name=l15 lab=GND}
 C {devices/vsource.sym} -100 -40 0 0 {name=VIN value="AC 1"}
 C {devices/ind.sym} 530 -180 1 0 {name=L6
 m=1
@@ -128,7 +144,7 @@ C {devices/code_shown.sym} 790 -240 0 0 {name=NGSPICE only_toplevel=true value=
 *****************************************
 * OTA Loop Stability Test
 *****************************************
-* this test steps the digital control value across full range
+* this test steps the digital control value across full range (TNT mode 01: open-loop)
 * and plots the current as a function of output voltage
 *****************************************
 .control
@@ -139,7 +155,8 @@ C {devices/code_shown.sym} 790 -240 0 0 {name=NGSPICE only_toplevel=true value=
    alter VCM 1.5
    alter VCT1 0
    alter VCT0 0
-   alter VCD 0
+   alter VCM1 0
+   alter VCM0 1.2
    repeat 2
       repeat 2
          ac dec 51 10k 1G

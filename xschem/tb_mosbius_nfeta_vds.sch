@@ -55,7 +55,7 @@ lab=GND}
 N 640 240 640 260 {
 lab=GND}
 N 660 -990 700 -990 {
-lab=GND}
+lab=g,v}
 N 150 380 150 400 {
 lab=GND}
 N 150 280 150 320 {
@@ -119,7 +119,7 @@ lab=v,g,g}
 N 140 -300 300 -300 {
 lab=v,v,v,v,v,v}
 N 140 -990 300 -990 {
-lab=v,v,v,v,g,g}
+lab=bus_b[6:1]}
 N 140 -970 300 -970 {
 lab=v,g,g}
 N 140 -950 300 -950 {
@@ -142,7 +142,7 @@ N 1600 -830 1620 -830 {
 lab=vd_ref}
 N 660 -1010 700 -1010 {
 lab=GND}
-N 700 -1010 700 -640 {
+N 700 -970 700 -640 {
 lab=GND}
 N 660 -750 760 -750 {
 lab=ctrl_nfeta_width[1:0]}
@@ -261,7 +261,7 @@ lab=GND}
 N -220 -1110 -200 -1110 {
 lab=GND}
 N 660 -300 820 -300 {
-lab=v,v,v,v,v}
+lab=g,g,g,g,g,g}
 C {mosbius.sym} 300 -240 0 0 {name=x1}
 C {devices/vsource.sym} 100 150 0 0 {name=VAPWR value=3.3}
 C {devices/gnd.sym} 100 180 0 0 {name=l1 lab=GND}
@@ -358,10 +358,10 @@ C {devices/lab_wire.sym} 230 -1010 0 0 {name=p56 sig_type=std_logic lab=g,g,g,g,
 C {devices/lab_wire.sym} 230 -850 0 0 {name=p57 sig_type=std_logic lab=v,g,g}
 C {devices/lab_wire.sym} 230 -890 0 0 {name=p58 sig_type=std_logic lab=v,g,g}
 C {devices/lab_wire.sym} 230 -300 0 0 {name=p25 sig_type=std_logic lab=v,v,v,v,v,v}
-C {devices/lab_wire.sym} 230 -990 0 0 {name=p11 sig_type=std_logic lab=v,v,v,v,g,g}
+C {devices/lab_wire.sym} 230 -990 0 0 {name=p11 sig_type=std_logic lab=bus_b[6:1]}
 C {devices/lab_wire.sym} 230 -970 0 0 {name=p15 sig_type=std_logic lab=v,g,g}
 C {devices/lab_wire.sym} 230 -950 0 0 {name=p7 sig_type=std_logic lab=g,g,g,v,g,g}
-C {devices/lab_wire.sym} -240 -1150 0 0 {name=p9 sig_type=std_logic lab=g,g,g,vd,vg}
+C {devices/lab_wire.sym} -240 -1150 0 0 {name=p9 sig_type=std_logic lab=g,g,g,g,vd,vg}
 C {nmos_prog.sym} 1390 -800 0 0 {name=x4}
 C {devices/lab_pin.sym} 1600 -880 0 0 {name=p12 sig_type=std_logic lab=VAPWR}
 C {devices/lab_pin.sym} 1600 -860 0 0 {name=p13 sig_type=std_logic lab=VDPWR}
@@ -443,9 +443,11 @@ C {devices/gnd.sym} 2780 -680 0 0 {name=l17 lab=GND}
 C {devices/lab_pin.sym} 2700 -780 2 1 {name=p59 sig_type=std_logic lab=vg}
 C {devices/ammeter.sym} 2780 -870 0 0 {name=Vmeas_3x}
 C {devices/lab_pin.sym} 920 160 2 0 {name=p60 sig_type=std_logic lab=vd_ideal}
-C {pad_model.sym} -50 -1130 0 0 {name=x2[5:1]}
+C {pad_model.sym} -50 -1130 0 0 {name=x2[6:1]}
 C {pad_model.sym} -50 -1030 0 0 {name=x2}
 C {devices/lab_pin.sym} -260 -1050 0 0 {name=p63 sig_type=std_logic lab=Ibias}
 C {devices/gnd.sym} -220 -1100 0 0 {name=l18 lab=GND}
 C {devices/gnd.sym} -220 -1000 0 0 {name=l19 lab=GND}
-C {devices/lab_wire.sym} 750 -300 0 0 {name=p6 sig_type=std_logic lab=v,v,v,v,v}
+C {devices/lab_wire.sym} 750 -300 0 0 {name=p6 sig_type=std_logic lab=g,g,g,g,g,g}
+C {devices/lab_wire.sym} 700 -990 0 0 {name=p_otan_mode sig_type=std_logic lab=g,v}
+C {devices/lab_wire.sym} 700 -1010 0 0 {name=p_otan_tail_gnd sig_type=std_logic lab=GND}
