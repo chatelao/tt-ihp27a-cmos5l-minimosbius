@@ -463,14 +463,14 @@ def build_top() -> MagBuilder:
     m.rect("metal4", 80220, 1000, 80700, 61600, "VAPWR")
     m.rlabel("metal4", 80220, 1000, 80700, 61600, "VAPWR", port="port 2 nsew power bidirectional")
 
-    # --- 2. Top-level Metal4 pins ---
+    # --- 2. Top-level Metal4 pins (exact 1.0 um tall per tt_analog_2x2_pgvaa.def) ---
     pnum = 3
     for name, x0, x1 in ANA_PINS:
-        m.rect("metal4", x0, 0, x1, 600, name)
-        m.flabel("metal4", x0, 0, x1, 200, name, size=1280, orient=0, port=f"port {pnum} nsew analog bidirectional")
+        m.rect("metal4", x0, 0, x1, 200, name)
+        m.flabel("metal4", x0, 0, x1, 200, name, size=1280, orient=0, port=f"port {pnum} nsew signal bidirectional")
         pnum += 1
     for name, x0, x1 in DIG_PINS:
-        m.rect("metal4", x0, 62148, x1, 62748, name)
+        m.rect("metal4", x0, 62548, x1, 62748, name)
         pdir = "output" if (name.startswith("uo_out") or name.startswith("uio_out") or name.startswith("uio_oe")) else "input"
         m.flabel("metal4", x0, 62548, x1, 62748, name, size=320, orient=90, port=f"port {pnum} nsew signal {pdir}")
         pnum += 1
@@ -493,7 +493,7 @@ def build_top() -> MagBuilder:
         "ua[5]": (10656, "bus_B[4]"),
     }
     for pin, (px, bname) in bonded_map.items():
-        m.wire_v("metal4", px, 400, bus_y[bname], bname)
+        m.wire_v("metal4", px, 100, bus_y[bname], bname)
         m.via("metal3", "metal4", px, bus_y[bname], bname)
 
     # --- 4. Global horizontal Metal3 power rails ---
@@ -718,7 +718,7 @@ def build_top() -> MagBuilder:
         m.rect("metal1", pin_x - 27, 60372 - 27, pin_x + 27, 60372 + 27, pin_name)
         m.rect("metal2", pin_x - PAD_HALF, 60372 - PAD_HALF, pin_x + PAD_HALF, 60372 + PAD_HALF, pin_name)
         m.via("metal2", "metal4", pin_x, 60372, pin_name)
-        m.wire_v("metal4", pin_x, 60372, 62448, pin_name)
+        m.wire_v("metal4", pin_x, 60372, 62648, pin_name)
 
     # Antenna diode on ui_in[0] near column 0 dat input
     m.use("sg13cmos5l_antennanp", "sg13cmos5l_antennanp_0", 1040, 28800)
@@ -792,7 +792,7 @@ def build_top() -> MagBuilder:
 
     # Top-level clk -> inv_16 -> clkb (both strips)
     m.via("metal1", "metal4", 34368, 60536, "clk")
-    m.wire_v("metal4", 34368, 60536, 62448, "clk")
+    m.wire_v("metal4", 34368, 60536, 62648, "clk")
     m.via("metal1", "metal2", 33114, 60622, "clkb")
     m.wire_h("metal2", 33114, 33226, 60622, "clkb", half=20)
     m.via("metal2", "metal4", 33226, 60622, "clkb")
@@ -802,19 +802,19 @@ def build_top() -> MagBuilder:
     m.wire_h("metal3", 33226, SR_TAIL_X0 + 144, hy_clk_t, "clkb")
 
     # Top-level rst_n & ui_in[1] (ena) -> both strips
-    m.wire_v("metal4", 33600, 38300, 62448, "rst_n")
+    m.wire_v("metal4", 33600, 38300, 62648, "rst_n")
     m.via("metal3", "metal4", 33600, 38300, "rst_n")
     m.via("metal3", "metal4", 33600, hy_rst_t, "rst_n")
     m.wire_h("metal3", 33600, SR_TAIL_X0 + 144, hy_rst_t, "rst_n")
 
-    m.wire_v("metal4", 32064, 38440, 62448, "ena")
+    m.wire_v("metal4", 32064, 38440, 62648, "ena")
     m.via("metal3", "metal4", 32064, 38440, "ena")
     m.via("metal3", "metal4", 32064, hy_ena_t, "ena")
     m.wire_h("metal3", 32064, SR_TAIL_X0 + 144, hy_ena_t, "ena")
 
     # ui_in[0] (dat) -> antennanp A (1141, 29106) & col 0 dat (1534, 29106)
     y_dat = ch_top.alloc(1141, 32832, "ui_in[0]")
-    m.wire_v("metal4", 32832, y_dat, 62448, "ui_in[0]")
+    m.wire_v("metal4", 32832, y_dat, 62648, "ui_in[0]")
     m.via("metal3", "metal4", 32832, y_dat, "ui_in[0]")
     m.wire_h("metal3", 1141, 32832, y_dat, "ui_in[0]")
     m.via("metal3", "metal4", 1141, y_dat, "ui_in[0]")
@@ -833,7 +833,7 @@ def build_top() -> MagBuilder:
     m.via("metal3", "metal4", t5_ox, y_out, "uo_out[0]")
     m.wire_h("metal3", 20544, t5_ox, y_out, "uo_out[0]")
     m.via("metal3", "metal4", 20544, y_out, "uo_out[0]")
-    m.wire_v("metal4", 20544, y_out, 62448, "uo_out[0]")
+    m.wire_v("metal4", 20544, y_out, 62648, "uo_out[0]")
 
     # --- 12. Route 28 crosspoint spines -> analog macros (check ALL existing M4 rects!) ---
     def m4_free(x0: int, y0: int, x1: int, y1: int, net: str) -> bool:
@@ -910,7 +910,7 @@ def build_top() -> MagBuilder:
 
     # --- 13. Route ibias (ua[0] -> mirror_n, diff_n, ota_n) & ibias_p (mirror_n -> mirror_p, diff_p) ---
     ib_riser_x = 34378  # wide-open col 10/11 gap (34244..34640)
-    m.wire_v("metal4", 35136, 400, 780, "ibias")
+    m.wire_v("metal4", 35136, 100, 780, "ibias")
     m.via("metal3", "metal4", 35136, 780, "ibias")
     m.wire_h("metal3", ib_riser_x, 35136, 780, "ibias")
     m.via("metal3", "metal4", ib_riser_x, 780, "ibias")
