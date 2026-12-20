@@ -99,10 +99,11 @@ def check_top_bitmap() -> None:
     assert "lab=ui_in[2]}" not in top, "tt_um_mosbius.sch still uses ui_in[2]"
     assert "lab=reg[191:0]}" in top, "tt_um_mosbius.sch missing reg[191:0]"
 
-    # Extract pcfg_<k> -> reg[...], pmos_<k> -> <pin>
-    cfg_labs = {int(m.group(1)): m.group(2) for m in re.finditer(r"name=pcfg_(\d+) sig_type=std_logic lab=([^\s}]+)\}", top)}
-    mos_labs = {int(m.group(1)): m.group(2) for m in re.finditer(r"name=pmos_(\d+) sig_type=std_logic lab=([^\s}]+)\}", top)}
-    assert cfg_labs.keys() == mos_labs.keys(), "pcfg/pmos key mismatch"
+    # Extract direct p_<pin>[_hi_lo] -> reg[...] labels attached to mosbius.sym pins
+    pins_raw = {
+        m.group(1): m.group(2)
+        for m in re.finditer(r"name=p_([a-z0-9_]+) sig_type=std_logic lab=(reg\[[^\s}]+)\}", top)
+    }
 
     expected: dict[str, dict[int, int]] = {}
     for b, mb in tnt_bits.MATRIX_BITS.items():
@@ -111,15 +112,20 @@ def check_top_bitmap() -> None:
         expected.setdefault(sb.pin, {})[sb.index] = b
 
     actual_bits = set()
-    for k in sorted(cfg_labs):
-        pin = mos_labs[k]
-        reg_bits = [int(x) for x in re.findall(r"reg\[(\d+)\]", cfg_labs[k])]
-        exp_indices = sorted(expected[pin].keys(), reverse=True)
-        exp_bits = [expected[pin][i] for i in exp_indices]
+    matched = 0
+    for pin, idx_map in sorted(expected.items()):
+        exp_indices = sorted(idx_map.keys(), reverse=True)
+        key = f"{pin}_{exp_indices[0]}_{exp_indices[-1]}" if len(exp_indices) > 1 else f"{pin}_{exp_indices[0]}"
+        if key not in pins_raw:
+            key = pin
+        assert key in pins_raw, f"missing label for {pin} (tried {key})"
+        reg_bits = [int(x) for x in re.findall(r"reg\[(\d+)\]", pins_raw[key])]
+        exp_bits = [idx_map[i] for i in exp_indices]
         assert reg_bits == exp_bits, f"bit mismatch on {pin}: got {reg_bits}, expected {exp_bits}"
         actual_bits.update(reg_bits)
+        matched += 1
 
-    assert len(mos_labs) == len(expected) == 48, f"expected 48 config pins, got {len(mos_labs)}"
+    assert matched == len(expected) == 48, f"expected 48 config pins, got {matched}"
     assert actual_bits == set(range(192)), f"missing/extra bits: {set(range(192)) ^ actual_bits}"
     print("PASS: tt_um_mosbius.sch (48 config pins, 192/192 bits exact match to tnt_bits.py)")
 
