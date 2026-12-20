@@ -349,3 +349,5 @@ C {devices/lab_pin.sym} 750 400 0 0 {name=pbulk6 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} 1110 400 0 0 {name=pbulk7 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} -210 750 0 0 {name=pbulk8 sig_type=std_logic lab=GND}
 C {devices/opin.sym} -610 -50 0 0 {name=p_outp lab=outp}
+C {devices/lab_pin.sym} 350 10 0 0 {name=p_m3g sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 1850 740 0 1 {name=p_x3vapwr sig_type=std_logic lab=VAPWR}

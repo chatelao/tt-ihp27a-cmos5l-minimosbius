@@ -837,45 +837,47 @@ C {devices/lab_pin.sym} 3360 610 2 0 {name=p248 sig_type=std_logic lab=bus_B[6:1
 C {devices/iopin.sym} 360 -2300 0 1 {name=p_busB lab=bus_B[6:1]}
 C {devices/lab_pin.sym} 580 -1960 0 1 {name=p_otan_outm sig_type=std_logic lab=xpt_otan_outm}
 C {devices/ipin.sym} 1950 -2610 0 0 {name=p174 lab=cfg_bus_pwr[6:1]}
-C {mosbius_asw_3v3.sym} 2180 -2610 0 0 {name=xpwr_6}
-C {devices/lab_pin.sym} 2090 -2610 0 0 {name=ppwr_c6 sig_type=std_logic lab=cfg_bus_pwr[6]}
-C {devices/lab_pin.sym} 2360 -2650 0 1 {name=ppwr_vp6 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2630 0 1 {name=ppwr_vd6 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 2360 -2570 0 1 {name=ppwr_vg6 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 2360 -2610 0 1 {name=ppwr_m6 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2590 0 1 {name=ppwr_b6 sig_type=std_logic lab=bus_B[6]}
-C {mosbius_asw_3v3.sym} 2180 -2530 0 0 {name=xpwr_5}
-C {devices/lab_pin.sym} 2090 -2530 0 0 {name=ppwr_c5 sig_type=std_logic lab=cfg_bus_pwr[5]}
-C {devices/lab_pin.sym} 2360 -2570 0 1 {name=ppwr_vp5 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2550 0 1 {name=ppwr_vd5 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 2360 -2490 0 1 {name=ppwr_vg5 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 2360 -2530 0 1 {name=ppwr_m5 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2510 0 1 {name=ppwr_b5 sig_type=std_logic lab=bus_A[4]}
-C {mosbius_asw_3v3.sym} 2180 -2450 0 0 {name=xpwr_4}
-C {devices/lab_pin.sym} 2090 -2450 0 0 {name=ppwr_c4 sig_type=std_logic lab=cfg_bus_pwr[4]}
-C {devices/lab_pin.sym} 2360 -2490 0 1 {name=ppwr_vp4 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2470 0 1 {name=ppwr_vd4 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 2360 -2410 0 1 {name=ppwr_vg4 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 2360 -2450 0 1 {name=ppwr_m4 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2430 0 1 {name=ppwr_b4 sig_type=std_logic lab=bus_B[1]}
-C {mosbius_asw_3v3.sym} 2180 -2370 0 0 {name=xpwr_3}
-C {devices/lab_pin.sym} 2090 -2370 0 0 {name=ppwr_c3 sig_type=std_logic lab=cfg_bus_pwr[3]}
-C {devices/lab_pin.sym} 2360 -2410 0 1 {name=ppwr_vp3 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2390 0 1 {name=ppwr_vd3 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 2360 -2330 0 1 {name=ppwr_vg3 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 2360 -2370 0 1 {name=ppwr_m3 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 2360 -2350 0 1 {name=ppwr_b3 sig_type=std_logic lab=bus_A[6]}
-C {mosbius_asw_3v3.sym} 2180 -2290 0 0 {name=xpwr_2}
-C {devices/lab_pin.sym} 2090 -2290 0 0 {name=ppwr_c2 sig_type=std_logic lab=cfg_bus_pwr[2]}
-C {devices/lab_pin.sym} 2360 -2330 0 1 {name=ppwr_vp2 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2310 0 1 {name=ppwr_vd2 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 2360 -2250 0 1 {name=ppwr_vg2 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 2360 -2290 0 1 {name=ppwr_m2 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 2360 -2270 0 1 {name=ppwr_b2 sig_type=std_logic lab=bus_B[5]}
-C {mosbius_asw_3v3.sym} 2180 -2210 0 0 {name=xpwr_1}
-C {devices/lab_pin.sym} 2090 -2210 0 0 {name=ppwr_c1 sig_type=std_logic lab=cfg_bus_pwr[1]}
-C {devices/lab_pin.sym} 2360 -2250 0 1 {name=ppwr_vp1 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2230 0 1 {name=ppwr_vd1 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 2360 -2170 0 1 {name=ppwr_vg1 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 2360 -2210 0 1 {name=ppwr_m1 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 2360 -2190 0 1 {name=ppwr_b1 sig_type=std_logic lab=bus_A[2]}
+C {mosbius_asw_3v3.sym} 1200 -2610 0 0 {name=xpwr_6}
+C {devices/lab_pin.sym} 1050 -2650 0 0 {name=ppwr_c6 sig_type=std_logic lab=cfg_bus_pwr[6]}
+C {devices/lab_pin.sym} 1350 -2650 0 1 {name=ppwr_vp6 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 1350 -2630 0 1 {name=ppwr_vd6 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 1350 -2610 0 1 {name=ppwr_m6 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 1350 -2590 0 1 {name=ppwr_b6 sig_type=std_logic lab=bus_B[6]}
+C {devices/lab_pin.sym} 1350 -2570 0 1 {name=ppwr_vg6 sig_type=std_logic lab=VGND}
+C {mosbius_asw_3v3.sym} 1200 -2450 0 0 {name=xpwr_5}
+C {devices/lab_pin.sym} 1050 -2490 0 0 {name=ppwr_c5 sig_type=std_logic lab=cfg_bus_pwr[5]}
+C {devices/lab_pin.sym} 1350 -2490 0 1 {name=ppwr_vp5 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 1350 -2470 0 1 {name=ppwr_vd5 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 1350 -2450 0 1 {name=ppwr_m5 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 1350 -2430 0 1 {name=ppwr_b5 sig_type=std_logic lab=bus_A[4]}
+C {devices/lab_pin.sym} 1350 -2410 0 1 {name=ppwr_vg5 sig_type=std_logic lab=VGND}
+C {mosbius_asw_3v3.sym} 1200 -2290 0 0 {name=xpwr_4}
+C {devices/lab_pin.sym} 1050 -2330 0 0 {name=ppwr_c4 sig_type=std_logic lab=cfg_bus_pwr[4]}
+C {devices/lab_pin.sym} 1350 -2330 0 1 {name=ppwr_vp4 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 1350 -2310 0 1 {name=ppwr_vd4 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 1350 -2290 0 1 {name=ppwr_m4 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 1350 -2270 0 1 {name=ppwr_b4 sig_type=std_logic lab=bus_B[1]}
+C {devices/lab_pin.sym} 1350 -2250 0 1 {name=ppwr_vg4 sig_type=std_logic lab=VGND}
+C {mosbius_asw_3v3.sym} 1200 -2130 0 0 {name=xpwr_3}
+C {devices/lab_pin.sym} 1050 -2170 0 0 {name=ppwr_c3 sig_type=std_logic lab=cfg_bus_pwr[3]}
+C {devices/lab_pin.sym} 1350 -2170 0 1 {name=ppwr_vp3 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 1350 -2150 0 1 {name=ppwr_vd3 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 1350 -2130 0 1 {name=ppwr_m3 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 1350 -2110 0 1 {name=ppwr_b3 sig_type=std_logic lab=bus_A[6]}
+C {devices/lab_pin.sym} 1350 -2090 0 1 {name=ppwr_vg3 sig_type=std_logic lab=VGND}
+C {mosbius_asw_3v3.sym} 1200 -1970 0 0 {name=xpwr_2}
+C {devices/lab_pin.sym} 1050 -2010 0 0 {name=ppwr_c2 sig_type=std_logic lab=cfg_bus_pwr[2]}
+C {devices/lab_pin.sym} 1350 -2010 0 1 {name=ppwr_vp2 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 1350 -1990 0 1 {name=ppwr_vd2 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 1350 -1970 0 1 {name=ppwr_m2 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 1350 -1950 0 1 {name=ppwr_b2 sig_type=std_logic lab=bus_B[5]}
+C {devices/lab_pin.sym} 1350 -1930 0 1 {name=ppwr_vg2 sig_type=std_logic lab=VGND}
+C {mosbius_asw_3v3.sym} 1200 -1810 0 0 {name=xpwr_1}
+C {devices/lab_pin.sym} 1050 -1850 0 0 {name=ppwr_c1 sig_type=std_logic lab=cfg_bus_pwr[1]}
+C {devices/lab_pin.sym} 1350 -1850 0 1 {name=ppwr_vp1 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 1350 -1830 0 1 {name=ppwr_vd1 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 1350 -1810 0 1 {name=ppwr_m1 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 1350 -1790 0 1 {name=ppwr_b1 sig_type=std_logic lab=bus_A[2]}
+C {devices/lab_pin.sym} 1350 -1770 0 1 {name=ppwr_vg1 sig_type=std_logic lab=VGND}
+N 540 -1960 580 -1960 {lab=xpt_otan_outm}
+C {devices/lab_pin.sym} 2330 -2250 0 1 {name=p_x12mod sig_type=std_logic lab=xpt_otan_inp}

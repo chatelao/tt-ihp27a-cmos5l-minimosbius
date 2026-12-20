@@ -1,91 +1,165 @@
-** sch_path: /work/xschem/tt_um_mosbius.sch
-**.subckt tt_um_mosbius ua[4],ua[3],ua[2],ua[1],ua[0] ua[5] VAPWR VDPWR VGND clk ui_in[0] ui_in[2] uo_out[0] ui_in[1]
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/tt_um_mosbius.sch
+**.subckt tt_um_mosbius clk ui_in[0] rst_n ui_in[1] uo_out[0] VAPWR VDPWR VGND ua[0] ua[1] ua[2] ua[3] ua[4] ua[5]
 *+ uo_out[7],uo_out[6],uo_out[5],uo_out[4],uo_out[3],uo_out[2],uo_out[1] uio_out[7],uio_out[6],uio_out[5],uio_out[4],uio_out[3],uio_out[2],uio_out[1],uio_out[0]
 *+ uio_oe[7],uio_oe[6],uio_oe[5],uio_oe[4],uio_oe[3],uio_oe[2],uio_oe[1],uio_oe[0]
-*.iopin ua[4],ua[3],ua[2],ua[1],ua[0]
-*.iopin ua[5]
+*.ipin clk
+*.ipin ui_in[0]
+*.ipin rst_n
+*.ipin ui_in[1]
+*.opin uo_out[0]
 *.ipin VAPWR
 *.ipin VDPWR
 *.ipin VGND
-*.ipin clk
-*.ipin ui_in[0]
-*.ipin ui_in[2]
-*.opin uo_out[0]
-*.ipin ui_in[1]
+*.iopin ua[0]
+*.iopin ua[1]
+*.iopin ua[2]
+*.iopin ua[3]
+*.iopin ua[4]
+*.iopin ua[5]
 *.opin uo_out[7],uo_out[6],uo_out[5],uo_out[4],uo_out[3],uo_out[2],uo_out[1]
 *.opin uio_out[7],uio_out[6],uio_out[5],uio_out[4],uio_out[3],uio_out[2],uio_out[1],uio_out[0]
 *.opin uio_oe[7],uio_oe[6],uio_oe[5],uio_oe[4],uio_oe[3],uio_oe[2],uio_oe[1],uio_oe[0]
-x2 reg[59] reg[58] reg[57] reg[56] reg[55] reg[54] VAPWR reg[51] reg[50] reg[49] reg[48] reg[47] reg[46] VDPWR VGND ua[4] ua[3]
-+ ua[2] ua[1] ua[0] reg[101] reg[100] reg[99] reg[104] reg[103] reg[102] reg[111] reg[110] reg[109] reg[108] reg[107] reg[106] reg[67]
-+ reg[66] reg[65] reg[64] reg[63] reg[62] reg[75] reg[74] reg[73] reg[72] reg[71] reg[70] reg[113] reg[112] reg[105] reg[119] reg[118]
-+ reg[117] reg[116] reg[115] reg[114] reg[127] reg[126] reg[125] reg[124] reg[123] reg[122] reg[87] reg[86] reg[85] reg[90] reg[89] reg[88]
-+ reg[83] reg[82] reg[81] reg[80] reg[79] reg[78] ua[5] reg[97] reg[96] reg[95] reg[94] reg[93] reg[92] reg[120] reg[121] reg[68] reg[69]
-+ reg[128] reg[129] reg[76] reg[77] reg[138] reg[137] reg[136] reg[141] reg[140] reg[139] reg[135] reg[134] reg[133] reg[132] reg[131]
-+ reg[130] reg[147] reg[146] reg[145] reg[144] reg[143] reg[142] reg[5] reg[4] reg[3] reg[2] reg[1] reg[0] reg[43] reg[42] reg[41] reg[40]
-+ reg[39] reg[38] reg[13] reg[12] reg[11] reg[10] reg[9] reg[8] reg[156] reg[148] reg[91] reg[84] reg[35] reg[34] reg[33] reg[32] reg[31]
-+ reg[30] reg[164] reg[98] reg[21] reg[20] reg[19] reg[18] reg[17] reg[16] reg[28] reg[27] reg[26] reg[25] reg[24] reg[23] reg[154]
-+ reg[153] reg[152] reg[151] reg[150] reg[149] reg[193] reg[192] reg[191] reg[190] reg[189] reg[188] reg[162] reg[161] reg[160] reg[159]
-+ reg[158] reg[157] reg[171] reg[22] reg[185] reg[184] reg[183] reg[182] reg[181] reg[180] reg[163] reg[155] reg[14] reg[6] reg[170]
-+ reg[169] reg[168] reg[167] reg[166] reg[165] reg[177] reg[176] reg[175] reg[174] reg[173] reg[172] reg[178] reg[29] reg[186] reg[194]
-+ reg[36] reg[44] reg[195] reg[187] reg[179] reg[61] reg[60] reg[52] reg[7] reg[15] reg[37] reg[45] reg[53] mosbius
-x1 VDPWR ui_in[0] ui_in[1] clk ui_in[2] VGND reg[195] reg[194] reg[193] reg[192] reg[191] reg[190] reg[189] reg[188] reg[187]
-+ reg[186] reg[185] reg[184] reg[183] reg[182] reg[181] reg[180] reg[179] reg[178] reg[177] reg[176] reg[175] reg[174] reg[173] reg[172]
-+ reg[171] reg[170] reg[169] reg[168] reg[167] reg[166] reg[165] reg[164] reg[163] reg[162] reg[161] reg[160] reg[159] reg[158] reg[157]
-+ reg[156] reg[155] reg[154] reg[153] reg[152] reg[151] reg[150] reg[149] reg[148] reg[147] reg[146] reg[145] reg[144] reg[143] reg[142]
-+ reg[141] reg[140] reg[139] reg[138] reg[137] reg[136] reg[135] reg[134] reg[133] reg[132] reg[131] reg[130] reg[129] reg[128] reg[127]
-+ reg[126] reg[125] reg[124] reg[123] reg[122] reg[121] reg[120] reg[119] reg[118] reg[117] reg[116] reg[115] reg[114] reg[113] reg[112]
-+ reg[111] reg[110] reg[109] reg[108] reg[107] reg[106] reg[105] reg[104] reg[103] reg[102] reg[101] reg[100] reg[99] reg[98] reg[97]
-+ reg[96] reg[95] reg[94] reg[93] reg[92] reg[91] reg[90] reg[89] reg[88] reg[87] reg[86] reg[85] reg[84] reg[83] reg[82] reg[81] reg[80]
-+ reg[79] reg[78] reg[77] reg[76] reg[75] reg[74] reg[73] reg[72] reg[71] reg[70] reg[69] reg[68] reg[67] reg[66] reg[65] reg[64] reg[63]
-+ reg[62] reg[61] reg[60] reg[59] reg[58] reg[57] reg[56] reg[55] reg[54] reg[53] reg[52] reg[51] reg[50] reg[49] reg[48] reg[47] reg[46]
-+ reg[45] reg[44] reg[43] reg[42] reg[41] reg[40] reg[39] reg[38] reg[37] reg[36] reg[35] reg[34] reg[33] reg[32] reg[31] reg[30] reg[29]
-+ reg[28] reg[27] reg[26] reg[25] reg[24] reg[23] reg[22] reg[21] reg[20] reg[19] reg[18] reg[17] reg[16] reg[15] reg[14] reg[13] reg[12]
-+ reg[11] reg[10] reg[9] reg[8] reg[7] reg[6] reg[5] reg[4] reg[3] reg[2] reg[1] reg[0] uo_out[0] shift_reg
-*  xtie_uo[7],xtie_uo[6],xtie_uo[5],xtie_uo[4],xtie_uo[3],xtie_uo[2],xtie_uo[1] -  sg13cmos5l_tielo  IS MISSING !!!!
-*  xtie_uio[7],xtie_uio[6],xtie_uio[5],xtie_uio[4],xtie_uio[3],xtie_uio[2],xtie_uio[1],xtie_uio[0] -  sg13cmos5l_tielo  IS MISSING
-*+ !!!!
-*  xtie_oe[7],xtie_oe[6],xtie_oe[5],xtie_oe[4],xtie_oe[3],xtie_oe[2],xtie_oe[1],xtie_oe[0] -  sg13cmos5l_tielo  IS MISSING !!!!
-**** begin user architecture code
-
-
-*used to pass LVS
-.include /pdk/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/spice/sg13cmos5l_stdcell.spice
-
-
-**** end user architecture code
+x1 VDPWR ui_in[0] ui_in[1] clk rst_n VGND reg[191] reg[190] reg[189] reg[188] reg[187] reg[186] reg[185] reg[184] reg[183]
++ reg[182] reg[181] reg[180] reg[179] reg[178] reg[177] reg[176] reg[175] reg[174] reg[173] reg[172] reg[171] reg[170] reg[169] reg[168]
++ reg[167] reg[166] reg[165] reg[164] reg[163] reg[162] reg[161] reg[160] reg[159] reg[158] reg[157] reg[156] reg[155] reg[154] reg[153]
++ reg[152] reg[151] reg[150] reg[149] reg[148] reg[147] reg[146] reg[145] reg[144] reg[143] reg[142] reg[141] reg[140] reg[139] reg[138]
++ reg[137] reg[136] reg[135] reg[134] reg[133] reg[132] reg[131] reg[130] reg[129] reg[128] reg[127] reg[126] reg[125] reg[124] reg[123]
++ reg[122] reg[121] reg[120] reg[119] reg[118] reg[117] reg[116] reg[115] reg[114] reg[113] reg[112] reg[111] reg[110] reg[109] reg[108]
++ reg[107] reg[106] reg[105] reg[104] reg[103] reg[102] reg[101] reg[100] reg[99] reg[98] reg[97] reg[96] reg[95] reg[94] reg[93] reg[92]
++ reg[91] reg[90] reg[89] reg[88] reg[87] reg[86] reg[85] reg[84] reg[83] reg[82] reg[81] reg[80] reg[79] reg[78] reg[77] reg[76] reg[75]
++ reg[74] reg[73] reg[72] reg[71] reg[70] reg[69] reg[68] reg[67] reg[66] reg[65] reg[64] reg[63] reg[62] reg[61] reg[60] reg[59] reg[58]
++ reg[57] reg[56] reg[55] reg[54] reg[53] reg[52] reg[51] reg[50] reg[49] reg[48] reg[47] reg[46] reg[45] reg[44] reg[43] reg[42] reg[41]
++ reg[40] reg[39] reg[38] reg[37] reg[36] reg[35] reg[34] reg[33] reg[32] reg[31] reg[30] reg[29] reg[28] reg[27] reg[26] reg[25] reg[24]
++ reg[23] reg[22] reg[21] reg[20] reg[19] reg[18] reg[17] reg[16] reg[15] reg[14] reg[13] reg[12] reg[11] reg[10] reg[9] reg[8] reg[7]
++ reg[6] reg[5] reg[4] reg[3] reg[2] reg[1] reg[0] uo_out[0] shift_reg
+x2 reg[170] reg[169] reg[168] reg[174] reg[173] reg[172] VAPWR bus_B[6] bus_B[5] ua[5] bus_B[3] ua[4] bus_B[1] VDPWR VGND bus_A[6]
++ ua[3] bus_A[4] ua[2] bus_A[2] ua[1] reg[22] reg[20] reg[18] reg[23] reg[21] reg[19] reg[11] reg[9] reg[7] reg[10] reg[8] reg[6] reg[65]
++ reg[63] reg[61] reg[64] reg[62] reg[60] reg[71] reg[69] reg[67] reg[70] reg[68] reg[66] reg[183] reg[182] reg[191] reg[190] reg[113]
++ reg[111] reg[109] reg[112] reg[110] reg[108] reg[119] reg[117] reg[115] reg[118] reg[116] reg[114] reg[76] reg[74] reg[72] reg[77] reg[75]
++ reg[73] reg[83] reg[81] reg[79] reg[82] reg[80] reg[78] ua[0] reg[89] reg[87] reg[85] reg[88] reg[86] reg[84] reg[167] reg[166] reg[179]
++ reg[178] reg[165] reg[164] reg[177] reg[176] reg[94] reg[92] reg[90] reg[95] reg[93] reg[91] reg[101] reg[99] reg[97] reg[100] reg[98]
++ reg[96] reg[107] reg[105] reg[103] reg[106] reg[104] reg[102] reg[35] reg[33] reg[31] reg[34] reg[32] reg[30] reg[47] reg[45] reg[43]
++ reg[46] reg[44] reg[42] reg[59] reg[57] reg[55] reg[58] reg[56] reg[54] reg[163] reg[162] reg[181] reg[180] reg[53] reg[51] reg[49]
++ reg[52] reg[50] reg[48] reg[171] reg[175] reg[29] reg[27] reg[25] reg[28] reg[26] reg[24] reg[41] reg[39] reg[37] reg[40] reg[38] reg[36]
++ reg[149] reg[147] reg[145] reg[148] reg[146] reg[144] reg[137] reg[135] reg[133] reg[136] reg[134] reg[132] reg[125] reg[123] reg[121]
++ reg[124] reg[122] reg[120] reg[158] reg[187] reg[131] reg[129] reg[127] reg[130] reg[128] reg[126] reg[156] reg[157] reg[188] reg[189]
++ reg[155] reg[153] reg[151] reg[154] reg[152] reg[150] reg[143] reg[141] reg[139] reg[142] reg[140] reg[138] reg[159] reg[186] reg[160]
++ reg[161] reg[184] reg[185] reg[5] reg[3] reg[1] reg[4] reg[2] reg[0] reg[17] reg[15] reg[13] reg[16] reg[14] reg[12] mosbius
+xtie_uo[7] uo_out[7] VDPWR VGND sg13cmos5l_tielo
+xtie_uo[6] uo_out[6] VDPWR VGND sg13cmos5l_tielo
+xtie_uo[5] uo_out[5] VDPWR VGND sg13cmos5l_tielo
+xtie_uo[4] uo_out[4] VDPWR VGND sg13cmos5l_tielo
+xtie_uo[3] uo_out[3] VDPWR VGND sg13cmos5l_tielo
+xtie_uo[2] uo_out[2] VDPWR VGND sg13cmos5l_tielo
+xtie_uo[1] uo_out[1] VDPWR VGND sg13cmos5l_tielo
+xtie_uio[7] uio_out[7] VDPWR VGND sg13cmos5l_tielo
+xtie_uio[6] uio_out[6] VDPWR VGND sg13cmos5l_tielo
+xtie_uio[5] uio_out[5] VDPWR VGND sg13cmos5l_tielo
+xtie_uio[4] uio_out[4] VDPWR VGND sg13cmos5l_tielo
+xtie_uio[3] uio_out[3] VDPWR VGND sg13cmos5l_tielo
+xtie_uio[2] uio_out[2] VDPWR VGND sg13cmos5l_tielo
+xtie_uio[1] uio_out[1] VDPWR VGND sg13cmos5l_tielo
+xtie_uio[0] uio_out[0] VDPWR VGND sg13cmos5l_tielo
+xtie_oe[7] uio_oe[7] VDPWR VGND sg13cmos5l_tielo
+xtie_oe[6] uio_oe[6] VDPWR VGND sg13cmos5l_tielo
+xtie_oe[5] uio_oe[5] VDPWR VGND sg13cmos5l_tielo
+xtie_oe[4] uio_oe[4] VDPWR VGND sg13cmos5l_tielo
+xtie_oe[3] uio_oe[3] VDPWR VGND sg13cmos5l_tielo
+xtie_oe[2] uio_oe[2] VDPWR VGND sg13cmos5l_tielo
+xtie_oe[1] uio_oe[1] VDPWR VGND sg13cmos5l_tielo
+xtie_oe[0] uio_oe[0] VDPWR VGND sg13cmos5l_tielo
 **.ends
 
+* expanding   symbol:  shift_reg.sym # of pins=8
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/shift_reg.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/shift_reg.sch
+.subckt shift_reg VPWR dat ena clk rstb VGND reg[191] reg[190] reg[189] reg[188] reg[187] reg[186] reg[185] reg[184] reg[183]
++ reg[182] reg[181] reg[180] reg[179] reg[178] reg[177] reg[176] reg[175] reg[174] reg[173] reg[172] reg[171] reg[170] reg[169] reg[168]
++ reg[167] reg[166] reg[165] reg[164] reg[163] reg[162] reg[161] reg[160] reg[159] reg[158] reg[157] reg[156] reg[155] reg[154] reg[153]
++ reg[152] reg[151] reg[150] reg[149] reg[148] reg[147] reg[146] reg[145] reg[144] reg[143] reg[142] reg[141] reg[140] reg[139] reg[138]
++ reg[137] reg[136] reg[135] reg[134] reg[133] reg[132] reg[131] reg[130] reg[129] reg[128] reg[127] reg[126] reg[125] reg[124] reg[123]
++ reg[122] reg[121] reg[120] reg[119] reg[118] reg[117] reg[116] reg[115] reg[114] reg[113] reg[112] reg[111] reg[110] reg[109] reg[108]
++ reg[107] reg[106] reg[105] reg[104] reg[103] reg[102] reg[101] reg[100] reg[99] reg[98] reg[97] reg[96] reg[95] reg[94] reg[93] reg[92]
++ reg[91] reg[90] reg[89] reg[88] reg[87] reg[86] reg[85] reg[84] reg[83] reg[82] reg[81] reg[80] reg[79] reg[78] reg[77] reg[76] reg[75]
++ reg[74] reg[73] reg[72] reg[71] reg[70] reg[69] reg[68] reg[67] reg[66] reg[65] reg[64] reg[63] reg[62] reg[61] reg[60] reg[59] reg[58]
++ reg[57] reg[56] reg[55] reg[54] reg[53] reg[52] reg[51] reg[50] reg[49] reg[48] reg[47] reg[46] reg[45] reg[44] reg[43] reg[42] reg[41]
++ reg[40] reg[39] reg[38] reg[37] reg[36] reg[35] reg[34] reg[33] reg[32] reg[31] reg[30] reg[29] reg[28] reg[27] reg[26] reg[25] reg[24]
++ reg[23] reg[22] reg[21] reg[20] reg[19] reg[18] reg[17] reg[16] reg[15] reg[14] reg[13] reg[12] reg[11] reg[10] reg[9] reg[8] reg[7]
++ reg[6] reg[5] reg[4] reg[3] reg[2] reg[1] reg[0] out
+*.iopin VPWR
+*.iopin VGND
+*.ipin clk
+*.ipin dat
+*.ipin ena
+*.ipin rstb
+*.opin
+*+ reg[191],reg[190],reg[189],reg[188],reg[187],reg[186],reg[185],reg[184],reg[183],reg[182],reg[181],reg[180],reg[179],reg[178],reg[177],reg[176],reg[175],reg[174],reg[173],reg[172],reg[171],reg[170],reg[169],reg[168],reg[167],reg[166],reg[165],reg[164],reg[163],reg[162],reg[161],reg[160],reg[159],reg[158],reg[157],reg[156],reg[155],reg[154],reg[153],reg[152],reg[151],reg[150],reg[149],reg[148],reg[147],reg[146],reg[145],reg[144],reg[143],reg[142],reg[141],reg[140],reg[139],reg[138],reg[137],reg[136],reg[135],reg[134],reg[133],reg[132],reg[131],reg[130],reg[129],reg[128],reg[127],reg[126],reg[125],reg[124],reg[123],reg[122],reg[121],reg[120],reg[119],reg[118],reg[117],reg[116],reg[115],reg[114],reg[113],reg[112],reg[111],reg[110],reg[109],reg[108],reg[107],reg[106],reg[105],reg[104],reg[103],reg[102],reg[101],reg[100],reg[99],reg[98],reg[97],reg[96],reg[95],reg[94],reg[93],reg[92],reg[91],reg[90],reg[89],reg[88],reg[87],reg[86],reg[85],reg[84],reg[83],reg[82],reg[81],reg[80],reg[79],reg[78],reg[77],reg[76],reg[75],reg[74],reg[73],reg[72],reg[71],reg[70],reg[69],reg[68],reg[67],reg[66],reg[65],reg[64],reg[63],reg[62],reg[61],reg[60],reg[59],reg[58],reg[57],reg[56],reg[55],reg[54],reg[53],reg[52],reg[51],reg[50],reg[49],reg[48],reg[47],reg[46],reg[45],reg[44],reg[43],reg[42],reg[41],reg[40],reg[39],reg[38],reg[37],reg[36],reg[35],reg[34],reg[33],reg[32],reg[31],reg[30],reg[29],reg[28],reg[27],reg[26],reg[25],reg[24],reg[23],reg[22],reg[21],reg[20],reg[19],reg[18],reg[17],reg[16],reg[15],reg[14],reg[13],reg[12],reg[11],reg[10],reg[9],reg[8],reg[7],reg[6],reg[5],reg[4],reg[3],reg[2],reg[1],reg[0]
+*.opin out
+x16 clkb clk VPWR VGND sg13cmos5l_inv_16
+x1 VPWR chain_0 clkb dat rstb ena VGND reg[5] reg[4] reg[3] reg[2] reg[1] reg[0] shift_reg_len6
+x2 VPWR chain_1 clkb chain_0 rstb ena VGND reg[11] reg[10] reg[9] reg[8] reg[7] reg[6] shift_reg_len6
+x3 VPWR chain_2 clkb chain_1 rstb ena VGND reg[17] reg[16] reg[15] reg[14] reg[13] reg[12] shift_reg_len6
+x4 VPWR chain_3 clkb chain_2 rstb ena VGND reg[23] reg[22] reg[21] reg[20] reg[19] reg[18] shift_reg_len6
+x5 VPWR chain_4 clkb chain_3 rstb ena VGND reg[29] reg[28] reg[27] reg[26] reg[25] reg[24] shift_reg_len6
+x6 VPWR chain_5 clkb chain_4 rstb ena VGND reg[35] reg[34] reg[33] reg[32] reg[31] reg[30] shift_reg_len6
+x7 VPWR chain_6 clkb chain_5 rstb ena VGND reg[41] reg[40] reg[39] reg[38] reg[37] reg[36] shift_reg_len6
+x8 VPWR chain_7 clkb chain_6 rstb ena VGND reg[47] reg[46] reg[45] reg[44] reg[43] reg[42] shift_reg_len6
+x9 VPWR chain_8 clkb chain_7 rstb ena VGND reg[53] reg[52] reg[51] reg[50] reg[49] reg[48] shift_reg_len6
+x10 VPWR chain_9 clkb chain_8 rstb ena VGND reg[59] reg[58] reg[57] reg[56] reg[55] reg[54] shift_reg_len6
+x11 VPWR chain_10 clkb chain_9 rstb ena VGND reg[65] reg[64] reg[63] reg[62] reg[61] reg[60] shift_reg_len6
+x12 VPWR chain_11 clkb chain_10 rstb ena VGND reg[71] reg[70] reg[69] reg[68] reg[67] reg[66] shift_reg_len6
+x13 VPWR chain_12 clkb chain_11 rstb ena VGND reg[77] reg[76] reg[75] reg[74] reg[73] reg[72] shift_reg_len6
+x14 VPWR chain_13 clkb chain_12 rstb ena VGND reg[83] reg[82] reg[81] reg[80] reg[79] reg[78] shift_reg_len6
+x15 VPWR chain_14 clkb chain_13 rstb ena VGND reg[89] reg[88] reg[87] reg[86] reg[85] reg[84] shift_reg_len6
+x16 VPWR chain_15 clkb chain_14 rstb ena VGND reg[95] reg[94] reg[93] reg[92] reg[91] reg[90] shift_reg_len6
+x17 VPWR chain_16 clkb chain_15 rstb ena VGND reg[101] reg[100] reg[99] reg[98] reg[97] reg[96] shift_reg_len6
+x18 VPWR chain_17 clkb chain_16 rstb ena VGND reg[107] reg[106] reg[105] reg[104] reg[103] reg[102] shift_reg_len6
+x19 VPWR chain_18 clkb chain_17 rstb ena VGND reg[113] reg[112] reg[111] reg[110] reg[109] reg[108] shift_reg_len6
+x20 VPWR chain_19 clkb chain_18 rstb ena VGND reg[119] reg[118] reg[117] reg[116] reg[115] reg[114] shift_reg_len6
+x21 VPWR chain_20 clkb chain_19 rstb ena VGND reg[125] reg[124] reg[123] reg[122] reg[121] reg[120] shift_reg_len6
+x22 VPWR chain_21 clkb chain_20 rstb ena VGND reg[131] reg[130] reg[129] reg[128] reg[127] reg[126] shift_reg_len6
+x23 VPWR chain_22 clkb chain_21 rstb ena VGND reg[137] reg[136] reg[135] reg[134] reg[133] reg[132] shift_reg_len6
+x24 VPWR chain_23 clkb chain_22 rstb ena VGND reg[143] reg[142] reg[141] reg[140] reg[139] reg[138] shift_reg_len6
+x25 VPWR chain_24 clkb chain_23 rstb ena VGND reg[149] reg[148] reg[147] reg[146] reg[145] reg[144] shift_reg_len6
+x26 VPWR chain_25 clkb chain_24 rstb ena VGND reg[155] reg[154] reg[153] reg[152] reg[151] reg[150] shift_reg_len6
+x27 VPWR chain_26 clkb chain_25 rstb ena VGND reg[161] reg[160] reg[159] reg[158] reg[157] reg[156] shift_reg_len6
+x28 VPWR chain_27 clkb chain_26 rstb ena VGND reg[167] reg[166] reg[165] reg[164] reg[163] reg[162] shift_reg_len6
+x29 VPWR chain_28 clkb chain_27 rstb ena VGND reg[173] reg[172] reg[171] reg[170] reg[169] reg[168] shift_reg_len6
+x30 VPWR chain_29 clkb chain_28 rstb ena VGND reg[179] reg[178] reg[177] reg[176] reg[175] reg[174] shift_reg_len6
+x31 VPWR chain_30 clkb chain_29 rstb ena VGND reg[185] reg[184] reg[183] reg[182] reg[181] reg[180] shift_reg_len6
+x32 VPWR out clkb chain_30 rstb ena VGND reg[191] reg[190] reg[189] reg[188] reg[187] reg[186] shift_reg_len6
+.ends
+
+
 * expanding   symbol:  mosbius.sym # of pins=54
-** sym_path: /work/xschem/mosbius.sym
-** sch_path: /work/xschem/mosbius.sch
-.subckt mosbius cfga_vapwr[6] cfga_vapwr[5] cfga_vapwr[4] cfga_vapwr[3] cfga_vapwr[2] cfga_vapwr[1] VAPWR cfga_vgnd[6]
-+ cfga_vgnd[5] cfga_vgnd[4] cfga_vgnd[3] cfga_vgnd[2] cfga_vgnd[1] VDPWR VGND bus_A[5] bus_A[4] bus_A[3] bus_A[2] bus_A[1] cfga_otan_inp[3]
-+ cfga_otan_inp[2] cfga_otan_inp[1] cfgb_otan_inm[3] cfgb_otan_inm[2] cfgb_otan_inm[1] cfga_otan_out[6] cfga_otan_out[5] cfga_otan_out[4]
-+ cfga_otan_out[3] cfga_otan_out[2] cfga_otan_out[1] cfga_mirn_a[6] cfga_mirn_a[5] cfga_mirn_a[4] cfga_mirn_a[3] cfga_mirn_a[2] cfga_mirn_a[1]
-+ cfgb_mirn_b[6] cfgb_mirn_b[5] cfgb_mirn_b[4] cfgb_mirn_b[3] cfgb_mirn_b[2] cfgb_mirn_b[1] ctrl_otan_tail[1] ctrl_otan_tail[0] ctrl_otan_diode
-+ cfga_mirp_a[6] cfga_mirp_a[5] cfga_mirp_a[4] cfga_mirp_a[3] cfga_mirp_a[2] cfga_mirp_a[1] cfgb_mirp_b[6] cfgb_mirp_b[5] cfgb_mirp_b[4]
-+ cfgb_mirp_b[3] cfgb_mirp_b[2] cfgb_mirp_b[1] cfga_dpn_inp[3] cfga_dpn_inp[2] cfga_dpn_inp[1] cfgb_dpn_inm[3] cfgb_dpn_inm[2] cfgb_dpn_inm[1]
-+ cfga_dpn_outp[6] cfga_dpn_outp[5] cfga_dpn_outp[4] cfga_dpn_outp[3] cfga_dpn_outp[2] cfga_dpn_outp[1] ibias cfgb_dpn_outm[6] cfgb_dpn_outm[5]
-+ cfgb_dpn_outm[4] cfgb_dpn_outm[3] cfgb_dpn_outm[2] cfgb_dpn_outm[1] ctrl_mirp_a[1] ctrl_mirp_a[0] ctrl_mirn_a[1] ctrl_mirn_a[0] ctrl_mirp_b[1]
-+ ctrl_mirp_b[0] ctrl_mirn_b[1] ctrl_mirn_b[0] cfga_dpp_inp[3] cfga_dpp_inp[2] cfga_dpp_inp[1] cfgb_dpp_inm[3] cfgb_dpp_inm[2] cfgb_dpp_inm[1]
-+ cfga_dpp_outp[6] cfga_dpp_outp[5] cfga_dpp_outp[4] cfga_dpp_outp[3] cfga_dpp_outp[2] cfga_dpp_outp[1] cfgb_dpp_outm[6] cfgb_dpp_outm[5]
-+ cfgb_dpp_outm[4] cfgb_dpp_outm[3] cfgb_dpp_outm[2] cfgb_dpp_outm[1] cfga_nfeta_d[6] cfga_nfeta_d[5] cfga_nfeta_d[4] cfga_nfeta_d[3]
-+ cfga_nfeta_d[2] cfga_nfeta_d[1] cfgb_nfetb_d[6] cfgb_nfetb_d[5] cfgb_nfetb_d[4] cfgb_nfetb_d[3] cfgb_nfetb_d[2] cfgb_nfetb_d[1] cfga_nfeta_g[6]
-+ cfga_nfeta_g[5] cfga_nfeta_g[4] cfga_nfeta_g[3] cfga_nfeta_g[2] cfga_nfeta_g[1] ctrl_dpp_tail[1] ctrl_dpp_tail[0] ctrl_dpn_tail[1]
-+ ctrl_dpn_tail[0] cfgb_nfetb_g[6] cfgb_nfetb_g[5] cfgb_nfetb_g[4] cfgb_nfetb_g[3] cfgb_nfetb_g[2] cfgb_nfetb_g[1] ctrl_dpp_source ctrl_dpn_source
-+ cfga_nfeta_s[6] cfga_nfeta_s[5] cfga_nfeta_s[4] cfga_nfeta_s[3] cfga_nfeta_s[2] cfga_nfeta_s[1] cfgb_nfetb_s[6] cfgb_nfetb_s[5] cfgb_nfetb_s[4]
-+ cfgb_nfetb_s[3] cfgb_nfetb_s[2] cfgb_nfetb_s[1] cfga_pfeta_d[6] cfga_pfeta_d[5] cfga_pfeta_d[4] cfga_pfeta_d[3] cfga_pfeta_d[2] cfga_pfeta_d[1]
-+ cfgb_pfetb_d[6] cfgb_pfetb_d[5] cfgb_pfetb_d[4] cfgb_pfetb_d[3] cfgb_pfetb_d[2] cfgb_pfetb_d[1] cfga_pfeta_g[6] cfga_pfeta_g[5] cfga_pfeta_g[4]
-+ cfga_pfeta_g[3] cfga_pfeta_g[2] cfga_pfeta_g[1] ctrl_pfeta_source ctrl_nfeta_source cfgb_pfetb_g[6] cfgb_pfetb_g[5] cfgb_pfetb_g[4]
-+ cfgb_pfetb_g[3] cfgb_pfetb_g[2] cfgb_pfetb_g[1] ctrl_pfeta_width[1] ctrl_pfeta_width[0] ctrl_nfeta_width[1] ctrl_nfeta_width[0] cfga_pfeta_s[6]
-+ cfga_pfeta_s[5] cfga_pfeta_s[4] cfga_pfeta_s[3] cfga_pfeta_s[2] cfga_pfeta_s[1] cfgb_pfetb_s[6] cfgb_pfetb_s[5] cfgb_pfetb_s[4] cfgb_pfetb_s[3]
-+ cfgb_pfetb_s[2] cfgb_pfetb_s[1] ctrl_pfetb_source ctrl_nfetb_source ctrl_pfetb_width[1] ctrl_pfetb_width[0] ctrl_nfetb_width[1]
-+ ctrl_nfetb_width[0] cfg_bus_short[6] cfg_bus_short[5] cfg_bus_short[4] cfg_bus_short[3] cfg_bus_short[2] cfg_bus_short[1] cfg_bus_ext[5]
-+ cfg_bus_ext[4] cfg_bus_ext[3] cfg_bus_ext[2] cfg_bus_ext[1]
-*.ipin cfga_vapwr[6],cfga_vapwr[5],cfga_vapwr[4],cfga_vapwr[3],cfga_vapwr[2],cfga_vapwr[1]
-*.ipin cfga_vgnd[6],cfga_vgnd[5],cfga_vgnd[4],cfga_vgnd[3],cfga_vgnd[2],cfga_vgnd[1]
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mosbius.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mosbius.sch
+.subckt mosbius cfg_bus_pwr[6] cfg_bus_pwr[5] cfg_bus_pwr[4] cfg_bus_pwr[3] cfg_bus_pwr[2] cfg_bus_pwr[1] VAPWR bus_B[6] bus_B[5]
++ bus_B[4] bus_B[3] bus_B[2] bus_B[1] VDPWR VGND bus_A[6] bus_A[5] bus_A[4] bus_A[3] bus_A[2] bus_A[1] cfga_otan_inp[3] cfga_otan_inp[2]
++ cfga_otan_inp[1] cfgb_otan_inm[3] cfgb_otan_inm[2] cfgb_otan_inm[1] cfga_otan_outp[6] cfga_otan_outp[5] cfga_otan_outp[4] cfga_otan_outp[3]
++ cfga_otan_outp[2] cfga_otan_outp[1] cfga_mirn_a[6] cfga_mirn_a[5] cfga_mirn_a[4] cfga_mirn_a[3] cfga_mirn_a[2] cfga_mirn_a[1] cfgb_mirn_b[6]
++ cfgb_mirn_b[5] cfgb_mirn_b[4] cfgb_mirn_b[3] cfgb_mirn_b[2] cfgb_mirn_b[1] ctrl_otan_tail[1] ctrl_otan_tail[0] ctrl_otan_mode[1]
++ ctrl_otan_mode[0] cfga_mirp_a[6] cfga_mirp_a[5] cfga_mirp_a[4] cfga_mirp_a[3] cfga_mirp_a[2] cfga_mirp_a[1] cfgb_mirp_b[6] cfgb_mirp_b[5]
++ cfgb_mirp_b[4] cfgb_mirp_b[3] cfgb_mirp_b[2] cfgb_mirp_b[1] cfga_dpn_inp[3] cfga_dpn_inp[2] cfga_dpn_inp[1] cfgb_dpn_inm[3] cfgb_dpn_inm[2]
++ cfgb_dpn_inm[1] cfga_dpn_outp[6] cfga_dpn_outp[5] cfga_dpn_outp[4] cfga_dpn_outp[3] cfga_dpn_outp[2] cfga_dpn_outp[1] ibias cfgb_dpn_outm[6]
++ cfgb_dpn_outm[5] cfgb_dpn_outm[4] cfgb_dpn_outm[3] cfgb_dpn_outm[2] cfgb_dpn_outm[1] ctrl_mirp_a[1] ctrl_mirp_a[0] ctrl_mirn_a[1] ctrl_mirn_a[0]
++ ctrl_mirp_b[1] ctrl_mirp_b[0] ctrl_mirn_b[1] ctrl_mirn_b[0] cfga_dpp_inp[3] cfga_dpp_inp[2] cfga_dpp_inp[1] cfgb_dpp_inm[3] cfgb_dpp_inm[2]
++ cfgb_dpp_inm[1] cfga_dpp_outp[6] cfga_dpp_outp[5] cfga_dpp_outp[4] cfga_dpp_outp[3] cfga_dpp_outp[2] cfga_dpp_outp[1] cfgb_dpp_outm[6]
++ cfgb_dpp_outm[5] cfgb_dpp_outm[4] cfgb_dpp_outm[3] cfgb_dpp_outm[2] cfgb_dpp_outm[1] cfga_nfeta_d[6] cfga_nfeta_d[5] cfga_nfeta_d[4]
++ cfga_nfeta_d[3] cfga_nfeta_d[2] cfga_nfeta_d[1] cfgb_nfetb_d[6] cfgb_nfetb_d[5] cfgb_nfetb_d[4] cfgb_nfetb_d[3] cfgb_nfetb_d[2] cfgb_nfetb_d[1]
++ cfga_nfeta_g[6] cfga_nfeta_g[5] cfga_nfeta_g[4] cfga_nfeta_g[3] cfga_nfeta_g[2] cfga_nfeta_g[1] ctrl_dpp_tail[1] ctrl_dpp_tail[0]
++ ctrl_dpn_tail[1] ctrl_dpn_tail[0] cfgb_nfetb_g[6] cfgb_nfetb_g[5] cfgb_nfetb_g[4] cfgb_nfetb_g[3] cfgb_nfetb_g[2] cfgb_nfetb_g[1] ctrl_dpp_source
++ ctrl_dpn_source cfga_nfeta_s[6] cfga_nfeta_s[5] cfga_nfeta_s[4] cfga_nfeta_s[3] cfga_nfeta_s[2] cfga_nfeta_s[1] cfgb_nfetb_s[6] cfgb_nfetb_s[5]
++ cfgb_nfetb_s[4] cfgb_nfetb_s[3] cfgb_nfetb_s[2] cfgb_nfetb_s[1] cfga_pfeta_d[6] cfga_pfeta_d[5] cfga_pfeta_d[4] cfga_pfeta_d[3] cfga_pfeta_d[2]
++ cfga_pfeta_d[1] cfgb_pfetb_d[6] cfgb_pfetb_d[5] cfgb_pfetb_d[4] cfgb_pfetb_d[3] cfgb_pfetb_d[2] cfgb_pfetb_d[1] cfga_pfeta_g[6] cfga_pfeta_g[5]
++ cfga_pfeta_g[4] cfga_pfeta_g[3] cfga_pfeta_g[2] cfga_pfeta_g[1] ctrl_pfeta_source ctrl_nfeta_source cfgb_pfetb_g[6] cfgb_pfetb_g[5]
++ cfgb_pfetb_g[4] cfgb_pfetb_g[3] cfgb_pfetb_g[2] cfgb_pfetb_g[1] ctrl_pfeta_width[1] ctrl_pfeta_width[0] ctrl_nfeta_width[1] ctrl_nfeta_width[0]
++ cfga_pfeta_s[6] cfga_pfeta_s[5] cfga_pfeta_s[4] cfga_pfeta_s[3] cfga_pfeta_s[2] cfga_pfeta_s[1] cfgb_pfetb_s[6] cfgb_pfetb_s[5] cfgb_pfetb_s[4]
++ cfgb_pfetb_s[3] cfgb_pfetb_s[2] cfgb_pfetb_s[1] ctrl_pfetb_source ctrl_nfetb_source ctrl_pfetb_width[1] ctrl_pfetb_width[0] ctrl_nfetb_width[1]
++ ctrl_nfetb_width[0] cfg_bus_short[6] cfg_bus_short[5] cfg_bus_short[4] cfg_bus_short[3] cfg_bus_short[2] cfg_bus_short[1] cfgb_otan_outm[6]
++ cfgb_otan_outm[5] cfgb_otan_outm[4] cfgb_otan_outm[3] cfgb_otan_outm[2] cfgb_otan_outm[1]
 *.ipin cfga_otan_inp[3],cfga_otan_inp[2],cfga_otan_inp[1]
-*.ipin cfga_otan_out[6],cfga_otan_out[5],cfga_otan_out[4],cfga_otan_out[3],cfga_otan_out[2],cfga_otan_out[1]
+*.ipin cfga_otan_outp[6],cfga_otan_outp[5],cfga_otan_outp[4],cfga_otan_outp[3],cfga_otan_outp[2],cfga_otan_outp[1]
 *.ipin cfga_mirn_a[6],cfga_mirn_a[5],cfga_mirn_a[4],cfga_mirn_a[3],cfga_mirn_a[2],cfga_mirn_a[1]
 *.ipin cfga_mirp_a[6],cfga_mirp_a[5],cfga_mirp_a[4],cfga_mirp_a[3],cfga_mirp_a[2],cfga_mirp_a[1]
 *.ipin cfga_dpn_inp[3],cfga_dpn_inp[2],cfga_dpn_inp[1]
@@ -114,7 +188,7 @@ x1 VDPWR ui_in[0] ui_in[1] clk ui_in[2] VGND reg[195] reg[194] reg[193] reg[192]
 *.ipin ibias
 *.ipin cfg_bus_short[6],cfg_bus_short[5],cfg_bus_short[4],cfg_bus_short[3],cfg_bus_short[2],cfg_bus_short[1]
 *.ipin ctrl_otan_tail[1],ctrl_otan_tail[0]
-*.ipin ctrl_otan_diode
+*.ipin ctrl_otan_mode[1],ctrl_otan_mode[0]
 *.ipin ctrl_mirn_a[1],ctrl_mirn_a[0]
 *.ipin ctrl_mirn_b[1],ctrl_mirn_b[0]
 *.ipin ctrl_mirp_a[1],ctrl_mirp_a[0]
@@ -134,172 +208,163 @@ x1 VDPWR ui_in[0] ui_in[1] clk ui_in[2] VGND reg[195] reg[194] reg[193] reg[192]
 *.iopin VAPWR
 *.iopin VDPWR
 *.iopin VGND
-*.iopin bus_A[5],bus_A[4],bus_A[3],bus_A[2],bus_A[1]
-*.ipin cfg_bus_ext[5],cfg_bus_ext[4],cfg_bus_ext[3],cfg_bus_ext[2],cfg_bus_ext[1]
+*.iopin bus_A[6],bus_A[5],bus_A[4],bus_A[3],bus_A[2],bus_A[1]
+*.ipin cfgb_otan_outm[6],cfgb_otan_outm[5],cfgb_otan_outm[4],cfgb_otan_outm[3],cfgb_otan_outm[2],cfgb_otan_outm[1]
+*.iopin bus_B[6],bus_B[5],bus_B[4],bus_B[3],bus_B[2],bus_B[1]
+*.ipin cfg_bus_pwr[6],cfg_bus_pwr[5],cfg_bus_pwr[4],cfg_bus_pwr[3],cfg_bus_pwr[2],cfg_bus_pwr[1]
 x2 VAPWR VDPWR ibias ibias_p xpt_mirn_a xpt_mirn_b ctrl_mirn_a[1] ctrl_mirn_a[0] ctrl_mirn_b[1] ctrl_mirn_b[0] VGND mirror_n
-x10[6] VGND VDPWR VAPWR cfga_vapwr[6] VAPWR bus_A_int[6] mosbius_asw_3v3
-x10[5] VGND VDPWR VAPWR cfga_vapwr[5] VAPWR bus_A_int[5] mosbius_asw_3v3
-x10[4] VGND VDPWR VAPWR cfga_vapwr[4] VAPWR bus_A_int[4] mosbius_asw_3v3
-x10[3] VGND VDPWR VAPWR cfga_vapwr[3] VAPWR bus_A_int[3] mosbius_asw_3v3
-x10[2] VGND VDPWR VAPWR cfga_vapwr[2] VAPWR bus_A_int[2] mosbius_asw_3v3
-x10[1] VGND VDPWR VAPWR cfga_vapwr[1] VAPWR bus_A_int[1] mosbius_asw_3v3
-x11[6] VGND VDPWR VAPWR cfga_vgnd[6] VGND bus_A_int[6] mosbius_asw_3v3
-x11[5] VGND VDPWR VAPWR cfga_vgnd[5] VGND bus_A_int[5] mosbius_asw_3v3
-x11[4] VGND VDPWR VAPWR cfga_vgnd[4] VGND bus_A_int[4] mosbius_asw_3v3
-x11[3] VGND VDPWR VAPWR cfga_vgnd[3] VGND bus_A_int[3] mosbius_asw_3v3
-x11[2] VGND VDPWR VAPWR cfga_vgnd[2] VGND bus_A_int[2] mosbius_asw_3v3
-x11[1] VGND VDPWR VAPWR cfga_vgnd[1] VGND bus_A_int[1] mosbius_asw_3v3
-x12[3] VGND VDPWR VAPWR cfga_otan_inp[3] xpt_otan_inp bus_A_int[3] mosbius_asw_3v3
-x12[2] VGND VDPWR VAPWR cfga_otan_inp[2] xpt_otan_inp bus_A_int[2] mosbius_asw_3v3
-x12[1] VGND VDPWR VAPWR cfga_otan_inp[1] xpt_otan_inp bus_A_int[1] mosbius_asw_3v3
-x13[6] VGND VDPWR VAPWR cfga_otan_out[6] xpt_otan_out bus_A_int[6] mosbius_asw_3v3
-x13[5] VGND VDPWR VAPWR cfga_otan_out[5] xpt_otan_out bus_A_int[5] mosbius_asw_3v3
-x13[4] VGND VDPWR VAPWR cfga_otan_out[4] xpt_otan_out bus_A_int[4] mosbius_asw_3v3
-x13[3] VGND VDPWR VAPWR cfga_otan_out[3] xpt_otan_out bus_A_int[3] mosbius_asw_3v3
-x13[2] VGND VDPWR VAPWR cfga_otan_out[2] xpt_otan_out bus_A_int[2] mosbius_asw_3v3
-x13[1] VGND VDPWR VAPWR cfga_otan_out[1] xpt_otan_out bus_A_int[1] mosbius_asw_3v3
-x14[6] VGND VDPWR VAPWR cfga_mirn_a[6] xpt_mirn_a bus_A_int[6] mosbius_asw_3v3
-x14[5] VGND VDPWR VAPWR cfga_mirn_a[5] xpt_mirn_a bus_A_int[5] mosbius_asw_3v3
-x14[4] VGND VDPWR VAPWR cfga_mirn_a[4] xpt_mirn_a bus_A_int[4] mosbius_asw_3v3
-x14[3] VGND VDPWR VAPWR cfga_mirn_a[3] xpt_mirn_a bus_A_int[3] mosbius_asw_3v3
-x14[2] VGND VDPWR VAPWR cfga_mirn_a[2] xpt_mirn_a bus_A_int[2] mosbius_asw_3v3
-x14[1] VGND VDPWR VAPWR cfga_mirn_a[1] xpt_mirn_a bus_A_int[1] mosbius_asw_3v3
-x15[6] VGND VDPWR VAPWR cfga_mirp_a[6] xpt_mirp_a bus_A_int[6] mosbius_asw_3v3
-x15[5] VGND VDPWR VAPWR cfga_mirp_a[5] xpt_mirp_a bus_A_int[5] mosbius_asw_3v3
-x15[4] VGND VDPWR VAPWR cfga_mirp_a[4] xpt_mirp_a bus_A_int[4] mosbius_asw_3v3
-x15[3] VGND VDPWR VAPWR cfga_mirp_a[3] xpt_mirp_a bus_A_int[3] mosbius_asw_3v3
-x15[2] VGND VDPWR VAPWR cfga_mirp_a[2] xpt_mirp_a bus_A_int[2] mosbius_asw_3v3
-x15[1] VGND VDPWR VAPWR cfga_mirp_a[1] xpt_mirp_a bus_A_int[1] mosbius_asw_3v3
-x16[3] VGND VDPWR VAPWR cfga_dpn_inp[3] xpt_dpn_inp bus_A_int[3] mosbius_asw_3v3
-x16[2] VGND VDPWR VAPWR cfga_dpn_inp[2] xpt_dpn_inp bus_A_int[2] mosbius_asw_3v3
-x16[1] VGND VDPWR VAPWR cfga_dpn_inp[1] xpt_dpn_inp bus_A_int[1] mosbius_asw_3v3
-x17[6] VGND VDPWR VAPWR cfga_dpn_outp[6] xpt_dpn_outp bus_A_int[6] mosbius_asw_3v3
-x17[5] VGND VDPWR VAPWR cfga_dpn_outp[5] xpt_dpn_outp bus_A_int[5] mosbius_asw_3v3
-x17[4] VGND VDPWR VAPWR cfga_dpn_outp[4] xpt_dpn_outp bus_A_int[4] mosbius_asw_3v3
-x17[3] VGND VDPWR VAPWR cfga_dpn_outp[3] xpt_dpn_outp bus_A_int[3] mosbius_asw_3v3
-x17[2] VGND VDPWR VAPWR cfga_dpn_outp[2] xpt_dpn_outp bus_A_int[2] mosbius_asw_3v3
-x17[1] VGND VDPWR VAPWR cfga_dpn_outp[1] xpt_dpn_outp bus_A_int[1] mosbius_asw_3v3
-x18[3] VGND VDPWR VAPWR cfga_dpp_inp[3] xpt_dpp_inp bus_A_int[3] mosbius_asw_3v3
-x18[2] VGND VDPWR VAPWR cfga_dpp_inp[2] xpt_dpp_inp bus_A_int[2] mosbius_asw_3v3
-x18[1] VGND VDPWR VAPWR cfga_dpp_inp[1] xpt_dpp_inp bus_A_int[1] mosbius_asw_3v3
-x19[6] VGND VDPWR VAPWR cfga_dpp_outp[6] xpt_dpp_outp bus_A_int[6] mosbius_asw_3v3
-x19[5] VGND VDPWR VAPWR cfga_dpp_outp[5] xpt_dpp_outp bus_A_int[5] mosbius_asw_3v3
-x19[4] VGND VDPWR VAPWR cfga_dpp_outp[4] xpt_dpp_outp bus_A_int[4] mosbius_asw_3v3
-x19[3] VGND VDPWR VAPWR cfga_dpp_outp[3] xpt_dpp_outp bus_A_int[3] mosbius_asw_3v3
-x19[2] VGND VDPWR VAPWR cfga_dpp_outp[2] xpt_dpp_outp bus_A_int[2] mosbius_asw_3v3
-x19[1] VGND VDPWR VAPWR cfga_dpp_outp[1] xpt_dpp_outp bus_A_int[1] mosbius_asw_3v3
-x20[6] VGND VDPWR VAPWR cfga_nfeta_d[6] xpt_nfeta_d bus_A_int[6] mosbius_asw_3v3
-x20[5] VGND VDPWR VAPWR cfga_nfeta_d[5] xpt_nfeta_d bus_A_int[5] mosbius_asw_3v3
-x20[4] VGND VDPWR VAPWR cfga_nfeta_d[4] xpt_nfeta_d bus_A_int[4] mosbius_asw_3v3
-x20[3] VGND VDPWR VAPWR cfga_nfeta_d[3] xpt_nfeta_d bus_A_int[3] mosbius_asw_3v3
-x20[2] VGND VDPWR VAPWR cfga_nfeta_d[2] xpt_nfeta_d bus_A_int[2] mosbius_asw_3v3
-x20[1] VGND VDPWR VAPWR cfga_nfeta_d[1] xpt_nfeta_d bus_A_int[1] mosbius_asw_3v3
-x21[6] VGND VDPWR VAPWR cfga_nfeta_g[6] xpt_nfeta_g bus_A_int[6] mosbius_asw_3v3
-x21[5] VGND VDPWR VAPWR cfga_nfeta_g[5] xpt_nfeta_g bus_A_int[5] mosbius_asw_3v3
-x21[4] VGND VDPWR VAPWR cfga_nfeta_g[4] xpt_nfeta_g bus_A_int[4] mosbius_asw_3v3
-x21[3] VGND VDPWR VAPWR cfga_nfeta_g[3] xpt_nfeta_g bus_A_int[3] mosbius_asw_3v3
-x21[2] VGND VDPWR VAPWR cfga_nfeta_g[2] xpt_nfeta_g bus_A_int[2] mosbius_asw_3v3
-x21[1] VGND VDPWR VAPWR cfga_nfeta_g[1] xpt_nfeta_g bus_A_int[1] mosbius_asw_3v3
-x22[6] VGND VDPWR VAPWR cfga_nfeta_s[6] xpt_nfeta_s bus_A_int[6] mosbius_asw_3v3
-x22[5] VGND VDPWR VAPWR cfga_nfeta_s[5] xpt_nfeta_s bus_A_int[5] mosbius_asw_3v3
-x22[4] VGND VDPWR VAPWR cfga_nfeta_s[4] xpt_nfeta_s bus_A_int[4] mosbius_asw_3v3
-x22[3] VGND VDPWR VAPWR cfga_nfeta_s[3] xpt_nfeta_s bus_A_int[3] mosbius_asw_3v3
-x22[2] VGND VDPWR VAPWR cfga_nfeta_s[2] xpt_nfeta_s bus_A_int[2] mosbius_asw_3v3
-x22[1] VGND VDPWR VAPWR cfga_nfeta_s[1] xpt_nfeta_s bus_A_int[1] mosbius_asw_3v3
-x23[6] VGND VDPWR VAPWR cfga_pfeta_d[6] xpt_pfeta_d bus_A_int[6] mosbius_asw_3v3
-x23[5] VGND VDPWR VAPWR cfga_pfeta_d[5] xpt_pfeta_d bus_A_int[5] mosbius_asw_3v3
-x23[4] VGND VDPWR VAPWR cfga_pfeta_d[4] xpt_pfeta_d bus_A_int[4] mosbius_asw_3v3
-x23[3] VGND VDPWR VAPWR cfga_pfeta_d[3] xpt_pfeta_d bus_A_int[3] mosbius_asw_3v3
-x23[2] VGND VDPWR VAPWR cfga_pfeta_d[2] xpt_pfeta_d bus_A_int[2] mosbius_asw_3v3
-x23[1] VGND VDPWR VAPWR cfga_pfeta_d[1] xpt_pfeta_d bus_A_int[1] mosbius_asw_3v3
-x24[6] VGND VDPWR VAPWR cfga_pfeta_g[6] xpt_pfeta_g bus_A_int[6] mosbius_asw_3v3
-x24[5] VGND VDPWR VAPWR cfga_pfeta_g[5] xpt_pfeta_g bus_A_int[5] mosbius_asw_3v3
-x24[4] VGND VDPWR VAPWR cfga_pfeta_g[4] xpt_pfeta_g bus_A_int[4] mosbius_asw_3v3
-x24[3] VGND VDPWR VAPWR cfga_pfeta_g[3] xpt_pfeta_g bus_A_int[3] mosbius_asw_3v3
-x24[2] VGND VDPWR VAPWR cfga_pfeta_g[2] xpt_pfeta_g bus_A_int[2] mosbius_asw_3v3
-x24[1] VGND VDPWR VAPWR cfga_pfeta_g[1] xpt_pfeta_g bus_A_int[1] mosbius_asw_3v3
-x25[6] VGND VDPWR VAPWR cfga_pfeta_s[6] xpt_pfeta_s bus_A_int[6] mosbius_asw_3v3
-x25[5] VGND VDPWR VAPWR cfga_pfeta_s[5] xpt_pfeta_s bus_A_int[5] mosbius_asw_3v3
-x25[4] VGND VDPWR VAPWR cfga_pfeta_s[4] xpt_pfeta_s bus_A_int[4] mosbius_asw_3v3
-x25[3] VGND VDPWR VAPWR cfga_pfeta_s[3] xpt_pfeta_s bus_A_int[3] mosbius_asw_3v3
-x25[2] VGND VDPWR VAPWR cfga_pfeta_s[2] xpt_pfeta_s bus_A_int[2] mosbius_asw_3v3
-x25[1] VGND VDPWR VAPWR cfga_pfeta_s[1] xpt_pfeta_s bus_A_int[1] mosbius_asw_3v3
-x28[3] VGND VDPWR VAPWR cfgb_otan_inm[3] xpt_otan_inm bus_B_int[3] mosbius_asw_3v3
-x28[2] VGND VDPWR VAPWR cfgb_otan_inm[2] xpt_otan_inm bus_B_int[2] mosbius_asw_3v3
-x28[1] VGND VDPWR VAPWR cfgb_otan_inm[1] xpt_otan_inm bus_B_int[1] mosbius_asw_3v3
-x30[6] VGND VDPWR VAPWR cfgb_mirn_b[6] xpt_mirn_b bus_B_int[6] mosbius_asw_3v3
-x30[5] VGND VDPWR VAPWR cfgb_mirn_b[5] xpt_mirn_b bus_B_int[5] mosbius_asw_3v3
-x30[4] VGND VDPWR VAPWR cfgb_mirn_b[4] xpt_mirn_b bus_B_int[4] mosbius_asw_3v3
-x30[3] VGND VDPWR VAPWR cfgb_mirn_b[3] xpt_mirn_b bus_B_int[3] mosbius_asw_3v3
-x30[2] VGND VDPWR VAPWR cfgb_mirn_b[2] xpt_mirn_b bus_B_int[2] mosbius_asw_3v3
-x30[1] VGND VDPWR VAPWR cfgb_mirn_b[1] xpt_mirn_b bus_B_int[1] mosbius_asw_3v3
-x31[6] VGND VDPWR VAPWR cfgb_mirp_b[6] xpt_mirp_b bus_B_int[6] mosbius_asw_3v3
-x31[5] VGND VDPWR VAPWR cfgb_mirp_b[5] xpt_mirp_b bus_B_int[5] mosbius_asw_3v3
-x31[4] VGND VDPWR VAPWR cfgb_mirp_b[4] xpt_mirp_b bus_B_int[4] mosbius_asw_3v3
-x31[3] VGND VDPWR VAPWR cfgb_mirp_b[3] xpt_mirp_b bus_B_int[3] mosbius_asw_3v3
-x31[2] VGND VDPWR VAPWR cfgb_mirp_b[2] xpt_mirp_b bus_B_int[2] mosbius_asw_3v3
-x31[1] VGND VDPWR VAPWR cfgb_mirp_b[1] xpt_mirp_b bus_B_int[1] mosbius_asw_3v3
-x32[3] VGND VDPWR VAPWR cfgb_dpn_inm[3] xpt_dpn_inm bus_B_int[3] mosbius_asw_3v3
-x32[2] VGND VDPWR VAPWR cfgb_dpn_inm[2] xpt_dpn_inm bus_B_int[2] mosbius_asw_3v3
-x32[1] VGND VDPWR VAPWR cfgb_dpn_inm[1] xpt_dpn_inm bus_B_int[1] mosbius_asw_3v3
-x33[6] VGND VDPWR VAPWR cfgb_dpn_outm[6] xpt_dpn_outm bus_B_int[6] mosbius_asw_3v3
-x33[5] VGND VDPWR VAPWR cfgb_dpn_outm[5] xpt_dpn_outm bus_B_int[5] mosbius_asw_3v3
-x33[4] VGND VDPWR VAPWR cfgb_dpn_outm[4] xpt_dpn_outm bus_B_int[4] mosbius_asw_3v3
-x33[3] VGND VDPWR VAPWR cfgb_dpn_outm[3] xpt_dpn_outm bus_B_int[3] mosbius_asw_3v3
-x33[2] VGND VDPWR VAPWR cfgb_dpn_outm[2] xpt_dpn_outm bus_B_int[2] mosbius_asw_3v3
-x33[1] VGND VDPWR VAPWR cfgb_dpn_outm[1] xpt_dpn_outm bus_B_int[1] mosbius_asw_3v3
-x34[3] VGND VDPWR VAPWR cfgb_dpp_inm[3] xpt_dpp_inm bus_B_int[3] mosbius_asw_3v3
-x34[2] VGND VDPWR VAPWR cfgb_dpp_inm[2] xpt_dpp_inm bus_B_int[2] mosbius_asw_3v3
-x34[1] VGND VDPWR VAPWR cfgb_dpp_inm[1] xpt_dpp_inm bus_B_int[1] mosbius_asw_3v3
-x35[6] VGND VDPWR VAPWR cfgb_dpp_outm[6] xpt_dpp_outm bus_B_int[6] mosbius_asw_3v3
-x35[5] VGND VDPWR VAPWR cfgb_dpp_outm[5] xpt_dpp_outm bus_B_int[5] mosbius_asw_3v3
-x35[4] VGND VDPWR VAPWR cfgb_dpp_outm[4] xpt_dpp_outm bus_B_int[4] mosbius_asw_3v3
-x35[3] VGND VDPWR VAPWR cfgb_dpp_outm[3] xpt_dpp_outm bus_B_int[3] mosbius_asw_3v3
-x35[2] VGND VDPWR VAPWR cfgb_dpp_outm[2] xpt_dpp_outm bus_B_int[2] mosbius_asw_3v3
-x35[1] VGND VDPWR VAPWR cfgb_dpp_outm[1] xpt_dpp_outm bus_B_int[1] mosbius_asw_3v3
-x36[6] VGND VDPWR VAPWR cfgb_nfetb_d[6] xpt_nfetb_d bus_B_int[6] mosbius_asw_3v3
-x36[5] VGND VDPWR VAPWR cfgb_nfetb_d[5] xpt_nfetb_d bus_B_int[5] mosbius_asw_3v3
-x36[4] VGND VDPWR VAPWR cfgb_nfetb_d[4] xpt_nfetb_d bus_B_int[4] mosbius_asw_3v3
-x36[3] VGND VDPWR VAPWR cfgb_nfetb_d[3] xpt_nfetb_d bus_B_int[3] mosbius_asw_3v3
-x36[2] VGND VDPWR VAPWR cfgb_nfetb_d[2] xpt_nfetb_d bus_B_int[2] mosbius_asw_3v3
-x36[1] VGND VDPWR VAPWR cfgb_nfetb_d[1] xpt_nfetb_d bus_B_int[1] mosbius_asw_3v3
-x37[6] VGND VDPWR VAPWR cfgb_nfetb_g[6] xpt_nfetb_g bus_B_int[6] mosbius_asw_3v3
-x37[5] VGND VDPWR VAPWR cfgb_nfetb_g[5] xpt_nfetb_g bus_B_int[5] mosbius_asw_3v3
-x37[4] VGND VDPWR VAPWR cfgb_nfetb_g[4] xpt_nfetb_g bus_B_int[4] mosbius_asw_3v3
-x37[3] VGND VDPWR VAPWR cfgb_nfetb_g[3] xpt_nfetb_g bus_B_int[3] mosbius_asw_3v3
-x37[2] VGND VDPWR VAPWR cfgb_nfetb_g[2] xpt_nfetb_g bus_B_int[2] mosbius_asw_3v3
-x37[1] VGND VDPWR VAPWR cfgb_nfetb_g[1] xpt_nfetb_g bus_B_int[1] mosbius_asw_3v3
-x38[6] VGND VDPWR VAPWR cfgb_nfetb_s[6] xpt_nfetb_s bus_B_int[6] mosbius_asw_3v3
-x38[5] VGND VDPWR VAPWR cfgb_nfetb_s[5] xpt_nfetb_s bus_B_int[5] mosbius_asw_3v3
-x38[4] VGND VDPWR VAPWR cfgb_nfetb_s[4] xpt_nfetb_s bus_B_int[4] mosbius_asw_3v3
-x38[3] VGND VDPWR VAPWR cfgb_nfetb_s[3] xpt_nfetb_s bus_B_int[3] mosbius_asw_3v3
-x38[2] VGND VDPWR VAPWR cfgb_nfetb_s[2] xpt_nfetb_s bus_B_int[2] mosbius_asw_3v3
-x38[1] VGND VDPWR VAPWR cfgb_nfetb_s[1] xpt_nfetb_s bus_B_int[1] mosbius_asw_3v3
-x39[6] VGND VDPWR VAPWR cfgb_pfetb_d[6] xpt_pfetb_d bus_B_int[6] mosbius_asw_3v3
-x39[5] VGND VDPWR VAPWR cfgb_pfetb_d[5] xpt_pfetb_d bus_B_int[5] mosbius_asw_3v3
-x39[4] VGND VDPWR VAPWR cfgb_pfetb_d[4] xpt_pfetb_d bus_B_int[4] mosbius_asw_3v3
-x39[3] VGND VDPWR VAPWR cfgb_pfetb_d[3] xpt_pfetb_d bus_B_int[3] mosbius_asw_3v3
-x39[2] VGND VDPWR VAPWR cfgb_pfetb_d[2] xpt_pfetb_d bus_B_int[2] mosbius_asw_3v3
-x39[1] VGND VDPWR VAPWR cfgb_pfetb_d[1] xpt_pfetb_d bus_B_int[1] mosbius_asw_3v3
-x40[6] VGND VDPWR VAPWR cfgb_pfetb_g[6] xpt_pfetb_g bus_B_int[6] mosbius_asw_3v3
-x40[5] VGND VDPWR VAPWR cfgb_pfetb_g[5] xpt_pfetb_g bus_B_int[5] mosbius_asw_3v3
-x40[4] VGND VDPWR VAPWR cfgb_pfetb_g[4] xpt_pfetb_g bus_B_int[4] mosbius_asw_3v3
-x40[3] VGND VDPWR VAPWR cfgb_pfetb_g[3] xpt_pfetb_g bus_B_int[3] mosbius_asw_3v3
-x40[2] VGND VDPWR VAPWR cfgb_pfetb_g[2] xpt_pfetb_g bus_B_int[2] mosbius_asw_3v3
-x40[1] VGND VDPWR VAPWR cfgb_pfetb_g[1] xpt_pfetb_g bus_B_int[1] mosbius_asw_3v3
-x41[6] VGND VDPWR VAPWR cfgb_pfetb_s[6] xpt_pfetb_s bus_B_int[6] mosbius_asw_3v3
-x41[5] VGND VDPWR VAPWR cfgb_pfetb_s[5] xpt_pfetb_s bus_B_int[5] mosbius_asw_3v3
-x41[4] VGND VDPWR VAPWR cfgb_pfetb_s[4] xpt_pfetb_s bus_B_int[4] mosbius_asw_3v3
-x41[3] VGND VDPWR VAPWR cfgb_pfetb_s[3] xpt_pfetb_s bus_B_int[3] mosbius_asw_3v3
-x41[2] VGND VDPWR VAPWR cfgb_pfetb_s[2] xpt_pfetb_s bus_B_int[2] mosbius_asw_3v3
-x41[1] VGND VDPWR VAPWR cfgb_pfetb_s[1] xpt_pfetb_s bus_B_int[1] mosbius_asw_3v3
-x42[6] VGND VDPWR VAPWR cfg_bus_short[6] bus_A_int[6] bus_B_int[6] mosbius_asw_3v3
-x42[5] VGND VDPWR VAPWR cfg_bus_short[5] bus_A_int[5] bus_B_int[5] mosbius_asw_3v3
-x42[4] VGND VDPWR VAPWR cfg_bus_short[4] bus_A_int[4] bus_B_int[4] mosbius_asw_3v3
-x42[3] VGND VDPWR VAPWR cfg_bus_short[3] bus_A_int[3] bus_B_int[3] mosbius_asw_3v3
-x42[2] VGND VDPWR VAPWR cfg_bus_short[2] bus_A_int[2] bus_B_int[2] mosbius_asw_3v3
-x42[1] VGND VDPWR VAPWR cfg_bus_short[1] bus_A_int[1] bus_B_int[1] mosbius_asw_3v3
-x1 VAPWR VDPWR xpt_otan_inp xpt_otan_out xpt_otan_inm ctrl_otan_tail[1] ctrl_otan_tail[0] ctrl_otan_diode ibias VGND ota_n
+x12[3] VGND VDPWR VAPWR cfga_otan_inp[3] xpt_otan_inp bus_A[3] mosbius_asw_3v3
+x12[2] VGND VDPWR VAPWR cfga_otan_inp[2] xpt_otan_inp bus_A[2] mosbius_asw_3v3
+x12[1] VGND VDPWR VAPWR cfga_otan_inp[1] xpt_otan_inp bus_A[1] mosbius_asw_3v3
+x13[6] VGND VDPWR VAPWR cfga_otan_outp[6] xpt_otan_outp bus_A[6] mosbius_asw_3v3
+x13[5] VGND VDPWR VAPWR cfga_otan_outp[5] xpt_otan_outp bus_A[5] mosbius_asw_3v3
+x13[4] VGND VDPWR VAPWR cfga_otan_outp[4] xpt_otan_outp bus_A[4] mosbius_asw_3v3
+x13[3] VGND VDPWR VAPWR cfga_otan_outp[3] xpt_otan_outp bus_A[3] mosbius_asw_3v3
+x13[2] VGND VDPWR VAPWR cfga_otan_outp[2] xpt_otan_outp bus_A[2] mosbius_asw_3v3
+x13[1] VGND VDPWR VAPWR cfga_otan_outp[1] xpt_otan_outp bus_A[1] mosbius_asw_3v3
+x14[6] VGND VDPWR VAPWR cfga_mirn_a[6] xpt_mirn_a bus_A[6] mosbius_asw_3v3
+x14[5] VGND VDPWR VAPWR cfga_mirn_a[5] xpt_mirn_a bus_A[5] mosbius_asw_3v3
+x14[4] VGND VDPWR VAPWR cfga_mirn_a[4] xpt_mirn_a bus_A[4] mosbius_asw_3v3
+x14[3] VGND VDPWR VAPWR cfga_mirn_a[3] xpt_mirn_a bus_A[3] mosbius_asw_3v3
+x14[2] VGND VDPWR VAPWR cfga_mirn_a[2] xpt_mirn_a bus_A[2] mosbius_asw_3v3
+x14[1] VGND VDPWR VAPWR cfga_mirn_a[1] xpt_mirn_a bus_A[1] mosbius_asw_3v3
+x15[6] VGND VDPWR VAPWR cfga_mirp_a[6] xpt_mirp_a bus_A[6] mosbius_asw_3v3
+x15[5] VGND VDPWR VAPWR cfga_mirp_a[5] xpt_mirp_a bus_A[5] mosbius_asw_3v3
+x15[4] VGND VDPWR VAPWR cfga_mirp_a[4] xpt_mirp_a bus_A[4] mosbius_asw_3v3
+x15[3] VGND VDPWR VAPWR cfga_mirp_a[3] xpt_mirp_a bus_A[3] mosbius_asw_3v3
+x15[2] VGND VDPWR VAPWR cfga_mirp_a[2] xpt_mirp_a bus_A[2] mosbius_asw_3v3
+x15[1] VGND VDPWR VAPWR cfga_mirp_a[1] xpt_mirp_a bus_A[1] mosbius_asw_3v3
+x16[3] VGND VDPWR VAPWR cfga_dpn_inp[3] xpt_dpn_inp bus_A[3] mosbius_asw_3v3
+x16[2] VGND VDPWR VAPWR cfga_dpn_inp[2] xpt_dpn_inp bus_A[2] mosbius_asw_3v3
+x16[1] VGND VDPWR VAPWR cfga_dpn_inp[1] xpt_dpn_inp bus_A[1] mosbius_asw_3v3
+x17[6] VGND VDPWR VAPWR cfga_dpn_outp[6] xpt_dpn_outp bus_A[6] mosbius_asw_3v3
+x17[5] VGND VDPWR VAPWR cfga_dpn_outp[5] xpt_dpn_outp bus_A[5] mosbius_asw_3v3
+x17[4] VGND VDPWR VAPWR cfga_dpn_outp[4] xpt_dpn_outp bus_A[4] mosbius_asw_3v3
+x17[3] VGND VDPWR VAPWR cfga_dpn_outp[3] xpt_dpn_outp bus_A[3] mosbius_asw_3v3
+x17[2] VGND VDPWR VAPWR cfga_dpn_outp[2] xpt_dpn_outp bus_A[2] mosbius_asw_3v3
+x17[1] VGND VDPWR VAPWR cfga_dpn_outp[1] xpt_dpn_outp bus_A[1] mosbius_asw_3v3
+x18[3] VGND VDPWR VAPWR cfga_dpp_inp[3] xpt_dpp_inp bus_A[3] mosbius_asw_3v3
+x18[2] VGND VDPWR VAPWR cfga_dpp_inp[2] xpt_dpp_inp bus_A[2] mosbius_asw_3v3
+x18[1] VGND VDPWR VAPWR cfga_dpp_inp[1] xpt_dpp_inp bus_A[1] mosbius_asw_3v3
+x19[6] VGND VDPWR VAPWR cfga_dpp_outp[6] xpt_dpp_outp bus_A[6] mosbius_asw_3v3
+x19[5] VGND VDPWR VAPWR cfga_dpp_outp[5] xpt_dpp_outp bus_A[5] mosbius_asw_3v3
+x19[4] VGND VDPWR VAPWR cfga_dpp_outp[4] xpt_dpp_outp bus_A[4] mosbius_asw_3v3
+x19[3] VGND VDPWR VAPWR cfga_dpp_outp[3] xpt_dpp_outp bus_A[3] mosbius_asw_3v3
+x19[2] VGND VDPWR VAPWR cfga_dpp_outp[2] xpt_dpp_outp bus_A[2] mosbius_asw_3v3
+x19[1] VGND VDPWR VAPWR cfga_dpp_outp[1] xpt_dpp_outp bus_A[1] mosbius_asw_3v3
+x20[6] VGND VDPWR VAPWR cfga_nfeta_d[6] xpt_nfeta_d bus_A[6] mosbius_asw_3v3
+x20[5] VGND VDPWR VAPWR cfga_nfeta_d[5] xpt_nfeta_d bus_A[5] mosbius_asw_3v3
+x20[4] VGND VDPWR VAPWR cfga_nfeta_d[4] xpt_nfeta_d bus_A[4] mosbius_asw_3v3
+x20[3] VGND VDPWR VAPWR cfga_nfeta_d[3] xpt_nfeta_d bus_A[3] mosbius_asw_3v3
+x20[2] VGND VDPWR VAPWR cfga_nfeta_d[2] xpt_nfeta_d bus_A[2] mosbius_asw_3v3
+x20[1] VGND VDPWR VAPWR cfga_nfeta_d[1] xpt_nfeta_d bus_A[1] mosbius_asw_3v3
+x21[6] VGND VDPWR VAPWR cfga_nfeta_g[6] xpt_nfeta_g bus_A[6] mosbius_asw_3v3
+x21[5] VGND VDPWR VAPWR cfga_nfeta_g[5] xpt_nfeta_g bus_A[5] mosbius_asw_3v3
+x21[4] VGND VDPWR VAPWR cfga_nfeta_g[4] xpt_nfeta_g bus_A[4] mosbius_asw_3v3
+x21[3] VGND VDPWR VAPWR cfga_nfeta_g[3] xpt_nfeta_g bus_A[3] mosbius_asw_3v3
+x21[2] VGND VDPWR VAPWR cfga_nfeta_g[2] xpt_nfeta_g bus_A[2] mosbius_asw_3v3
+x21[1] VGND VDPWR VAPWR cfga_nfeta_g[1] xpt_nfeta_g bus_A[1] mosbius_asw_3v3
+x22[6] VGND VDPWR VAPWR cfga_nfeta_s[6] xpt_nfeta_s bus_A[6] mosbius_asw_3v3
+x22[5] VGND VDPWR VAPWR cfga_nfeta_s[5] xpt_nfeta_s bus_A[5] mosbius_asw_3v3
+x22[4] VGND VDPWR VAPWR cfga_nfeta_s[4] xpt_nfeta_s bus_A[4] mosbius_asw_3v3
+x22[3] VGND VDPWR VAPWR cfga_nfeta_s[3] xpt_nfeta_s bus_A[3] mosbius_asw_3v3
+x22[2] VGND VDPWR VAPWR cfga_nfeta_s[2] xpt_nfeta_s bus_A[2] mosbius_asw_3v3
+x22[1] VGND VDPWR VAPWR cfga_nfeta_s[1] xpt_nfeta_s bus_A[1] mosbius_asw_3v3
+x23[6] VGND VDPWR VAPWR cfga_pfeta_d[6] xpt_pfeta_d bus_A[6] mosbius_asw_3v3
+x23[5] VGND VDPWR VAPWR cfga_pfeta_d[5] xpt_pfeta_d bus_A[5] mosbius_asw_3v3
+x23[4] VGND VDPWR VAPWR cfga_pfeta_d[4] xpt_pfeta_d bus_A[4] mosbius_asw_3v3
+x23[3] VGND VDPWR VAPWR cfga_pfeta_d[3] xpt_pfeta_d bus_A[3] mosbius_asw_3v3
+x23[2] VGND VDPWR VAPWR cfga_pfeta_d[2] xpt_pfeta_d bus_A[2] mosbius_asw_3v3
+x23[1] VGND VDPWR VAPWR cfga_pfeta_d[1] xpt_pfeta_d bus_A[1] mosbius_asw_3v3
+x24[6] VGND VDPWR VAPWR cfga_pfeta_g[6] xpt_pfeta_g bus_A[6] mosbius_asw_3v3
+x24[5] VGND VDPWR VAPWR cfga_pfeta_g[5] xpt_pfeta_g bus_A[5] mosbius_asw_3v3
+x24[4] VGND VDPWR VAPWR cfga_pfeta_g[4] xpt_pfeta_g bus_A[4] mosbius_asw_3v3
+x24[3] VGND VDPWR VAPWR cfga_pfeta_g[3] xpt_pfeta_g bus_A[3] mosbius_asw_3v3
+x24[2] VGND VDPWR VAPWR cfga_pfeta_g[2] xpt_pfeta_g bus_A[2] mosbius_asw_3v3
+x24[1] VGND VDPWR VAPWR cfga_pfeta_g[1] xpt_pfeta_g bus_A[1] mosbius_asw_3v3
+x25[6] VGND VDPWR VAPWR cfga_pfeta_s[6] xpt_pfeta_s bus_A[6] mosbius_asw_3v3
+x25[5] VGND VDPWR VAPWR cfga_pfeta_s[5] xpt_pfeta_s bus_A[5] mosbius_asw_3v3
+x25[4] VGND VDPWR VAPWR cfga_pfeta_s[4] xpt_pfeta_s bus_A[4] mosbius_asw_3v3
+x25[3] VGND VDPWR VAPWR cfga_pfeta_s[3] xpt_pfeta_s bus_A[3] mosbius_asw_3v3
+x25[2] VGND VDPWR VAPWR cfga_pfeta_s[2] xpt_pfeta_s bus_A[2] mosbius_asw_3v3
+x25[1] VGND VDPWR VAPWR cfga_pfeta_s[1] xpt_pfeta_s bus_A[1] mosbius_asw_3v3
+x28[3] VGND VDPWR VAPWR cfgb_otan_inm[3] xpt_otan_inm bus_B[3] mosbius_asw_3v3
+x28[2] VGND VDPWR VAPWR cfgb_otan_inm[2] xpt_otan_inm bus_B[2] mosbius_asw_3v3
+x28[1] VGND VDPWR VAPWR cfgb_otan_inm[1] xpt_otan_inm bus_B[1] mosbius_asw_3v3
+x30[6] VGND VDPWR VAPWR cfgb_mirn_b[6] xpt_mirn_b bus_B[6] mosbius_asw_3v3
+x30[5] VGND VDPWR VAPWR cfgb_mirn_b[5] xpt_mirn_b bus_B[5] mosbius_asw_3v3
+x30[4] VGND VDPWR VAPWR cfgb_mirn_b[4] xpt_mirn_b bus_B[4] mosbius_asw_3v3
+x30[3] VGND VDPWR VAPWR cfgb_mirn_b[3] xpt_mirn_b bus_B[3] mosbius_asw_3v3
+x30[2] VGND VDPWR VAPWR cfgb_mirn_b[2] xpt_mirn_b bus_B[2] mosbius_asw_3v3
+x30[1] VGND VDPWR VAPWR cfgb_mirn_b[1] xpt_mirn_b bus_B[1] mosbius_asw_3v3
+x31[6] VGND VDPWR VAPWR cfgb_mirp_b[6] xpt_mirp_b bus_B[6] mosbius_asw_3v3
+x31[5] VGND VDPWR VAPWR cfgb_mirp_b[5] xpt_mirp_b bus_B[5] mosbius_asw_3v3
+x31[4] VGND VDPWR VAPWR cfgb_mirp_b[4] xpt_mirp_b bus_B[4] mosbius_asw_3v3
+x31[3] VGND VDPWR VAPWR cfgb_mirp_b[3] xpt_mirp_b bus_B[3] mosbius_asw_3v3
+x31[2] VGND VDPWR VAPWR cfgb_mirp_b[2] xpt_mirp_b bus_B[2] mosbius_asw_3v3
+x31[1] VGND VDPWR VAPWR cfgb_mirp_b[1] xpt_mirp_b bus_B[1] mosbius_asw_3v3
+x32[3] VGND VDPWR VAPWR cfgb_dpn_inm[3] xpt_dpn_inm bus_B[3] mosbius_asw_3v3
+x32[2] VGND VDPWR VAPWR cfgb_dpn_inm[2] xpt_dpn_inm bus_B[2] mosbius_asw_3v3
+x32[1] VGND VDPWR VAPWR cfgb_dpn_inm[1] xpt_dpn_inm bus_B[1] mosbius_asw_3v3
+x33[6] VGND VDPWR VAPWR cfgb_dpn_outm[6] xpt_dpn_outm bus_B[6] mosbius_asw_3v3
+x33[5] VGND VDPWR VAPWR cfgb_dpn_outm[5] xpt_dpn_outm bus_B[5] mosbius_asw_3v3
+x33[4] VGND VDPWR VAPWR cfgb_dpn_outm[4] xpt_dpn_outm bus_B[4] mosbius_asw_3v3
+x33[3] VGND VDPWR VAPWR cfgb_dpn_outm[3] xpt_dpn_outm bus_B[3] mosbius_asw_3v3
+x33[2] VGND VDPWR VAPWR cfgb_dpn_outm[2] xpt_dpn_outm bus_B[2] mosbius_asw_3v3
+x33[1] VGND VDPWR VAPWR cfgb_dpn_outm[1] xpt_dpn_outm bus_B[1] mosbius_asw_3v3
+x34[3] VGND VDPWR VAPWR cfgb_dpp_inm[3] xpt_dpp_inm bus_B[3] mosbius_asw_3v3
+x34[2] VGND VDPWR VAPWR cfgb_dpp_inm[2] xpt_dpp_inm bus_B[2] mosbius_asw_3v3
+x34[1] VGND VDPWR VAPWR cfgb_dpp_inm[1] xpt_dpp_inm bus_B[1] mosbius_asw_3v3
+x35[6] VGND VDPWR VAPWR cfgb_dpp_outm[6] xpt_dpp_outm bus_B[6] mosbius_asw_3v3
+x35[5] VGND VDPWR VAPWR cfgb_dpp_outm[5] xpt_dpp_outm bus_B[5] mosbius_asw_3v3
+x35[4] VGND VDPWR VAPWR cfgb_dpp_outm[4] xpt_dpp_outm bus_B[4] mosbius_asw_3v3
+x35[3] VGND VDPWR VAPWR cfgb_dpp_outm[3] xpt_dpp_outm bus_B[3] mosbius_asw_3v3
+x35[2] VGND VDPWR VAPWR cfgb_dpp_outm[2] xpt_dpp_outm bus_B[2] mosbius_asw_3v3
+x35[1] VGND VDPWR VAPWR cfgb_dpp_outm[1] xpt_dpp_outm bus_B[1] mosbius_asw_3v3
+x36[6] VGND VDPWR VAPWR cfgb_nfetb_d[6] xpt_nfetb_d bus_B[6] mosbius_asw_3v3
+x36[5] VGND VDPWR VAPWR cfgb_nfetb_d[5] xpt_nfetb_d bus_B[5] mosbius_asw_3v3
+x36[4] VGND VDPWR VAPWR cfgb_nfetb_d[4] xpt_nfetb_d bus_B[4] mosbius_asw_3v3
+x36[3] VGND VDPWR VAPWR cfgb_nfetb_d[3] xpt_nfetb_d bus_B[3] mosbius_asw_3v3
+x36[2] VGND VDPWR VAPWR cfgb_nfetb_d[2] xpt_nfetb_d bus_B[2] mosbius_asw_3v3
+x36[1] VGND VDPWR VAPWR cfgb_nfetb_d[1] xpt_nfetb_d bus_B[1] mosbius_asw_3v3
+x37[6] VGND VDPWR VAPWR cfgb_nfetb_g[6] xpt_nfetb_g bus_B[6] mosbius_asw_3v3
+x37[5] VGND VDPWR VAPWR cfgb_nfetb_g[5] xpt_nfetb_g bus_B[5] mosbius_asw_3v3
+x37[4] VGND VDPWR VAPWR cfgb_nfetb_g[4] xpt_nfetb_g bus_B[4] mosbius_asw_3v3
+x37[3] VGND VDPWR VAPWR cfgb_nfetb_g[3] xpt_nfetb_g bus_B[3] mosbius_asw_3v3
+x37[2] VGND VDPWR VAPWR cfgb_nfetb_g[2] xpt_nfetb_g bus_B[2] mosbius_asw_3v3
+x37[1] VGND VDPWR VAPWR cfgb_nfetb_g[1] xpt_nfetb_g bus_B[1] mosbius_asw_3v3
+x38[6] VGND VDPWR VAPWR cfgb_nfetb_s[6] xpt_nfetb_s bus_B[6] mosbius_asw_3v3
+x38[5] VGND VDPWR VAPWR cfgb_nfetb_s[5] xpt_nfetb_s bus_B[5] mosbius_asw_3v3
+x38[4] VGND VDPWR VAPWR cfgb_nfetb_s[4] xpt_nfetb_s bus_B[4] mosbius_asw_3v3
+x38[3] VGND VDPWR VAPWR cfgb_nfetb_s[3] xpt_nfetb_s bus_B[3] mosbius_asw_3v3
+x38[2] VGND VDPWR VAPWR cfgb_nfetb_s[2] xpt_nfetb_s bus_B[2] mosbius_asw_3v3
+x38[1] VGND VDPWR VAPWR cfgb_nfetb_s[1] xpt_nfetb_s bus_B[1] mosbius_asw_3v3
+x39[6] VGND VDPWR VAPWR cfgb_pfetb_d[6] xpt_pfetb_d bus_B[6] mosbius_asw_3v3
+x39[5] VGND VDPWR VAPWR cfgb_pfetb_d[5] xpt_pfetb_d bus_B[5] mosbius_asw_3v3
+x39[4] VGND VDPWR VAPWR cfgb_pfetb_d[4] xpt_pfetb_d bus_B[4] mosbius_asw_3v3
+x39[3] VGND VDPWR VAPWR cfgb_pfetb_d[3] xpt_pfetb_d bus_B[3] mosbius_asw_3v3
+x39[2] VGND VDPWR VAPWR cfgb_pfetb_d[2] xpt_pfetb_d bus_B[2] mosbius_asw_3v3
+x39[1] VGND VDPWR VAPWR cfgb_pfetb_d[1] xpt_pfetb_d bus_B[1] mosbius_asw_3v3
+x40[6] VGND VDPWR VAPWR cfgb_pfetb_g[6] xpt_pfetb_g bus_B[6] mosbius_asw_3v3
+x40[5] VGND VDPWR VAPWR cfgb_pfetb_g[5] xpt_pfetb_g bus_B[5] mosbius_asw_3v3
+x40[4] VGND VDPWR VAPWR cfgb_pfetb_g[4] xpt_pfetb_g bus_B[4] mosbius_asw_3v3
+x40[3] VGND VDPWR VAPWR cfgb_pfetb_g[3] xpt_pfetb_g bus_B[3] mosbius_asw_3v3
+x40[2] VGND VDPWR VAPWR cfgb_pfetb_g[2] xpt_pfetb_g bus_B[2] mosbius_asw_3v3
+x40[1] VGND VDPWR VAPWR cfgb_pfetb_g[1] xpt_pfetb_g bus_B[1] mosbius_asw_3v3
+x41[6] VGND VDPWR VAPWR cfgb_pfetb_s[6] xpt_pfetb_s bus_B[6] mosbius_asw_3v3
+x41[5] VGND VDPWR VAPWR cfgb_pfetb_s[5] xpt_pfetb_s bus_B[5] mosbius_asw_3v3
+x41[4] VGND VDPWR VAPWR cfgb_pfetb_s[4] xpt_pfetb_s bus_B[4] mosbius_asw_3v3
+x41[3] VGND VDPWR VAPWR cfgb_pfetb_s[3] xpt_pfetb_s bus_B[3] mosbius_asw_3v3
+x41[2] VGND VDPWR VAPWR cfgb_pfetb_s[2] xpt_pfetb_s bus_B[2] mosbius_asw_3v3
+x41[1] VGND VDPWR VAPWR cfgb_pfetb_s[1] xpt_pfetb_s bus_B[1] mosbius_asw_3v3
+x42[6] VGND VDPWR VAPWR cfg_bus_short[6] bus_A[6] bus_B[6] mosbius_asw_3v3
+x42[5] VGND VDPWR VAPWR cfg_bus_short[5] bus_A[5] bus_B[5] mosbius_asw_3v3
+x42[4] VGND VDPWR VAPWR cfg_bus_short[4] bus_A[4] bus_B[4] mosbius_asw_3v3
+x42[3] VGND VDPWR VAPWR cfg_bus_short[3] bus_A[3] bus_B[3] mosbius_asw_3v3
+x42[2] VGND VDPWR VAPWR cfg_bus_short[2] bus_A[2] bus_B[2] mosbius_asw_3v3
+x42[1] VGND VDPWR VAPWR cfg_bus_short[1] bus_A[1] bus_B[1] mosbius_asw_3v3
+x1 VAPWR VDPWR xpt_otan_inp xpt_otan_outp xpt_otan_outm xpt_otan_inm ctrl_otan_tail[1] ctrl_otan_tail[0] ctrl_otan_mode[1]
++ ctrl_otan_mode[0] ibias VGND ota_n
 x3 VAPWR VDPWR ibias_p xpt_mirp_a xpt_mirp_b ctrl_mirp_a[1] ctrl_mirp_a[0] ctrl_mirp_b[1] ctrl_mirp_b[0] VGND mirror_p
 x4 VAPWR VDPWR xpt_dpn_outp xpt_dpn_outm xpt_dpn_inp xpt_dpn_inm ctrl_dpn_tail[1] ctrl_dpn_tail[0] ctrl_dpn_source ibias VGND
 + diff_n
@@ -309,334 +374,49 @@ x6 VAPWR VDPWR xpt_nfeta_d xpt_nfeta_g xpt_nfeta_s ctrl_nfeta_source ctrl_nfeta_
 x7 VAPWR VDPWR xpt_nfetb_d xpt_nfetb_g xpt_nfetb_s ctrl_nfetb_source ctrl_nfetb_width[1] ctrl_nfetb_width[0] VGND nmos_prog
 x8 VAPWR VDPWR xpt_pfeta_s xpt_pfeta_g xpt_pfeta_d ctrl_pfeta_source ctrl_pfeta_width[1] ctrl_pfeta_width[0] VGND pmos_prog
 x9 VAPWR VDPWR xpt_pfetb_s xpt_pfetb_g xpt_pfetb_d ctrl_pfetb_source ctrl_pfetb_width[1] ctrl_pfetb_width[0] VGND pmos_prog
-x1[5] VGND VDPWR VAPWR cfg_bus_ext[5] bus_A[5] bus_A_int[5] mosbius_asw_3v3
-x1[4] VGND VDPWR VAPWR cfg_bus_ext[4] bus_A[4] bus_A_int[4] mosbius_asw_3v3
-x1[3] VGND VDPWR VAPWR cfg_bus_ext[3] bus_A[3] bus_A_int[3] mosbius_asw_3v3
-x1[2] VGND VDPWR VAPWR cfg_bus_ext[2] bus_A[2] bus_A_int[2] mosbius_asw_3v3
-x1[1] VGND VDPWR VAPWR cfg_bus_ext[1] bus_A[1] bus_A_int[1] mosbius_asw_3v3
+x_otan_outm[6] VGND VDPWR VAPWR cfgb_otan_outm[6] xpt_otan_outm bus_B[6] mosbius_asw_3v3
+x_otan_outm[5] VGND VDPWR VAPWR cfgb_otan_outm[5] xpt_otan_outm bus_B[5] mosbius_asw_3v3
+x_otan_outm[4] VGND VDPWR VAPWR cfgb_otan_outm[4] xpt_otan_outm bus_B[4] mosbius_asw_3v3
+x_otan_outm[3] VGND VDPWR VAPWR cfgb_otan_outm[3] xpt_otan_outm bus_B[3] mosbius_asw_3v3
+x_otan_outm[2] VGND VDPWR VAPWR cfgb_otan_outm[2] xpt_otan_outm bus_B[2] mosbius_asw_3v3
+x_otan_outm[1] VGND VDPWR VAPWR cfgb_otan_outm[1] xpt_otan_outm bus_B[1] mosbius_asw_3v3
+xpwr_6 VGND VDPWR VAPWR cfg_bus_pwr[6] VAPWR bus_B[6] mosbius_asw_3v3
+xpwr_5 VGND VDPWR VAPWR cfg_bus_pwr[5] VAPWR bus_A[4] mosbius_asw_3v3
+xpwr_4 VGND VDPWR VAPWR cfg_bus_pwr[4] VAPWR bus_B[1] mosbius_asw_3v3
+xpwr_3 VGND VDPWR VAPWR cfg_bus_pwr[3] VGND bus_A[6] mosbius_asw_3v3
+xpwr_2 VGND VDPWR VAPWR cfg_bus_pwr[2] VGND bus_B[5] mosbius_asw_3v3
+xpwr_1 VGND VDPWR VAPWR cfg_bus_pwr[1] VGND bus_A[2] mosbius_asw_3v3
 .ends
 
 
-* expanding   symbol:  shift_reg.sym # of pins=8
-** sym_path: /work/xschem/shift_reg.sym
-** sch_path: /work/xschem/shift_reg.sch
-.subckt shift_reg VPWR dat ena clk rstb VGND reg[195] reg[194] reg[193] reg[192] reg[191] reg[190] reg[189] reg[188] reg[187]
-+ reg[186] reg[185] reg[184] reg[183] reg[182] reg[181] reg[180] reg[179] reg[178] reg[177] reg[176] reg[175] reg[174] reg[173] reg[172]
-+ reg[171] reg[170] reg[169] reg[168] reg[167] reg[166] reg[165] reg[164] reg[163] reg[162] reg[161] reg[160] reg[159] reg[158] reg[157]
-+ reg[156] reg[155] reg[154] reg[153] reg[152] reg[151] reg[150] reg[149] reg[148] reg[147] reg[146] reg[145] reg[144] reg[143] reg[142]
-+ reg[141] reg[140] reg[139] reg[138] reg[137] reg[136] reg[135] reg[134] reg[133] reg[132] reg[131] reg[130] reg[129] reg[128] reg[127]
-+ reg[126] reg[125] reg[124] reg[123] reg[122] reg[121] reg[120] reg[119] reg[118] reg[117] reg[116] reg[115] reg[114] reg[113] reg[112]
-+ reg[111] reg[110] reg[109] reg[108] reg[107] reg[106] reg[105] reg[104] reg[103] reg[102] reg[101] reg[100] reg[99] reg[98] reg[97]
-+ reg[96] reg[95] reg[94] reg[93] reg[92] reg[91] reg[90] reg[89] reg[88] reg[87] reg[86] reg[85] reg[84] reg[83] reg[82] reg[81] reg[80]
-+ reg[79] reg[78] reg[77] reg[76] reg[75] reg[74] reg[73] reg[72] reg[71] reg[70] reg[69] reg[68] reg[67] reg[66] reg[65] reg[64] reg[63]
-+ reg[62] reg[61] reg[60] reg[59] reg[58] reg[57] reg[56] reg[55] reg[54] reg[53] reg[52] reg[51] reg[50] reg[49] reg[48] reg[47] reg[46]
-+ reg[45] reg[44] reg[43] reg[42] reg[41] reg[40] reg[39] reg[38] reg[37] reg[36] reg[35] reg[34] reg[33] reg[32] reg[31] reg[30] reg[29]
-+ reg[28] reg[27] reg[26] reg[25] reg[24] reg[23] reg[22] reg[21] reg[20] reg[19] reg[18] reg[17] reg[16] reg[15] reg[14] reg[13] reg[12]
-+ reg[11] reg[10] reg[9] reg[8] reg[7] reg[6] reg[5] reg[4] reg[3] reg[2] reg[1] reg[0] out
-*.ipin clk
-*.ipin dat
-*.ipin rstb
-*.iopin VPWR
-*.iopin VGND
-*.opin
-*+ reg[195],reg[194],reg[193],reg[192],reg[191],reg[190],reg[189],reg[188],reg[187],reg[186],reg[185],reg[184],reg[183],reg[182],reg[181],reg[180],reg[179],reg[178],reg[177],reg[176],reg[175],reg[174],reg[173],reg[172],reg[171],reg[170],reg[169],reg[168],reg[167],reg[166],reg[165],reg[164],reg[163],reg[162],reg[161],reg[160],reg[159],reg[158],reg[157],reg[156],reg[155],reg[154],reg[153],reg[152],reg[151],reg[150],reg[149],reg[148],reg[147],reg[146],reg[145],reg[144],reg[143],reg[142],reg[141],reg[140],reg[139],reg[138],reg[137],reg[136],reg[135],reg[134],reg[133],reg[132],reg[131],reg[130],reg[129],reg[128],reg[127],reg[126],reg[125],reg[124],reg[123],reg[122],reg[121],reg[120],reg[119],reg[118],reg[117],reg[116],reg[115],reg[114],reg[113],reg[112],reg[111],reg[110],reg[109],reg[108],reg[107],reg[106],reg[105],reg[104],reg[103],reg[102],reg[101],reg[100],reg[99],reg[98],reg[97],reg[96],reg[95],reg[94],reg[93],reg[92],reg[91],reg[90],reg[89],reg[88],reg[87],reg[86],reg[85],reg[84],reg[83],reg[82],reg[81],reg[80],reg[79],reg[78],reg[77],reg[76],reg[75],reg[74],reg[73],reg[72],reg[71],reg[70],reg[69],reg[68],reg[67],reg[66],reg[65],reg[64],reg[63],reg[62],reg[61],reg[60],reg[59],reg[58],reg[57],reg[56],reg[55],reg[54],reg[53],reg[52],reg[51],reg[50],reg[49],reg[48],reg[47],reg[46],reg[45],reg[44],reg[43],reg[42],reg[41],reg[40],reg[39],reg[38],reg[37],reg[36],reg[35],reg[34],reg[33],reg[32],reg[31],reg[30],reg[29],reg[28],reg[27],reg[26],reg[25],reg[24],reg[23],reg[22],reg[21],reg[20],reg[19],reg[18],reg[17],reg[16],reg[15],reg[14],reg[13],reg[12],reg[11],reg[10],reg[9],reg[8],reg[7],reg[6],reg[5],reg[4],reg[3],reg[2],reg[1],reg[0]
-*.ipin ena
-*.opin out
-x1 VPWR net1 clkb dat rstb ena VGND reg[7] reg[6] reg[5] reg[4] reg[3] reg[2] reg[1] reg[0] shift_reg_len8
-x2 VPWR net2 clkb net1 rstb ena VGND reg[15] reg[14] reg[13] reg[12] reg[11] reg[10] reg[9] reg[8] shift_reg_len8
-x4 VPWR net4 clkb net3 rstb ena VGND reg[29] reg[28] reg[27] reg[26] reg[25] reg[24] reg[23] shift_reg_len7
-x5 VPWR net9 clkb net4 rstb ena VGND reg[37] reg[36] reg[35] reg[34] reg[33] reg[32] reg[31] reg[30] shift_reg_len8
-x6 VPWR net5 clkb net9 rstb ena VGND reg[45] reg[44] reg[43] reg[42] reg[41] reg[40] reg[39] reg[38] shift_reg_len8
-x7 VPWR net6 clkb net5 rstb ena VGND reg[53] reg[52] reg[51] reg[50] reg[49] reg[48] reg[47] reg[46] shift_reg_len8
-x8 VPWR net7 clkb net6 rstb ena VGND reg[61] reg[60] reg[59] reg[58] reg[57] reg[56] reg[55] reg[54] shift_reg_len8
-x9 VPWR net8 clkb net7 rstb ena VGND reg[69] reg[68] reg[67] reg[66] reg[65] reg[64] reg[63] reg[62] shift_reg_len8
-x10 VPWR net14 clkb net8 rstb ena VGND reg[77] reg[76] reg[75] reg[74] reg[73] reg[72] reg[71] reg[70] shift_reg_len8
-x15 VPWR net19 clkb net13 rstb ena VGND reg[113] reg[112] reg[111] reg[110] reg[109] reg[108] reg[107] reg[106] shift_reg_len8
-x11 VPWR net10 clkb net14 rstb ena VGND reg[84] reg[83] reg[82] reg[81] reg[80] reg[79] reg[78] shift_reg_len7
-x12 VPWR net11 clkb net10 rstb ena VGND reg[91] reg[90] reg[89] reg[88] reg[87] reg[86] reg[85] shift_reg_len7
-x13 VPWR net12 clkb net11 rstb ena VGND reg[98] reg[97] reg[96] reg[95] reg[94] reg[93] reg[92] shift_reg_len7
-x14 VPWR net13 clkb net12 rstb ena VGND reg[105] reg[104] reg[103] reg[102] reg[101] reg[100] reg[99] shift_reg_len7
-x3 VPWR net3 clkb net2 rstb ena VGND reg[22] reg[21] reg[20] reg[19] reg[18] reg[17] reg[16] shift_reg_len7
-x17 VPWR net15 clkb net19 rstb ena VGND reg[121] reg[120] reg[119] reg[118] reg[117] reg[116] reg[115] reg[114] shift_reg_len8
-x18 VPWR net16 clkb net15 rstb ena VGND reg[129] reg[128] reg[127] reg[126] reg[125] reg[124] reg[123] reg[122] shift_reg_len8
-x19 VPWR net17 clkb net16 rstb ena VGND reg[135] reg[134] reg[133] reg[132] reg[131] reg[130] shift_reg_len6
-x20 VPWR net18 clkb net17 rstb ena VGND reg[141] reg[140] reg[139] reg[138] reg[137] reg[136] shift_reg_len6
-x21 VPWR net24 clkb net18 rstb ena VGND reg[148] reg[147] reg[146] reg[145] reg[144] reg[143] reg[142] shift_reg_len7
-x22 VPWR net20 clkb net24 rstb ena VGND reg[156] reg[155] reg[154] reg[153] reg[152] reg[151] reg[150] reg[149] shift_reg_len8
-x23 VPWR net21 clkb net20 rstb ena VGND reg[164] reg[163] reg[162] reg[161] reg[160] reg[159] reg[158] reg[157] shift_reg_len8
-x24 VPWR net23 clkb net22 rstb ena VGND reg[179] reg[178] reg[177] reg[176] reg[175] reg[174] reg[173] reg[172] shift_reg_len8
-x25 VPWR net25 clkb net23 rstb ena VGND reg[187] reg[186] reg[185] reg[184] reg[183] reg[182] reg[181] reg[180] shift_reg_len8
-x26 VPWR out clkb net25 rstb ena VGND reg[195] reg[194] reg[193] reg[192] reg[191] reg[190] reg[189] reg[188] shift_reg_len8
-x27 VPWR net22 clkb net21 rstb ena VGND reg[171] reg[170] reg[169] reg[168] reg[167] reg[166] reg[165] shift_reg_len7
-x16 clkb clk VPWR VGND sg13cmos5l_inv_16
+* expanding   symbol:  sg13cmos5l_stdcells/sg13cmos5l_tielo.sym # of pins=1
+** sym_path: /foss/pdks/ihp-sg13cmos5l/libs.tech/xschem/sg13cmos5l_stdcells/sg13cmos5l_tielo.sym
+** sch_path: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/sch/xschem/sg13cmos5l_tielo.sch
+.subckt sg13cmos5l_tielo L_LO VDD VSS
+
+*.opin L_LO
+XM1 net3 net1 VSS VSS sg13_lv_nmos w=385.00n l=130.00n ng=1 m=1 mm_ok=1
+XM2 L_LO net2 VSS VSS sg13_lv_nmos w=880.0n l=130.00n ng=1 m=1 mm_ok=1
+XM3 net1 net1 VDD VDD sg13_lv_pmos w=300n l=130.00n ng=1 m=1 mm_ok=1
+XM4 net2 net3 VDD VDD sg13_lv_pmos w=1.045u l=130.00n ng=1 m=1 mm_ok=1
 .ends
 
 
-* expanding   symbol:  mirror_n.sym # of pins=9
-** sym_path: /work/xschem/mirror_n.sym
-** sch_path: /work/xschem/mirror_n.sch
-.subckt mirror_n VAPWR VDPWR ibias iout_fixed iout_1 iout_2 ictrl_1[1] ictrl_1[0] ictrl_2[1] ictrl_2[0] GND
-*.iopin ibias
-*.iopin iout_fixed
-*.iopin iout_1
-*.ipin ictrl_1[1],ictrl_1[0]
-*.ipin ictrl_2[1],ictrl_2[0]
-*.iopin iout_2
-*.iopin VAPWR
-*.iopin VDPWR
-*.iopin GND
-XM1 ibias ibias GND GND sg13_hv_nmos w=10u l=1u ng=2
-XM2 iout_fixed ibias GND GND sg13_hv_nmos w=10u l=1u ng=2
-XM6 i1_1x ibias GND GND sg13_hv_nmos w=10u l=1u ng=2
-XM8 iout_1 ibias GND GND sg13_hv_nmos w=10u l=1u ng=2
-XM10 i1_2x ibias GND GND sg13_hv_nmos w=20u l=1u ng=4
-x4 GND VDPWR VAPWR ictrl_1[0] i1_1x iout_1 mosbius_asw_3v3
-x5 GND VDPWR VAPWR ictrl_1[1] i1_2x iout_1 mosbius_asw_3v3
-XM14 i2_1x ibias GND GND sg13_hv_nmos w=10u l=1u ng=2
-XM16 iout_2 ibias GND GND sg13_hv_nmos w=10u l=1u ng=2
-XM18 i2_2x ibias GND GND sg13_hv_nmos w=20u l=1u ng=4
-x1 GND VDPWR VAPWR ictrl_2[0] i2_1x iout_2 mosbius_asw_3v3
-x2 GND VDPWR VAPWR ictrl_2[1] i2_2x iout_2 mosbius_asw_3v3
-XM4 GND GND GND GND sg13_hv_nmos w=20u l=1u ng=4
-.ends
+* expanding   symbol:  sg13cmos5l_stdcells/sg13cmos5l_inv_16.sym # of pins=2
+** sym_path: /foss/pdks/ihp-sg13cmos5l/libs.tech/xschem/sg13cmos5l_stdcells/sg13cmos5l_inv_16.sym
+** sch_path: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/sch/xschem/sg13cmos5l_inv_16.sch
+.subckt sg13cmos5l_inv_16 Y A VDD VSS
 
-
-* expanding   symbol:  mosbius_asw_3v3.sym # of pins=6
-** sym_path: /work/xschem/mosbius_asw_3v3.sym
-** sch_path: /work/xschem/mosbius_asw_3v3.sch
-.subckt mosbius_asw_3v3 VGND VDPWR VAPWR ctrl mod bus
-*.ipin ctrl
-*.iopin VDPWR
-*.iopin VGND
-*.iopin mod
-*.iopin VAPWR
-*.iopin bus
-x1 VGND VDPWR VAPWR ctrl tgon_p tgon_n lv2hv
-XM1 mod tgon_n bus VAPWR sg13_hv_pmos w=60u l=0.40u ng=8
-XM2 bus tgon_p mod VGND sg13_hv_nmos w=24u l=0.45u ng=4
-.ends
-
-
-* expanding   symbol:  ota_n.sym # of pins=9
-** sym_path: /work/xschem/ota_n.sym
-** sch_path: /work/xschem/ota_n.sch
-.subckt ota_n VAPWR VDPWR inp out inm ctrl_tail[1] ctrl_tail[0] ctrl_diode vbias GND
-*.iopin vbias
-*.ipin ctrl_tail[1],ctrl_tail[0]
-*.iopin VAPWR
-*.iopin VDPWR
-*.iopin GND
-*.ipin ctrl_diode
-*.ipin inp
-*.ipin inm
-*.opin out
-XM1 outb outb VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12
-XM2 out out_gate VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12
-x2 GND VDPWR VAPWR ctrl_diode_b outb out_gate mosbius_asw_3v3
-x3 GND VDPWR VAPWR ctrl_diode out out_gate mosbius_asw_3v3
-XM7 ctrl_diode_b ctrl_diode GND GND sg13_lv_nmos w=0.74u l=0.13u ng=1
-XM8 ctrl_diode_b ctrl_diode VDPWR VDPWR sg13_lv_pmos w=1.12u l=0.13u ng=1
-XM3 VAPWR VAPWR VAPWR VAPWR sg13_hv_pmos w=20u l=1u ng=4
-XM4 outb inp itail GND sg13_hv_nmos w=40u l=0.5u ng=8
-XM5 out inm itail GND sg13_hv_nmos w=40u l=0.5u ng=8
-XM6 itail_1x vbias GND GND sg13_hv_nmos w=20u l=1u ng=4
-XM9 itail vbias GND GND sg13_hv_nmos w=20u l=1u ng=4
-XM10 itail_2x vbias GND GND sg13_hv_nmos w=40u l=1u ng=8
-x4 GND VDPWR VAPWR ctrl_tail[0] itail_1x itail mosbius_asw_3v3
-x5 GND VDPWR VAPWR ctrl_tail[1] itail_2x itail mosbius_asw_3v3
-XM11 itail itail itail GND sg13_hv_nmos w=10u l=0.5u ng=2
-.ends
-
-
-* expanding   symbol:  mirror_p.sym # of pins=8
-** sym_path: /work/xschem/mirror_p.sym
-** sch_path: /work/xschem/mirror_p.sch
-.subckt mirror_p VAPWR VDPWR ibias iout_1 iout_2 ictrl_1[1] ictrl_1[0] ictrl_2[1] ictrl_2[0] GND
-*.iopin ibias
-*.iopin iout_1
-*.ipin ictrl_1[1],ictrl_1[0]
-*.ipin ictrl_2[1],ictrl_2[0]
-*.iopin iout_2
-*.iopin VAPWR
-*.iopin VDPWR
-*.iopin GND
-x4 GND VDPWR VAPWR ictrl_1[0] i1_1x iout_1 mosbius_asw_3v3
-x5 GND VDPWR VAPWR ictrl_1[1] i1_2x iout_1 mosbius_asw_3v3
-x1 GND VDPWR VAPWR ictrl_2[0] i2_1x iout_2 mosbius_asw_3v3
-x2 GND VDPWR VAPWR ictrl_2[1] i2_2x iout_2 mosbius_asw_3v3
-XM3 iout_1 ibias VAPWR VAPWR sg13_hv_pmos w=30u l=1u ng=6
-XM4 ibias ibias VAPWR VAPWR sg13_hv_pmos w=30u l=1u ng=6
-XM5 i1_1x ibias VAPWR VAPWR sg13_hv_pmos w=30u l=1u ng=6
-XM7 i1_2x ibias VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12
-XM1 iout_2 ibias VAPWR VAPWR sg13_hv_pmos w=30u l=1u ng=6
-XM2 i2_1x ibias VAPWR VAPWR sg13_hv_pmos w=30u l=1u ng=6
-XM6 i2_2x ibias VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12
-XM8 VAPWR VAPWR VAPWR VAPWR sg13_hv_pmos w=40u l=1u ng=8
-XM9 VAPWR ibias VAPWR VAPWR sg13_hv_pmos w=5u l=1u ng=1
-.ends
-
-
-* expanding   symbol:  diff_n.sym # of pins=10
-** sym_path: /work/xschem/diff_n.sym
-** sch_path: /work/xschem/diff_n.sch
-.subckt diff_n VAPWR VDPWR outp outm inp inm ctrl_tail[1] ctrl_tail[0] ctrl_source vbias GND
-*.iopin vbias
-*.ipin ctrl_tail[1],ctrl_tail[0]
-*.iopin VAPWR
-*.iopin VDPWR
-*.iopin GND
-*.ipin ctrl_source
-*.ipin inp
-*.ipin inm
-*.iopin outp
-*.iopin outm
-XM1 outp inp itail GND sg13_hv_nmos w=40u l=0.5u ng=8
-XM2 outm inm itail GND sg13_hv_nmos w=40u l=0.5u ng=8
-XM6 itail_1x vbias GND GND sg13_hv_nmos w=20u l=1u ng=4
-XM8 itail vbias GND GND sg13_hv_nmos w=20u l=1u ng=4
-XM10 itail_2x vbias GND GND sg13_hv_nmos w=40u l=1u ng=8
-x4 GND VDPWR VAPWR ctrl_tail[0] itail_1x itail mosbius_asw_3v3
-x5 GND VDPWR VAPWR ctrl_tail[1] itail_2x itail mosbius_asw_3v3
-x1 GND VDPWR VAPWR ctrl_source itail GND mosbius_asw_3v3
-XM3 itail itail itail GND sg13_hv_nmos w=10u l=0.5u ng=2
-.ends
-
-
-* expanding   symbol:  diff_p.sym # of pins=10
-** sym_path: /work/xschem/diff_p.sym
-** sch_path: /work/xschem/diff_p.sch
-.subckt diff_p VAPWR VDPWR outp outm inp inm ctrl_tail[1] ctrl_tail[0] ctrl_source vbias GND
-*.iopin vbias
-*.ipin ctrl_tail[1],ctrl_tail[0]
-*.iopin VAPWR
-*.iopin VDPWR
-*.iopin GND
-*.ipin ctrl_source
-*.ipin inp
-*.ipin inm
-*.iopin outp
-*.iopin outm
-x4 GND VDPWR VAPWR ctrl_tail[0] itail_1x itail mosbius_asw_3v3
-x5 GND VDPWR VAPWR ctrl_tail[1] itail_2x itail mosbius_asw_3v3
-x1 GND VDPWR VAPWR ctrl_source itail VAPWR mosbius_asw_3v3
-XM3 outp inp itail itail sg13_hv_pmos w=120u l=0.5u ng=24
-XM4 outm inm itail itail sg13_hv_pmos w=120u l=0.5u ng=24
-XM1 itail vbias VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12
-XM5 itail_1x vbias VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12
-XM7 itail_2x vbias VAPWR VAPWR sg13_hv_pmos w=120u l=1u ng=24
-XM2 itail itail itail itail sg13_hv_pmos w=20u l=0.5u ng=4
-.ends
-
-
-* expanding   symbol:  nmos_prog.sym # of pins=8
-** sym_path: /work/xschem/nmos_prog.sym
-** sch_path: /work/xschem/nmos_prog.sch
-.subckt nmos_prog VAPWR VDPWR Vd Vg Vs ctrl_source ctrl_width[1] ctrl_width[0] GND
-*.ipin ctrl_width[1],ctrl_width[0]
-*.iopin Vs
-*.iopin Vg
-*.iopin Vd
-*.iopin VAPWR
-*.iopin VDPWR
-*.iopin GND
-*.ipin ctrl_source
-XM1 Vd Vg Vs GND sg13_hv_nmos w=10u l=0.5u ng=2
-XM2 Vd_1x Vg Vs GND sg13_hv_nmos w=10u l=0.5u ng=2
-XM3 Vd_2x Vg Vs GND sg13_hv_nmos w=20u l=0.5u ng=4
-x1 GND VDPWR VAPWR ctrl_width[0] Vd_1x Vd mosbius_asw_3v3
-x2 GND VDPWR VAPWR ctrl_width[1] Vd_2x Vd mosbius_asw_3v3
-x3 GND VDPWR VAPWR ctrl_source Vs GND mosbius_asw_3v3
-XM4 Vs Vg Vs GND sg13_hv_nmos w=20u l=0.5u ng=4
-.ends
-
-
-* expanding   symbol:  pmos_prog.sym # of pins=8
-** sym_path: /work/xschem/pmos_prog.sym
-** sch_path: /work/xschem/pmos_prog.sch
-.subckt pmos_prog VAPWR VDPWR Vs Vg Vd ctrl_source ctrl_width[1] ctrl_width[0] GND
-*.ipin ctrl_width[1],ctrl_width[0]
-*.iopin Vs
-*.iopin Vg
-*.iopin Vd
-*.iopin VAPWR
-*.iopin VDPWR
-*.iopin GND
-*.ipin ctrl_source
-x1 GND VDPWR VAPWR ctrl_width[0] Vd_1x Vd mosbius_asw_3v3
-x2 GND VDPWR VAPWR ctrl_width[1] Vd_2x Vd mosbius_asw_3v3
-x3 GND VDPWR VAPWR ctrl_source Vs VAPWR mosbius_asw_3v3
-XM1 Vd Vg Vs Vs sg13_hv_pmos w=30u l=0.5u ng=6
-XM2 Vd_1x Vg Vs Vs sg13_hv_pmos w=30u l=0.5u ng=6
-XM3 Vd_2x Vg Vs Vs sg13_hv_pmos w=60u l=0.5u ng=12
-XM4 Vs Vs Vs Vs sg13_hv_pmos w=20u l=0.5u ng=4
-.ends
-
-
-* expanding   symbol:  shift_reg_len8.sym # of pins=8
-** sym_path: /work/xschem/shift_reg_len8.sym
-** sch_path: /work/xschem/shift_reg_len8.sch
-.subckt shift_reg_len8 VPWR out clkb dat rstb ena VGND data[7] data[6] data[5] data[4] data[3] data[2] data[1] data[0]
-*.ipin clkb
-*.ipin dat
-*.ipin rstb
-*.iopin VPWR
-*.opin data[7],data[6],data[5],data[4],data[3],data[2],data[1],data[0]
-*.ipin ena
-*.opin out
-*.iopin VGND
-x10[7] data[7] out ena VPWR VGND sg13cmos5l_and2_1
-x10[6] data[6] reg[6] ena VPWR VGND sg13cmos5l_and2_1
-x10[5] data[5] reg[5] ena VPWR VGND sg13cmos5l_and2_1
-x10[4] data[4] reg[4] ena VPWR VGND sg13cmos5l_and2_1
-x10[3] data[3] reg[3] ena VPWR VGND sg13cmos5l_and2_1
-x10[2] data[2] reg[2] ena VPWR VGND sg13cmos5l_and2_1
-x10[1] data[1] reg[1] ena VPWR VGND sg13cmos5l_and2_1
-x10[0] data[0] reg[0] ena VPWR VGND sg13cmos5l_and2_1
-*  x1 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x2 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x3 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x4 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x5 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x6 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x7 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x8 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-x9 clk clkb VPWR VGND sg13cmos5l_inv_1
-.ends
-
-
-* expanding   symbol:  shift_reg_len7.sym # of pins=8
-** sym_path: /work/xschem/shift_reg_len7.sym
-** sch_path: /work/xschem/shift_reg_len7.sch
-.subckt shift_reg_len7 VPWR out clkb dat rstb ena VGND data[6] data[5] data[4] data[3] data[2] data[1] data[0]
-*.ipin clkb
-*.ipin dat
-*.ipin rstb
-*.iopin VPWR
-*.iopin VGND
-*.opin data[6],data[5],data[4],data[3],data[2],data[1],data[0]
-*.ipin ena
-*.opin out
-x8 clk clkb VPWR VGND sg13cmos5l_inv_1
-x9[6] data[6] out ena VPWR VGND sg13cmos5l_and2_1
-x9[5] data[5] reg[5] ena VPWR VGND sg13cmos5l_and2_1
-x9[4] data[4] reg[4] ena VPWR VGND sg13cmos5l_and2_1
-x9[3] data[3] reg[3] ena VPWR VGND sg13cmos5l_and2_1
-x9[2] data[2] reg[2] ena VPWR VGND sg13cmos5l_and2_1
-x9[1] data[1] reg[1] ena VPWR VGND sg13cmos5l_and2_1
-x9[0] data[0] reg[0] ena VPWR VGND sg13cmos5l_and2_1
-*  x1 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x2 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x3 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x4 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x5 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x6 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x7 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
+*.opin Y
+*.ipin A
+XM1 Y A VSS VSS sg13_lv_nmos w=11.84u l=130.00n ng=16 m=1 mm_ok=1
+XM2 Y A VDD VDD sg13_lv_pmos w=17.92u l=130.00n ng=16 m=1 mm_ok=1
 .ends
 
 
 * expanding   symbol:  shift_reg_len6.sym # of pins=8
-** sym_path: /work/xschem/shift_reg_len6.sym
-** sch_path: /work/xschem/shift_reg_len6.sch
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/shift_reg_len6.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/shift_reg_len6.sch
 .subckt shift_reg_len6 VPWR out clkb dat rstb ena VGND data[5] data[4] data[3] data[2] data[1] data[0]
 *.ipin clkb
 *.ipin dat
@@ -653,18 +433,290 @@ x8[3] data[3] reg[3] ena VPWR VGND sg13cmos5l_and2_1
 x8[2] data[2] reg[2] ena VPWR VGND sg13cmos5l_and2_1
 x8[1] data[1] reg[1] ena VPWR VGND sg13cmos5l_and2_1
 x8[0] data[0] reg[0] ena VPWR VGND sg13cmos5l_and2_1
-*  x8 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x1 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x2 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x3 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x4 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
-*  x5 -  sg13cmos5l_dfrbpq_1  IS MISSING !!!!
+x8 reg[0] clk dat rstb VPWR VGND sg13cmos5l_dfrbpq_1
+x1 reg[1] clk reg[0] rstb VPWR VGND sg13cmos5l_dfrbpq_1
+x2 reg[2] clk reg[1] rstb VPWR VGND sg13cmos5l_dfrbpq_1
+x3 reg[3] clk reg[2] rstb VPWR VGND sg13cmos5l_dfrbpq_1
+x4 reg[4] clk reg[3] rstb VPWR VGND sg13cmos5l_dfrbpq_1
+x5 out clk reg[4] rstb VPWR VGND sg13cmos5l_dfrbpq_1
+.ends
+
+
+* expanding   symbol:  mirror_n.sym # of pins=9
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mirror_n.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mirror_n.sch
+.subckt mirror_n VAPWR VDPWR ibias iout_fixed iout_1 iout_2 ictrl_1[1] ictrl_1[0] ictrl_2[1] ictrl_2[0] GND
+*.iopin ibias
+*.iopin iout_fixed
+*.iopin iout_1
+*.ipin ictrl_1[1],ictrl_1[0]
+*.ipin ictrl_2[1],ictrl_2[0]
+*.iopin iout_2
+*.iopin VAPWR
+*.iopin VDPWR
+*.iopin GND
+XM1 ibias ibias GND GND sg13_hv_nmos w=10u l=1u ng=2 m=1 mm_ok=1
+XM2 iout_fixed ibias GND GND sg13_hv_nmos w=10u l=1u ng=2 m=1 mm_ok=1
+XM6 i1_1x ibias GND GND sg13_hv_nmos w=10u l=1u ng=2 m=1 mm_ok=1
+XM8 iout_1 ibias GND GND sg13_hv_nmos w=10u l=1u ng=2 m=1 mm_ok=1
+XM10 i1_2x ibias GND GND sg13_hv_nmos w=20u l=1u ng=4 m=1 mm_ok=1
+x4 GND VDPWR VAPWR ictrl_1[0] i1_1x iout_1 mosbius_asw_3v3
+x5 GND VDPWR VAPWR ictrl_1[1] i1_2x iout_1 mosbius_asw_3v3
+XM14 i2_1x ibias GND GND sg13_hv_nmos w=10u l=1u ng=2 m=1 mm_ok=1
+XM16 iout_2 ibias GND GND sg13_hv_nmos w=10u l=1u ng=2 m=1 mm_ok=1
+XM18 i2_2x ibias GND GND sg13_hv_nmos w=20u l=1u ng=4 m=1 mm_ok=1
+x1 GND VDPWR VAPWR ictrl_2[0] i2_1x iout_2 mosbius_asw_3v3
+x2 GND VDPWR VAPWR ictrl_2[1] i2_2x iout_2 mosbius_asw_3v3
+XM4 GND GND GND GND sg13_hv_nmos w=20u l=1u ng=4 m=1 mm_ok=1
+.ends
+
+
+* expanding   symbol:  mosbius_asw_3v3.sym # of pins=6
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mosbius_asw_3v3.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mosbius_asw_3v3.sch
+.subckt mosbius_asw_3v3 VGND VDPWR VAPWR ctrl mod bus
+*.ipin ctrl
+*.iopin VDPWR
+*.iopin VGND
+*.iopin mod
+*.iopin VAPWR
+*.iopin bus
+x1 VGND VDPWR VAPWR ctrl tgon_p tgon_n lv2hv
+XM1 mod tgon_n bus VAPWR sg13_hv_pmos w=60u l=0.40u ng=8 m=1 mm_ok=1
+XM2 bus tgon_p mod VGND sg13_hv_nmos w=24u l=0.45u ng=4 m=1 mm_ok=1
+.ends
+
+
+* expanding   symbol:  ota_n.sym # of pins=10
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/ota_n.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/ota_n.sch
+.subckt ota_n VAPWR VDPWR inp outp outm inm ctrl_tail[1] ctrl_tail[0] ctrl_mode[1] ctrl_mode[0] vbias GND
+*.iopin vbias
+*.ipin ctrl_tail[1],ctrl_tail[0]
+*.iopin VAPWR
+*.iopin VDPWR
+*.iopin GND
+*.ipin ctrl_mode[1],ctrl_mode[0]
+*.ipin inp
+*.ipin inm
+*.opin outm
+*.opin outp
+XM1 outp outp VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12 m=1 mm_ok=1
+XM2 outm out_gate VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12 m=1 mm_ok=1
+x2 GND VDPWR VAPWR ctrl_mode[0] outp out_gate mosbius_asw_3v3
+x3 GND VDPWR VAPWR ctrl_mode[1] outm out_gate mosbius_asw_3v3
+XM3 VAPWR VAPWR VAPWR VAPWR sg13_hv_pmos w=20u l=1u ng=4 m=1 mm_ok=1
+XM4 outp inp itail GND sg13_hv_nmos w=40u l=0.5u ng=8 m=1 mm_ok=1
+XM5 outm inm itail GND sg13_hv_nmos w=40u l=0.5u ng=8 m=1 mm_ok=1
+XM6 itail_1x vbias GND GND sg13_hv_nmos w=20u l=1u ng=4 m=1 mm_ok=1
+XM9 itail vbias GND GND sg13_hv_nmos w=20u l=1u ng=4 m=1 mm_ok=1
+XM10 itail_2x vbias GND GND sg13_hv_nmos w=40u l=1u ng=8 m=1 mm_ok=1
+x4 GND VDPWR VAPWR ctrl_tail[0] itail_1x itail mosbius_asw_3v3
+x5 GND VDPWR VAPWR ctrl_tail[1] itail_2x itail mosbius_asw_3v3
+XM11 itail itail itail GND sg13_hv_nmos w=10u l=0.5u ng=2 m=1 mm_ok=1
+.ends
+
+
+* expanding   symbol:  mirror_p.sym # of pins=8
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mirror_p.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/mirror_p.sch
+.subckt mirror_p VAPWR VDPWR ibias iout_1 iout_2 ictrl_1[1] ictrl_1[0] ictrl_2[1] ictrl_2[0] GND
+*.iopin ibias
+*.iopin iout_1
+*.ipin ictrl_1[1],ictrl_1[0]
+*.ipin ictrl_2[1],ictrl_2[0]
+*.iopin iout_2
+*.iopin VAPWR
+*.iopin VDPWR
+*.iopin GND
+x4 GND VDPWR VAPWR ictrl_1[0] i1_1x iout_1 mosbius_asw_3v3
+x5 GND VDPWR VAPWR ictrl_1[1] i1_2x iout_1 mosbius_asw_3v3
+x1 GND VDPWR VAPWR ictrl_2[0] i2_1x iout_2 mosbius_asw_3v3
+x2 GND VDPWR VAPWR ictrl_2[1] i2_2x iout_2 mosbius_asw_3v3
+XM3 iout_1 ibias VAPWR VAPWR sg13_hv_pmos w=30u l=1u ng=6 m=1 mm_ok=1
+XM4 ibias ibias VAPWR VAPWR sg13_hv_pmos w=30u l=1u ng=6 m=1 mm_ok=1
+XM5 i1_1x ibias VAPWR VAPWR sg13_hv_pmos w=30u l=1u ng=6 m=1 mm_ok=1
+XM7 i1_2x ibias VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12 m=1 mm_ok=1
+XM1 iout_2 ibias VAPWR VAPWR sg13_hv_pmos w=30u l=1u ng=6 m=1 mm_ok=1
+XM2 i2_1x ibias VAPWR VAPWR sg13_hv_pmos w=30u l=1u ng=6 m=1 mm_ok=1
+XM6 i2_2x ibias VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12 m=1 mm_ok=1
+XM8 VAPWR VAPWR VAPWR VAPWR sg13_hv_pmos w=40u l=1u ng=8 m=1 mm_ok=1
+XM9 VAPWR ibias VAPWR VAPWR sg13_hv_pmos w=5u l=1u ng=1 m=1 mm_ok=1
+.ends
+
+
+* expanding   symbol:  diff_n.sym # of pins=10
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/diff_n.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/diff_n.sch
+.subckt diff_n VAPWR VDPWR outp outm inp inm ctrl_tail[1] ctrl_tail[0] ctrl_source vbias GND
+*.iopin vbias
+*.ipin ctrl_tail[1],ctrl_tail[0]
+*.iopin VAPWR
+*.iopin VDPWR
+*.iopin GND
+*.ipin ctrl_source
+*.ipin inp
+*.ipin inm
+*.iopin outp
+*.iopin outm
+XM1 outp inp itail GND sg13_hv_nmos w=40u l=0.5u ng=8 m=1 mm_ok=1
+XM2 outm inm itail GND sg13_hv_nmos w=40u l=0.5u ng=8 m=1 mm_ok=1
+XM6 itail_1x vbias GND GND sg13_hv_nmos w=20u l=1u ng=4 m=1 mm_ok=1
+XM8 itail vbias GND GND sg13_hv_nmos w=20u l=1u ng=4 m=1 mm_ok=1
+XM10 itail_2x vbias GND GND sg13_hv_nmos w=40u l=1u ng=8 m=1 mm_ok=1
+x4 GND VDPWR VAPWR ctrl_tail[0] itail_1x itail mosbius_asw_3v3
+x5 GND VDPWR VAPWR ctrl_tail[1] itail_2x itail mosbius_asw_3v3
+x1 GND VDPWR VAPWR ctrl_source itail GND mosbius_asw_3v3
+XM3 itail itail itail GND sg13_hv_nmos w=10u l=0.5u ng=2 m=1 mm_ok=1
+.ends
+
+
+* expanding   symbol:  diff_p.sym # of pins=10
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/diff_p.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/diff_p.sch
+.subckt diff_p VAPWR VDPWR outp outm inp inm ctrl_tail[1] ctrl_tail[0] ctrl_source vbias GND
+*.iopin vbias
+*.ipin ctrl_tail[1],ctrl_tail[0]
+*.iopin VAPWR
+*.iopin VDPWR
+*.iopin GND
+*.ipin ctrl_source
+*.ipin inp
+*.ipin inm
+*.iopin outp
+*.iopin outm
+x4 GND VDPWR VAPWR ctrl_tail[0] itail_1x itail mosbius_asw_3v3
+x5 GND VDPWR VAPWR ctrl_tail[1] itail_2x itail mosbius_asw_3v3
+x1 GND VDPWR VAPWR ctrl_source itail VAPWR mosbius_asw_3v3
+XM3 outp inp itail itail sg13_hv_pmos w=120u l=0.5u ng=24 m=1 mm_ok=1
+XM4 outm inm itail itail sg13_hv_pmos w=120u l=0.5u ng=24 m=1 mm_ok=1
+XM1 itail vbias VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12 m=1 mm_ok=1
+XM5 itail_1x vbias VAPWR VAPWR sg13_hv_pmos w=60u l=1u ng=12 m=1 mm_ok=1
+XM7 itail_2x vbias VAPWR VAPWR sg13_hv_pmos w=120u l=1u ng=24 m=1 mm_ok=1
+XM2 itail itail itail itail sg13_hv_pmos w=20u l=0.5u ng=4 m=1 mm_ok=1
+.ends
+
+
+* expanding   symbol:  nmos_prog.sym # of pins=8
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/nmos_prog.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/nmos_prog.sch
+.subckt nmos_prog VAPWR VDPWR Vd Vg Vs ctrl_source ctrl_width[1] ctrl_width[0] GND
+*.ipin ctrl_width[1],ctrl_width[0]
+*.iopin Vs
+*.iopin Vg
+*.iopin Vd
+*.iopin VAPWR
+*.iopin VDPWR
+*.iopin GND
+*.ipin ctrl_source
+XM1 Vd Vg Vs GND sg13_hv_nmos w=10u l=0.5u ng=2 m=1 mm_ok=1
+XM2 Vd_1x Vg Vs GND sg13_hv_nmos w=10u l=0.5u ng=2 m=1 mm_ok=1
+XM3 Vd_2x Vg Vs GND sg13_hv_nmos w=20u l=0.5u ng=4 m=1 mm_ok=1
+x1 GND VDPWR VAPWR ctrl_width[0] Vd_1x Vd mosbius_asw_3v3
+x2 GND VDPWR VAPWR ctrl_width[1] Vd_2x Vd mosbius_asw_3v3
+x3 GND VDPWR VAPWR ctrl_source Vs GND mosbius_asw_3v3
+XM4 Vs Vg Vs GND sg13_hv_nmos w=20u l=0.5u ng=4 m=1 mm_ok=1
+.ends
+
+
+* expanding   symbol:  pmos_prog.sym # of pins=8
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/pmos_prog.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/pmos_prog.sch
+.subckt pmos_prog VAPWR VDPWR Vs Vg Vd ctrl_source ctrl_width[1] ctrl_width[0] GND
+*.ipin ctrl_width[1],ctrl_width[0]
+*.iopin Vs
+*.iopin Vg
+*.iopin Vd
+*.iopin VAPWR
+*.iopin VDPWR
+*.iopin GND
+*.ipin ctrl_source
+x1 GND VDPWR VAPWR ctrl_width[0] Vd_1x Vd mosbius_asw_3v3
+x2 GND VDPWR VAPWR ctrl_width[1] Vd_2x Vd mosbius_asw_3v3
+x3 GND VDPWR VAPWR ctrl_source Vs VAPWR mosbius_asw_3v3
+XM1 Vd Vg Vs Vs sg13_hv_pmos w=30u l=0.5u ng=6 m=1 mm_ok=1
+XM2 Vd_1x Vg Vs Vs sg13_hv_pmos w=30u l=0.5u ng=6 m=1 mm_ok=1
+XM3 Vd_2x Vg Vs Vs sg13_hv_pmos w=60u l=0.5u ng=12 m=1 mm_ok=1
+XM4 Vs Vs Vs Vs sg13_hv_pmos w=20u l=0.5u ng=4 m=1 mm_ok=1
+.ends
+
+
+* expanding   symbol:  sg13cmos5l_stdcells/sg13cmos5l_inv_1.sym # of pins=2
+** sym_path: /foss/pdks/ihp-sg13cmos5l/libs.tech/xschem/sg13cmos5l_stdcells/sg13cmos5l_inv_1.sym
+** sch_path: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/sch/xschem/sg13cmos5l_inv_1.sch
+.subckt sg13cmos5l_inv_1 Y A VDD VSS
+
+*.opin Y
+*.ipin A
+XM1 Y A VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 m=1 mm_ok=1
+XM2 Y A VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 m=1 mm_ok=1
+.ends
+
+
+* expanding   symbol:  sg13cmos5l_stdcells/sg13cmos5l_and2_1.sym # of pins=3
+** sym_path: /foss/pdks/ihp-sg13cmos5l/libs.tech/xschem/sg13cmos5l_stdcells/sg13cmos5l_and2_1.sym
+** sch_path: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/sch/xschem/sg13cmos5l_and2_1.sch
+.subckt sg13cmos5l_and2_1 X A B VDD VSS
+
+*.ipin A
+*.ipin B
+*.opin X
+XM1 net1 A net2 VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 m=1 mm_ok=1
+XM2 net2 B VSS VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 m=1 mm_ok=1
+XM3 X net1 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 m=1 mm_ok=1
+XM4 net1 B VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 m=1 mm_ok=1
+XM5 net1 A VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 m=1 mm_ok=1
+XM6 X net1 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 m=1 mm_ok=1
+.ends
+
+
+* expanding   symbol:  sg13cmos5l_stdcells/sg13cmos5l_dfrbpq_1.sym # of pins=4
+** sym_path: /foss/pdks/ihp-sg13cmos5l/libs.tech/xschem/sg13cmos5l_stdcells/sg13cmos5l_dfrbpq_1.sym
+** sch_path: /foss/pdks/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/sch/xschem/sg13cmos5l_dfrbpq_1.sch
+.subckt sg13cmos5l_dfrbpq_1 Q CLK D RESET_B VDD VSS
+
+*.opin Q
+*.ipin CLK
+*.ipin D
+*.ipin RESET_B
+XM1 Db D net12 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM2 net12 RESET_B VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM3 net3 clkneg net11 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM4 net11 net1 VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM5 net1 net3 net7 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM6 net7 RESET_B VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM7 net2 net3 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 m=1 mm_ok=1
+XM8 Q net2 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 m=1 mm_ok=1
+XM9 clkneg CLK VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 m=1 mm_ok=1
+XM10 clkpos clkneg VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 m=1 mm_ok=1
+XM11 Db clkneg net5 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM12 net5 clkpos net10 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM13 net10 net4 net6 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM14 net6 RESET_B VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM15 net4 net5 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 m=1 mm_ok=1
+XM16 net4 clkpos net3 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 m=1 mm_ok=1
+XM17 Db RESET_B VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM18 Db D VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM19 net9 net1 VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM20 net3 clkpos net9 VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM21 net1 net3 VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM22 net1 RESET_B VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM23 net2 net3 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 m=1 mm_ok=1
+XM24 Q net2 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 m=1 mm_ok=1
+XM25 clkneg CLK VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 m=1 mm_ok=1
+XM26 clkpos clkneg VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 m=1 mm_ok=1
+XM27 Db clkpos net5 VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM28 net8 net4 VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM29 net5 clkneg net8 VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM30 net5 RESET_B VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 m=1 mm_ok=1
+XM31 net4 net5 VDD VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 m=1 mm_ok=1
+XM32 net4 clkneg net3 VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 m=1 mm_ok=1
 .ends
 
 
 * expanding   symbol:  lv2hv.sym # of pins=6
-** sym_path: /work/xschem/lv2hv.sym
-** sch_path: /work/xschem/lv2hv.sch
+** sym_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/lv2hv.sym
+** sch_path: /work/tt-ihp27a-cmos5l-minimosbius/xschem/lv2hv.sch
 .subckt lv2hv VGND VDPWR VAPWR in out_p out_n
 *.iopin VAPWR
 *.iopin VGND
@@ -672,20 +724,20 @@ x8[0] data[0] reg[0] ena VPWR VGND sg13cmos5l_and2_1
 *.iopin VDPWR
 *.opin out_p
 *.opin out_n
-XM1 in_n in VGND VGND sg13_lv_nmos w=0.75u l=0.13u ng=1
-XM2 in_n in VDPWR VDPWR sg13_lv_pmos w=1.5u l=0.13u ng=1
-XM11 in_p in_n VGND VGND sg13_lv_nmos w=0.75u l=0.13u ng=1
-XM12 in_p in_n VDPWR VDPWR sg13_lv_pmos w=1.5u l=0.13u ng=1
-XM3 i_n in_p VGND VGND sg13_hv_nmos w=1.4u l=0.45u ng=2
-XM4 i_p in_n VGND VGND sg13_hv_nmos w=1.4u l=0.45u ng=2
-XM5 i_n i_p net2 VAPWR sg13_hv_pmos w=0.7u l=0.4u ng=1
-XM6 i_p i_n net1 VAPWR sg13_hv_pmos w=0.7u l=0.4u ng=1
-XM7 out_p i_n VGND VGND sg13_hv_nmos w=0.7u l=0.45u ng=1
-XM8 out_p i_n VAPWR VAPWR sg13_hv_pmos w=1.4u l=0.4u ng=2
-XM9 out_n i_p VGND VGND sg13_hv_nmos w=0.7u l=0.45u ng=1
-XM10 out_n i_p VAPWR VAPWR sg13_hv_pmos w=1.4u l=0.4u ng=2
-XM13 net2 i_n VAPWR VAPWR sg13_hv_pmos w=0.7u l=0.4u ng=1
-XM14 net1 i_p VAPWR VAPWR sg13_hv_pmos w=0.7u l=0.4u ng=1
+XM1 in_n in VGND VGND sg13_lv_nmos w=0.75u l=0.13u ng=1 m=1 mm_ok=1
+XM2 in_n in VDPWR VDPWR sg13_lv_pmos w=1.5u l=0.13u ng=1 m=1 mm_ok=1
+XM11 in_p in_n VGND VGND sg13_lv_nmos w=0.75u l=0.13u ng=1 m=1 mm_ok=1
+XM12 in_p in_n VDPWR VDPWR sg13_lv_pmos w=1.5u l=0.13u ng=1 m=1 mm_ok=1
+XM3 i_n in_p VGND VGND sg13_hv_nmos w=1.4u l=0.45u ng=2 m=1 mm_ok=1
+XM4 i_p in_n VGND VGND sg13_hv_nmos w=1.4u l=0.45u ng=2 m=1 mm_ok=1
+XM5 i_n i_p net2 VAPWR sg13_hv_pmos w=0.7u l=0.4u ng=1 m=1 mm_ok=1
+XM6 i_p i_n net1 VAPWR sg13_hv_pmos w=0.7u l=0.4u ng=1 m=1 mm_ok=1
+XM7 out_p i_n VGND VGND sg13_hv_nmos w=0.7u l=0.45u ng=1 m=1 mm_ok=1
+XM8 out_p i_n VAPWR VAPWR sg13_hv_pmos w=1.4u l=0.4u ng=2 m=1 mm_ok=1
+XM9 out_n i_p VGND VGND sg13_hv_nmos w=0.7u l=0.45u ng=1 m=1 mm_ok=1
+XM10 out_n i_p VAPWR VAPWR sg13_hv_pmos w=1.4u l=0.4u ng=2 m=1 mm_ok=1
+XM13 net2 i_n VAPWR VAPWR sg13_hv_pmos w=0.7u l=0.4u ng=1 m=1 mm_ok=1
+XM14 net1 i_p VAPWR VAPWR sg13_hv_pmos w=0.7u l=0.4u ng=1 m=1 mm_ok=1
 .ends
 
 .end
