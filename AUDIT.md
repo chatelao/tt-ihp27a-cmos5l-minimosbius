@@ -15,6 +15,8 @@ The design has been migrated from Kang's 196-bit bitstream (preserved at tag `cm
 | Magic + Netgen LVS (`tt_um_mosbius`) | **PASS*** | **`2729/2729` devices, `1629/1629` nets** (*with `sg13cmos5l_antennanp` excluded; all 37 connected ports match by name) |
 | Bus-row C-PEX (`extract_bus_caps.py`) | **PASS** | `12/12` bus rows, `5` analog pin bonds, `6` `cfg_bus_short`, `6` `cfg_bus_pwr` match `tnt_bits.py` (`213–506 fF`) |
 | Extracted `ngspice` (TT 27 °C, PSP103) | **PASS** | `mosbius_asw_3v3`: `Ron = 105.9 Ω`, `Ioff = 37.9 pA`; `ota_n_tnt` mode `01`: `32.97 dB` diff gain, `86.3 MHz` UGB, `86.2°` PM; mode `10`: `2.4645 V` DC OP, `-0.26 dB` SE / `+5.76 dB` diff; `shift_reg_len6`: shifts cleanly at 10 MHz |
+| DEF/LEF/GDS pin check | **PASS** | `51/51` signal pins match `tt_analog_2x2_pgvaa.def` exactly (`1.0 µm` tall) |
+| GitHub Actions CI (`gds`, `precheck`, `viewer`, `docs`) | **PASS** | `gds` `48s`, `precheck` `1m15s` (10/10), `viewer` `15s` (run `50664982741`); `docs` (run `50664982828`) |
 | `mini-mosbius-configurator` | **PASS** | Merged to `main` (`09c2620`), `cmos5l_device_library.spice` verified, `413 passed` |
 
 ---
