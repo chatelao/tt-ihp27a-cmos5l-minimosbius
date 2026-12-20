@@ -19,7 +19,7 @@ module tt_um_mosbius (
     inout  wire [7:0] ua,       // Analog pins, ua[5:0] used (analog_pins: 6 in info.yaml)
     input  wire       ena,      // always 1 when the design is powered, so you can ignore it
     input  wire       clk,      // clock
-    input  wire       rst_n     // reset_n - low to reset
+    input  wire       rst_n     // reset_n - active-low shift-register reset (TNT 192-bit map)
 );
 
 endmodule

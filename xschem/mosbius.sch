@@ -78,7 +78,7 @@ lab=VDPWR}
 N 2330 -2530 2360 -2530 {
 lab=VGND}
 N 2330 -2550 2510 -2550 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -2450 2360 -2450 {
 lab=VAPWR}
 N 2330 -2430 2360 -2430 {
@@ -98,7 +98,7 @@ lab=VDPWR}
 N 2330 -2050 2360 -2050 {
 lab=VGND}
 N 2330 -2070 2510 -2070 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -1970 2360 -1970 {
 lab=VAPWR}
 N 2330 -1950 2360 -1950 {
@@ -174,7 +174,7 @@ lab=VGND}
 N 310 -1980 340 -1980 {
 lab=xpt_otan_inp}
 N 540 -1980 580 -1980 {
-lab=xpt_otan_out}
+lab=xpt_otan_outp}
 N 310 -1960 340 -1960 {
 lab=xpt_otan_inm}
 N 540 -1460 580 -1460 {
@@ -226,27 +226,25 @@ lab=xpt_pfeta_g}
 N 1030 -400 1060 -400 {
 lab=xpt_pfeta_d}
 N 2510 -2800 2510 -60 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -2570 2710 -2570 {
 lab=VAPWR}
 N 2330 -2410 2710 -2410 {
 lab=VGND}
 N 1950 -2610 2030 -2610 {bus=true
-lab=cfga_vapwr[6:1]}
 N 1950 -2450 2030 -2450 {bus=true
-lab=cfga_vgnd[6:1]}
 N 2330 -2250 2710 -2250 {
 lab=xpt_otan_inp}
 N 1950 -2290 2030 -2290 {bus=true
 lab=cfga_otan_inp[3:1]}
 N 2330 -2390 2510 -2390 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -2230 2500 -2230 {bus=true
-lab=bus_A_int[3:1]}
+lab=bus_A[3:1]}
 N 1950 -2130 2030 -2130 {bus=true
-lab=cfga_otan_out[6:1]}
+lab=cfga_otan_outp[6:1]}
 N 2330 -2090 2710 -2090 {
-lab=xpt_otan_out}
+lab=xpt_otan_outp}
 N 2330 -1930 2710 -1930 {
 lab=xpt_mirn_a}
 N 2330 -1770 2710 -1770 {
@@ -262,25 +260,25 @@ lab=xpt_dpp_outp}
 N 2330 -970 2710 -970 {
 lab=xpt_nfeta_d}
 N 2330 -1910 2510 -1910 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -1750 2510 -1750 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -1430 2510 -1430 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -1110 2510 -1110 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -950 2510 -950 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -790 2510 -790 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -630 2510 -630 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -470 2510 -470 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -310 2510 -310 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -150 2510 -150 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2330 -810 2710 -810 {
 lab=xpt_nfeta_g}
 N 2330 -650 2710 -650 {
@@ -292,9 +290,9 @@ lab=xpt_pfeta_g}
 N 2330 -170 2710 -170 {
 lab=xpt_pfeta_s}
 N 2330 -1590 2500 -1590 {bus=true
-lab=bus_A_int[3:1]}
+lab=bus_A[3:1]}
 N 2330 -1270 2500 -1270 {bus=true
-lab=bus_A_int[3:1]}
+lab=bus_A[3:1]}
 N 1950 -1970 2030 -1970 {bus=true
 lab=cfga_mirn_a[6:1]}
 N 1950 -1810 2030 -1810 {bus=true
@@ -398,7 +396,7 @@ lab=VDPWR}
 N 3830 -110 3860 -110 {
 lab=VGND}
 N 4010 -2780 4010 -40 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -2230 4210 -2230 {
 lab=xpt_otan_inm}
 N 3450 -2270 3530 -2270 {bus=true
@@ -420,25 +418,25 @@ lab=xpt_dpp_outm}
 N 3830 -950 4210 -950 {
 lab=xpt_nfetb_d}
 N 3830 -1890 4010 -1890 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -1730 4010 -1730 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -1410 4010 -1410 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -1090 4010 -1090 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -930 4010 -930 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -770 4010 -770 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -610 4010 -610 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -450 4010 -450 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -290 4010 -290 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -130 4010 -130 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 3830 -790 4210 -790 {
 lab=xpt_nfetb_g}
 N 3830 -630 4210 -630 {
@@ -496,15 +494,15 @@ lab=VDPWR}
 N 3180 490 3210 490 {
 lab=VGND}
 N 3180 450 3360 450 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 3180 470 3360 470 {bus=true
-lab=bus_B_int[6:1]}
+lab=bus_B[6:1]}
 N 2800 410 2880 410 {bus=true
 lab=cfg_bus_short[6:1]}
 N 200 -1890 340 -1890 {bus=true
 lab=ctrl_otan_tail[1:0]}
 N 200 -1870 340 -1870 {
-lab=ctrl_otan_diode}
+lab=ctrl_otan_mode[1:0]}
 N 200 -1400 340 -1400 {bus=true
 lab=ctrl_mirn_a[1:0]}
 N 200 -1380 340 -1380 {bus=true
@@ -548,9 +546,9 @@ lab=VGND}
 N 3180 590 3360 590 {bus=true
 lab=bus_A[6:1]}
 N 3180 610 3360 610 {bus=true
-lab=bus_A_int[6:1]}
+lab=bus_A[6:1]}
 N 2800 550 2880 550 {bus=true
-lab=cfg_bus_ext[5:1]}
+lab=cfgb_otan_outm[6:1]}
 C {mirror_n.sym} 390 -1480 0 0 {name=x2}
 C {devices/lab_pin.sym} 310 -2050 0 0 {name=p1 sig_type=std_logic lab=VAPWR}
 C {devices/lab_pin.sym} 310 -2030 0 0 {name=p2 sig_type=std_logic lab=VDPWR}
@@ -579,14 +577,6 @@ C {devices/lab_pin.sym} 1030 -310 0 0 {name=p24 sig_type=std_logic lab=VGND}
 C {devices/lab_pin.sym} 1030 -30 0 0 {name=p25 sig_type=std_logic lab=VAPWR}
 C {devices/lab_pin.sym} 1030 -10 0 0 {name=p26 sig_type=std_logic lab=VDPWR}
 C {devices/lab_pin.sym} 1030 150 0 0 {name=p27 sig_type=std_logic lab=VGND}
-C {mosbius_asw_3v3.sym} 2180 -2570 0 0 {name=x10[6:1]}
-C {devices/lab_pin.sym} 2360 -2610 0 1 {name=p28 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2590 0 1 {name=p29 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 2360 -2530 0 1 {name=p30 sig_type=std_logic lab=VGND}
-C {mosbius_asw_3v3.sym} 2180 -2410 0 0 {name=x11[6:1]}
-C {devices/lab_pin.sym} 2360 -2450 0 1 {name=p31 sig_type=std_logic lab=VAPWR}
-C {devices/lab_pin.sym} 2360 -2430 0 1 {name=p32 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 2360 -2370 0 1 {name=p33 sig_type=std_logic lab=VGND}
 C {mosbius_asw_3v3.sym} 2180 -2250 0 0 {name=x12[3:1]}
 C {devices/lab_pin.sym} 2360 -2290 0 1 {name=p34 sig_type=std_logic lab=VAPWR}
 C {devices/lab_pin.sym} 2360 -2270 0 1 {name=p35 sig_type=std_logic lab=VDPWR}
@@ -643,10 +633,10 @@ C {mosbius_asw_3v3.sym} 2180 -170 0 0 {name=x25[6:1]}
 C {devices/lab_pin.sym} 2360 -210 0 1 {name=p73 sig_type=std_logic lab=VAPWR}
 C {devices/lab_pin.sym} 2360 -190 0 1 {name=p74 sig_type=std_logic lab=VDPWR}
 C {devices/lab_pin.sym} 2360 -130 0 1 {name=p75 sig_type=std_logic lab=VGND}
-C {devices/lab_pin.sym} 2710 -2090 0 1 {name=p111 sig_type=std_logic lab=xpt_otan_out}
+C {devices/lab_pin.sym} 2710 -2090 0 1 {name=p111 sig_type=std_logic lab=xpt_otan_outp}
 C {devices/lab_pin.sym} 310 -1980 0 0 {name=p112 sig_type=std_logic lab=xpt_otan_inp}
 C {devices/lab_pin.sym} 310 -1960 0 0 {name=p113 sig_type=std_logic lab=xpt_otan_inm}
-C {devices/lab_pin.sym} 580 -1980 0 1 {name=p114 sig_type=std_logic lab=xpt_otan_out}
+C {devices/lab_pin.sym} 580 -1980 0 1 {name=p114 sig_type=std_logic lab=xpt_otan_outp}
 C {devices/lab_pin.sym} 580 -1460 0 1 {name=p115 sig_type=std_logic lab=xpt_mirn_a}
 C {devices/lab_pin.sym} 2710 -2250 0 1 {name=p116 sig_type=std_logic lab=xpt_otan_inp}
 C {devices/lab_pin.sym} 580 -1440 0 1 {name=p109 sig_type=std_logic lab=xpt_mirn_b}
@@ -686,17 +676,15 @@ C {devices/lab_pin.sym} 2710 -2410 0 1 {name=p166 sig_type=std_logic lab=VGND}
 C {devices/lab_pin.sym} 2710 -490 0 1 {name=p168 sig_type=std_logic lab=xpt_pfeta_d}
 C {devices/lab_pin.sym} 2710 -330 0 1 {name=p169 sig_type=std_logic lab=xpt_pfeta_g}
 C {devices/lab_pin.sym} 2710 -170 0 1 {name=p170 sig_type=std_logic lab=xpt_pfeta_s}
-C {devices/lab_pin.sym} 2510 -2800 1 0 {name=p274 sig_type=std_logic lab=bus_A_int[6:1]}
+C {devices/lab_pin.sym} 2510 -2800 1 0 {name=p274 sig_type=std_logic lab=bus_A[6:1]}
 C {devices/bus_connect_nolab.sym} 2500 -2230 0 0 {name=r1}
-C {devices/lab_wire.sym} 2440 -2230 0 0 {name=p171 sig_type=std_logic lab=bus_A_int[3:1]}
-C {devices/lab_wire.sym} 2450 -1590 0 0 {name=p172 sig_type=std_logic lab=bus_A_int[3:1]}
-C {devices/lab_wire.sym} 2450 -1270 0 0 {name=p173 sig_type=std_logic lab=bus_A_int[3:1]}
+C {devices/lab_wire.sym} 2440 -2230 0 0 {name=p171 sig_type=std_logic lab=bus_A[3:1]}
+C {devices/lab_wire.sym} 2450 -1590 0 0 {name=p172 sig_type=std_logic lab=bus_A[3:1]}
+C {devices/lab_wire.sym} 2450 -1270 0 0 {name=p173 sig_type=std_logic lab=bus_A[3:1]}
 C {devices/bus_connect_nolab.sym} 2500 -1590 0 0 {name=r2}
 C {devices/bus_connect_nolab.sym} 2500 -1270 0 0 {name=r3}
-C {devices/ipin.sym} 1950 -2610 0 0 {name=p174 lab=cfga_vapwr[6:1]}
-C {devices/ipin.sym} 1950 -2450 0 0 {name=p175 lab=cfga_vgnd[6:1]}
 C {devices/ipin.sym} 1950 -2290 0 0 {name=p176 lab=cfga_otan_inp[3:1]}
-C {devices/ipin.sym} 1950 -2130 0 0 {name=p177 lab=cfga_otan_out[6:1]}
+C {devices/ipin.sym} 1950 -2130 0 0 {name=p177 lab=cfga_otan_outp[6:1]}
 C {devices/ipin.sym} 1950 -1970 0 0 {name=p178 lab=cfga_mirn_a[6:1]}
 C {devices/ipin.sym} 1950 -1810 0 0 {name=p179 lab=cfga_mirp_a[6:1]}
 C {devices/ipin.sym} 1950 -1650 0 0 {name=p180 lab=cfga_dpn_inp[3:1]}
@@ -774,11 +762,11 @@ C {devices/lab_pin.sym} 4210 -630 0 1 {name=p196 sig_type=std_logic lab=xpt_nfet
 C {devices/lab_pin.sym} 4210 -470 0 1 {name=p199 sig_type=std_logic lab=xpt_pfetb_d}
 C {devices/lab_pin.sym} 4210 -310 0 1 {name=p200 sig_type=std_logic lab=xpt_pfetb_g}
 C {devices/lab_pin.sym} 4210 -150 0 1 {name=p201 sig_type=std_logic lab=xpt_pfetb_s}
-C {devices/lab_pin.sym} 4010 -2780 1 0 {name=p202 sig_type=std_logic lab=bus_B_int[6:1]}
+C {devices/lab_pin.sym} 4010 -2780 1 0 {name=p202 sig_type=std_logic lab=bus_B[6:1]}
 C {devices/bus_connect_nolab.sym} 4000 -2210 0 0 {name=r4}
-C {devices/lab_wire.sym} 3940 -2210 0 0 {name=p203 sig_type=std_logic lab=bus_B_int[3:1]}
-C {devices/lab_wire.sym} 3950 -1570 0 0 {name=p204 sig_type=std_logic lab=bus_B_int[3:1]}
-C {devices/lab_wire.sym} 3950 -1250 0 0 {name=p205 sig_type=std_logic lab=bus_B_int[3:1]}
+C {devices/lab_wire.sym} 3940 -2210 0 0 {name=p203 sig_type=std_logic lab=bus_B[3:1]}
+C {devices/lab_wire.sym} 3950 -1570 0 0 {name=p204 sig_type=std_logic lab=bus_B[3:1]}
+C {devices/lab_wire.sym} 3950 -1250 0 0 {name=p205 sig_type=std_logic lab=bus_B[3:1]}
 C {devices/bus_connect_nolab.sym} 4000 -1570 0 0 {name=r5}
 C {devices/bus_connect_nolab.sym} 4000 -1250 0 0 {name=r6}
 C {devices/ipin.sym} 3450 -2270 0 0 {name=p208 lab=cfgb_otan_inm[3:1]}
@@ -806,10 +794,10 @@ C {devices/lab_pin.sym} 3210 410 0 1 {name=p86 sig_type=std_logic lab=VAPWR}
 C {devices/lab_pin.sym} 3210 430 0 1 {name=p87 sig_type=std_logic lab=VDPWR}
 C {devices/lab_pin.sym} 3210 490 0 1 {name=p162 sig_type=std_logic lab=VGND}
 C {devices/ipin.sym} 2800 410 0 0 {name=p197 lab=cfg_bus_short[6:1]}
-C {devices/lab_pin.sym} 3360 450 2 0 {name=p198 sig_type=std_logic lab=bus_A_int[6:1]}
-C {devices/lab_pin.sym} 3360 470 2 0 {name=p206 sig_type=std_logic lab=bus_B_int[6:1]}
+C {devices/lab_pin.sym} 3360 450 2 0 {name=p198 sig_type=std_logic lab=bus_A[6:1]}
+C {devices/lab_pin.sym} 3360 470 2 0 {name=p206 sig_type=std_logic lab=bus_B[6:1]}
 C {devices/ipin.sym} 200 -1890 0 0 {name=p207 lab=ctrl_otan_tail[1:0]}
-C {devices/ipin.sym} 200 -1870 0 0 {name=p209 lab=ctrl_otan_diode}
+C {devices/ipin.sym} 200 -1870 0 0 {name=p209 lab=ctrl_otan_mode[1:0]}
 C {devices/ipin.sym} 200 -1400 0 0 {name=p222 lab=ctrl_mirn_a[1:0]}
 C {devices/ipin.sym} 200 -1380 0 0 {name=p223 lab=ctrl_mirn_b[1:0]}
 C {devices/ipin.sym} 920 -1400 0 0 {name=p224 lab=ctrl_mirp_a[1:0]}
@@ -829,8 +817,8 @@ C {devices/ipin.sym} 920 100 0 0 {name=p237 lab=ctrl_pfetb_source}
 C {devices/iopin.sym} 360 -2460 0 1 {name=p238 lab=VAPWR}
 C {devices/iopin.sym} 360 -2420 0 1 {name=p239 lab=VDPWR}
 C {devices/iopin.sym} 360 -2380 0 1 {name=p240 lab=VGND}
-C {devices/iopin.sym} 360 -2320 0 1 {name=p241 lab=bus_A[5:1]}
-C {devices/lab_wire.sym} 520 -2320 0 0 {name=p242 sig_type=std_logic lab=bus_A[5:1]}
+C {devices/iopin.sym} 360 -2320 0 1 {name=p241 lab=bus_A[6:1]}
+C {devices/lab_wire.sym} 520 -2320 0 0 {name=p242 sig_type=std_logic lab=bus_A[6:1]}
 C {ota_n.sym} 100 -1950 0 0 {name=x1}
 C {mirror_p.sym} 1100 -1480 0 0 {name=x3}
 C {diff_n.sym} 440 -890 0 0 {name=x4}
@@ -839,10 +827,55 @@ C {nmos_prog.sym} 110 -410 0 0 {name=x6}
 C {nmos_prog.sym} 110 50 0 0 {name=x7}
 C {pmos_prog.sym} 1160 -420 0 0 {name=x8}
 C {pmos_prog.sym} 1160 40 0 0 {name=x9}
-C {mosbius_asw_3v3.sym} 3030 590 0 0 {name=x1[5:1]}
+C {mosbius_asw_3v3.sym} 3030 590 0 0 {name=x_otan_outm[6:1]}
 C {devices/lab_pin.sym} 3210 550 0 1 {name=p243 sig_type=std_logic lab=VAPWR}
 C {devices/lab_pin.sym} 3210 570 0 1 {name=p244 sig_type=std_logic lab=VDPWR}
 C {devices/lab_pin.sym} 3210 630 0 1 {name=p245 sig_type=std_logic lab=VGND}
-C {devices/ipin.sym} 2800 550 0 0 {name=p246 lab=cfg_bus_ext[5:1]}
-C {devices/lab_pin.sym} 3360 590 2 0 {name=p247 sig_type=std_logic lab=bus_A[5:1]}
-C {devices/lab_pin.sym} 3360 610 2 0 {name=p248 sig_type=std_logic lab=bus_A_int[5:1]}
+C {devices/ipin.sym} 2800 550 0 0 {name=p246 lab=cfgb_otan_outm[6:1]}
+C {devices/lab_pin.sym} 3360 590 2 0 {name=p247 sig_type=std_logic lab=xpt_otan_outm}
+C {devices/lab_pin.sym} 3360 610 2 0 {name=p248 sig_type=std_logic lab=bus_B[6:1]}
+C {devices/iopin.sym} 360 -2300 0 1 {name=p_busB lab=bus_B[6:1]}
+C {devices/lab_pin.sym} 580 -1960 0 1 {name=p_otan_outm sig_type=std_logic lab=xpt_otan_outm}
+C {devices/ipin.sym} 1950 -2610 0 0 {name=p174 lab=cfg_bus_pwr[6:1]}
+C {mosbius_asw_3v3.sym} 2180 -2610 0 0 {name=xpwr_6}
+C {devices/lab_pin.sym} 2090 -2610 0 0 {name=ppwr_c6 sig_type=std_logic lab=cfg_bus_pwr[6]}
+C {devices/lab_pin.sym} 2360 -2650 0 1 {name=ppwr_vp6 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 2360 -2630 0 1 {name=ppwr_vd6 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 2360 -2570 0 1 {name=ppwr_vg6 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 2360 -2610 0 1 {name=ppwr_m6 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 2360 -2590 0 1 {name=ppwr_b6 sig_type=std_logic lab=bus_B[6]}
+C {mosbius_asw_3v3.sym} 2180 -2530 0 0 {name=xpwr_5}
+C {devices/lab_pin.sym} 2090 -2530 0 0 {name=ppwr_c5 sig_type=std_logic lab=cfg_bus_pwr[5]}
+C {devices/lab_pin.sym} 2360 -2570 0 1 {name=ppwr_vp5 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 2360 -2550 0 1 {name=ppwr_vd5 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 2360 -2490 0 1 {name=ppwr_vg5 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 2360 -2530 0 1 {name=ppwr_m5 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 2360 -2510 0 1 {name=ppwr_b5 sig_type=std_logic lab=bus_A[4]}
+C {mosbius_asw_3v3.sym} 2180 -2450 0 0 {name=xpwr_4}
+C {devices/lab_pin.sym} 2090 -2450 0 0 {name=ppwr_c4 sig_type=std_logic lab=cfg_bus_pwr[4]}
+C {devices/lab_pin.sym} 2360 -2490 0 1 {name=ppwr_vp4 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 2360 -2470 0 1 {name=ppwr_vd4 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 2360 -2410 0 1 {name=ppwr_vg4 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 2360 -2450 0 1 {name=ppwr_m4 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 2360 -2430 0 1 {name=ppwr_b4 sig_type=std_logic lab=bus_B[1]}
+C {mosbius_asw_3v3.sym} 2180 -2370 0 0 {name=xpwr_3}
+C {devices/lab_pin.sym} 2090 -2370 0 0 {name=ppwr_c3 sig_type=std_logic lab=cfg_bus_pwr[3]}
+C {devices/lab_pin.sym} 2360 -2410 0 1 {name=ppwr_vp3 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 2360 -2390 0 1 {name=ppwr_vd3 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 2360 -2330 0 1 {name=ppwr_vg3 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 2360 -2370 0 1 {name=ppwr_m3 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 2360 -2350 0 1 {name=ppwr_b3 sig_type=std_logic lab=bus_A[6]}
+C {mosbius_asw_3v3.sym} 2180 -2290 0 0 {name=xpwr_2}
+C {devices/lab_pin.sym} 2090 -2290 0 0 {name=ppwr_c2 sig_type=std_logic lab=cfg_bus_pwr[2]}
+C {devices/lab_pin.sym} 2360 -2330 0 1 {name=ppwr_vp2 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 2360 -2310 0 1 {name=ppwr_vd2 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 2360 -2250 0 1 {name=ppwr_vg2 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 2360 -2290 0 1 {name=ppwr_m2 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 2360 -2270 0 1 {name=ppwr_b2 sig_type=std_logic lab=bus_B[5]}
+C {mosbius_asw_3v3.sym} 2180 -2210 0 0 {name=xpwr_1}
+C {devices/lab_pin.sym} 2090 -2210 0 0 {name=ppwr_c1 sig_type=std_logic lab=cfg_bus_pwr[1]}
+C {devices/lab_pin.sym} 2360 -2250 0 1 {name=ppwr_vp1 sig_type=std_logic lab=VAPWR}
+C {devices/lab_pin.sym} 2360 -2230 0 1 {name=ppwr_vd1 sig_type=std_logic lab=VDPWR}
+C {devices/lab_pin.sym} 2360 -2170 0 1 {name=ppwr_vg1 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 2360 -2210 0 1 {name=ppwr_m1 sig_type=std_logic lab=VGND}
+C {devices/lab_pin.sym} 2360 -2190 0 1 {name=ppwr_b1 sig_type=std_logic lab=bus_A[2]}

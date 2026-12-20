@@ -20,17 +20,17 @@ Contains the following blocks:
 - (x2) N-type current sources referenced to input bias current, programmable current (`mirror_n`)
 - (x2) P-type current sources referenced to input bias current, programmable current (`mirror_p`)
 
-6 internal busses (with 5 routed to external analog package pins `ua[4:0]` and `ibias` on `ua[5]`) are available to interconnect the blocks. Each bus contains A and B sides that can be shorted or isolated, switched through 167 custom 3.3 V level-shifted analog transmission gates (`mosbius_asw_3v3`) controlled by a 196-bit shift register (`shift_reg_len6/7/8`).
+6 internal busses (direct-bonded TNT pinout: `ua[0]` = `ibias`, `ua[1]` = `bus_A[1]`, `ua[2]` = `bus_A[3]`, `ua[3]` = `bus_A[5]`, `ua[4]` = `bus_B[2]`, `ua[5]` = `bus_B[4]`) are available to interconnect the blocks. Each bus contains A and B sides that can be shorted or isolated, switched through 162 custom 3.3 V level-shifted analog transmission gates (`mosbius_asw_3v3`) controlled by a 192-bit shift register (`32 × shift_reg_len6`).
 
 ## How to test
 
 - Supply `VDPWR = 1.2 V`, `VAPWR = 3.3 V`, and `VGND = 0 V`.
-- Provide a 100 µA bias current into the `ibias` pin (`ua[5]`).
-- Toggle `rst_n` (`ui[2]`) low then release high to reset the shift register to zero.
+- Provide a 100 µA bias current into the `ibias` pin (`ua[0]`).
+- Toggle `rst_n` low then release high to reset the shift register to zero.
 - Hold `enable` (`ui[1]`) low while shifting in bits so switch control outputs remain gated during programming.
-- Clock in 196 configuration bits into the shift register using `clk` and `dat_in` (`ui[0]`), sampled on the rising edge of `clk`.
+- Clock in 192 configuration bits (MSB-first, TNT `tnt_bits.py` map) into the shift register using `clk` and `dat_in` (`ui[0]`), sampled on the rising edge of `clk`.
 - Assert `enable` (`ui[1]`) high once programming completes to apply the configuration to the transmission gates.
-- Analog I/O is available on `bus5` (`ua[4]`) through `bus1` (`ua[0]`). `dat_out` (`uo[0]`) exposes the shift register serial output for debugging.
+- Analog I/O is direct-bonded on `ua[1]` (`bus_A[1]`), `ua[2]` (`bus_A[3]`), `ua[3]` (`bus_A[5]`), `ua[4]` (`bus_B[2]`), and `ua[5]` (`bus_B[4]`). `dat_out` (`uo[0]`) exposes the shift register serial output for debugging.
 
 ## External hardware
 

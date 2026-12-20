@@ -58,13 +58,13 @@ lab=VIN}
 N 160 -140 190 -140 {
 lab=ctrl_tail[1:0]}
 N 160 -120 190 -120 {
-lab=ctrl_diode}
+lab=ctrl_mode[1:0]}
 N -750 570 -750 590 {
 lab=ctrl_tail[1]}
 N -650 570 -650 590 {
 lab=ctrl_tail[0]}
 N -550 570 -550 590 {
-lab=ctrl_diode}
+lab=ctrl_mode[1:0]}
 N -100 -160 -100 -70 {
 lab=VIN}
 N 390 -230 470 -230 {
@@ -102,7 +102,7 @@ C {devices/lab_pin.sym} 160 -160 0 0 {name=p9 sig_type=std_logic lab=vbias}
 C {devices/vsource.sym} -100 60 0 0 {name=VCM value=2}
 C {devices/gnd.sym} -100 90 0 0 {name=l5 lab=GND}
 C {devices/lab_pin.sym} 160 -140 0 0 {name=p11 sig_type=std_logic lab=ctrl_tail[1:0]}
-C {devices/lab_pin.sym} 160 -120 0 0 {name=p12 sig_type=std_logic lab=ctrl_diode}
+C {devices/lab_pin.sym} 160 -120 0 0 {name=p12 sig_type=std_logic lab=ctrl_mode[1:0]}
 C {devices/vsource.sym} -750 620 0 0 {name=VCT1 value=1.2}
 C {devices/gnd.sym} -750 650 0 0 {name=l9 lab=GND}
 C {devices/vsource.sym} -650 620 0 0 {name=VCT0 value=1.2}
@@ -111,7 +111,7 @@ C {devices/lab_pin.sym} -750 570 3 1 {name=p13 sig_type=std_logic lab=ctrl_tail[
 C {devices/lab_pin.sym} -650 570 3 1 {name=p14 sig_type=std_logic lab=ctrl_tail[0]}
 C {devices/vsource.sym} -550 620 0 0 {name=VCD value=0}
 C {devices/gnd.sym} -550 650 0 0 {name=l13 lab=GND}
-C {devices/lab_pin.sym} -550 570 3 1 {name=p15 sig_type=std_logic lab=ctrl_diode}
+C {devices/lab_pin.sym} -550 570 3 1 {name=p15 sig_type=std_logic lab=ctrl_mode[1:0]}
 C {devices/vsource.sym} -100 -40 0 0 {name=VIN value="AC 1"}
 C {devices/ind.sym} 530 -180 1 0 {name=L6
 m=1
