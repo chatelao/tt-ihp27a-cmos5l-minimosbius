@@ -143,4 +143,4 @@ C {devices/lab_wire.sym} -440 -130 0 1 {name=p15 sig_type=std_logic lab=VGND}
 C {devices/lab_pin.sym} 80 -100 0 0 {name=p16 sig_type=std_logic lab=VGND}
 C {devices/lab_pin.sym} 80 -250 0 0 {name=p17 sig_type=std_logic lab=VPWR}
 C {devices/lab_pin.sym} 80 -80 0 0 {name=p18 sig_type=std_logic lab=VGND}
-C {shift_reg_len7.sym} 200 -180 0 0 {name=x1}
+C {shift_reg_len6.sym} 200 -180 0 0 {name=x1}

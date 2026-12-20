@@ -27,7 +27,7 @@ pinout:
   # Inputs
   ui[0]: "dat_in"
   ui[1]: "enable"
-  ui[2]: "rst_n"
+  ui[2]: ""
   ui[3]: ""
   ui[4]: ""
   ui[5]: ""
@@ -55,12 +55,12 @@ pinout:
   uio[7]: ""
 
   # Analog pins - make sure to also set "analog_pins" above, else the pins won't be connected
-  ua[0]: "bus1"
-  ua[1]: "bus2"
-  ua[2]: "bus3"
-  ua[3]: "bus4"
-  ua[4]: "bus5"
-  ua[5]: "ibias"
+  ua[0]: "ibias"
+  ua[1]: "bus_A1"
+  ua[2]: "bus_A3"
+  ua[3]: "bus_A5"
+  ua[4]: "bus_B2"
+  ua[5]: "bus_B4"
 
 # Do not change!
 yaml_version: 6

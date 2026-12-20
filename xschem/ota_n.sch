@@ -8,7 +8,7 @@ E {}
 T {Dummies} 350 90 0 0 0.4 0.4 {}
 T {dummies} -240 870 0 0 0.4 0.4 {}
 N -130 40 -130 200 {
-lab=outb}
+lab=outp}
 N -190 10 -130 10 {
 lab=VAPWR}
 N -190 -60 -190 10 {
@@ -18,9 +18,9 @@ lab=VAPWR}
 N 180 -60 180 -20 {
 lab=VAPWR}
 N 180 40 180 220 {
-lab=out}
+lab=outm}
 N -70 10 -70 80 {
-lab=outb}
+lab=outp}
 N -210 -60 -190 -60 {
 lab=VAPWR}
 N 240 -60 240 10 {
@@ -28,11 +28,11 @@ lab=VAPWR}
 N 180 10 240 10 {
 lab=VAPWR}
 N 180 220 240 220 {
-lab=out}
+lab=outm}
 N -130 80 -70 80 {
-lab=outb}
+lab=outp}
 N -90 10 -70 10 {
-lab=outb}
+lab=outp}
 N 120 10 140 10 {
 lab=out_gate}
 N -190 -60 240 -60 {
@@ -42,41 +42,33 @@ lab=VAPWR}
 N 1850 900 1910 900 {
 lab=VDPWR}
 N 1850 920 1910 920 {
-lab=outb}
+lab=outp}
 N 1850 940 1910 940 {
 lab=out_gate}
 N 1850 960 1910 960 {
 lab=GND}
 N 1510 880 1550 880 {
-lab=ctrl_diode_b}
 N 1850 740 1910 740 {
 lab=VAPWR}
 N 1850 760 1910 760 {
 lab=VDPWR}
 N 1850 780 1910 780 {
-lab=out}
+lab=outm}
 N 1850 800 1910 800 {
 lab=out_gate}
 N 1850 820 1910 820 {
 lab=GND}
 N 1510 740 1550 740 {
-lab=ctrl_diode}
 N 1610 1080 1630 1080 {
-lab=ctrl_diode}
 N 1610 1080 1610 1180 {
-lab=ctrl_diode}
 N 1610 1180 1630 1180 {
-lab=ctrl_diode}
 N 1570 1130 1610 1130 {
-lab=ctrl_diode}
 N 1670 1210 1670 1230 {
 lab=GND}
 N 1670 1030 1670 1050 {
 lab=VDPWR}
 N 1670 1110 1670 1150 {
-lab=ctrl_diode_b}
 N 1670 1130 1750 1130 {
-lab=ctrl_diode_b}
 N 350 -60 350 10 {
 lab=VAPWR}
 N 240 -60 430 -60 {
@@ -106,9 +98,9 @@ lab=inp}
 N 220 440 280 440 {
 lab=inm}
 N -130 270 -130 410 {
-lab=outb}
+lab=outp}
 N 180 270 180 410 {
-lab=out}
+lab=outm}
 N 1060 900 1200 900 {
 lab=itail_2x}
 N 690 330 690 400 {
@@ -204,9 +196,9 @@ lab=VDPWR}
 N 1160 920 1160 1030 {
 lab=itail}
 N -130 200 -130 270 {
-lab=outb}
+lab=outp}
 N 180 220 180 270 {
-lab=out}
+lab=outm}
 N -210 780 -210 810 {
 lab=itail}
 N -250 750 -250 800 {
@@ -226,7 +218,7 @@ C {devices/ipin.sym} -670 30 0 0 {name=p4 lab=ctrl_tail[1:0]}
 C {devices/iopin.sym} -670 -250 0 1 {name=p9 lab=VAPWR}
 C {devices/iopin.sym} -670 -210 0 1 {name=p10 lab=VDPWR}
 C {devices/iopin.sym} -670 210 0 1 {name=p47 lab=GND}
-C {devices/ipin.sym} -670 70 0 0 {name=p1 lab=ctrl_diode}
+C {devices/ipin.sym} -670 70 0 0 {name=p1 lab=ctrl_mode[1:0]}
 C {devices/ipin.sym} -670 -70 0 0 {name=p3 lab=inp}
 C {devices/ipin.sym} -670 -30 0 0 {name=p5 lab=inm}
 C {sg13cmos5l_pr/sg13_hv_pmos.sym} -110 10 0 1 {name=M1
@@ -248,46 +240,24 @@ model=sg13_hv_pmos
 spiceprefix=X
 }
 C {devices/lab_pin.sym} -210 -60 0 0 {name=p18 sig_type=std_logic lab=VAPWR}
-C {devices/opin.sym} -610 -70 0 0 {name=p19 lab=out}
-C {devices/lab_pin.sym} 240 220 0 1 {name=p20 sig_type=std_logic lab=out}
+C {devices/opin.sym} -610 -70 0 0 {name=p19 lab=outm}
+C {devices/lab_pin.sym} 240 220 0 1 {name=p20 sig_type=std_logic lab=outm}
 C {mosbius_asw_3v3.sym} 1700 920 0 0 {name=x2}
-C {devices/lab_pin.sym} -70 10 0 1 {name=p6 sig_type=std_logic lab=outb}
+C {devices/lab_pin.sym} -70 10 0 1 {name=p6 sig_type=std_logic lab=outp}
 C {devices/lab_pin.sym} 120 10 0 0 {name=p7 sig_type=std_logic lab=out_gate}
 C {devices/lab_pin.sym} 1910 880 0 1 {name=p21 sig_type=std_logic lab=VAPWR}
 C {devices/lab_pin.sym} 1910 900 0 1 {name=p22 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 1910 920 0 1 {name=p23 sig_type=std_logic lab=outb}
+C {devices/lab_pin.sym} 1910 920 0 1 {name=p23 sig_type=std_logic lab=outp}
 C {devices/lab_pin.sym} 1910 940 0 1 {name=p24 sig_type=std_logic lab=out_gate}
 C {devices/lab_pin.sym} 1910 960 0 1 {name=p25 sig_type=std_logic lab=GND}
-C {devices/lab_pin.sym} 1510 880 0 0 {name=p26 sig_type=std_logic lab=ctrl_diode_b}
+C {devices/lab_pin.sym} 1510 880 0 0 {name=p26 sig_type=std_logic lab=ctrl_mode[0]}
 C {mosbius_asw_3v3.sym} 1700 780 0 0 {name=x3}
 C {devices/lab_pin.sym} 1910 740 0 1 {name=p27 sig_type=std_logic lab=VAPWR}
 C {devices/lab_pin.sym} 1910 760 0 1 {name=p28 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 1910 780 0 1 {name=p29 sig_type=std_logic lab=out}
+C {devices/lab_pin.sym} 1910 780 0 1 {name=p29 sig_type=std_logic lab=outm}
 C {devices/lab_pin.sym} 1910 800 0 1 {name=p30 sig_type=std_logic lab=out_gate}
 C {devices/lab_pin.sym} 1910 820 0 1 {name=p31 sig_type=std_logic lab=GND}
-C {devices/lab_pin.sym} 1510 740 0 0 {name=p32 sig_type=std_logic lab=ctrl_diode}
-C {sg13cmos5l_pr/sg13_lv_nmos.sym} 1650 1180 0 0 {name=M7
-l=0.13u
-w=0.74u
-ng=1
-m=1
-mm_ok=1
-model=sg13_lv_nmos
-spiceprefix=X
-}
-C {sg13cmos5l_pr/sg13_lv_pmos.sym} 1650 1080 0 0 {name=M8
-l=0.13u
-w=1.12u
-ng=1
-m=1
-mm_ok=1
-model=sg13_lv_pmos
-spiceprefix=X
-}
-C {devices/lab_pin.sym} 1670 1030 0 1 {name=p35 sig_type=std_logic lab=VDPWR}
-C {devices/lab_pin.sym} 1670 1230 0 1 {name=p36 sig_type=std_logic lab=GND}
-C {devices/lab_pin.sym} 1570 1130 0 0 {name=p33 sig_type=std_logic lab=ctrl_diode}
-C {devices/lab_pin.sym} 1750 1130 0 1 {name=p37 sig_type=std_logic lab=ctrl_diode_b}
+C {devices/lab_pin.sym} 1510 740 0 0 {name=p32 sig_type=std_logic lab=ctrl_mode[1]}
 C {sg13cmos5l_pr/sg13_hv_pmos.sym} 370 10 0 0 {name=M3
 l=1u
 w=20u
@@ -372,11 +342,10 @@ model=sg13_hv_nmos
 spiceprefix=X
 }
 C {devices/lab_pin.sym} -210 810 1 1 {name=p2 sig_type=std_logic lab=itail}
-C {devices/lab_pin.sym} 1670 1180 0 0 {name=pbulk1 sig_type=std_logic lab=GND}
-C {devices/lab_pin.sym} 1670 1080 0 0 {name=pbulk2 sig_type=std_logic lab=VDPWR}
 C {devices/lab_pin.sym} -130 440 0 0 {name=pbulk3 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} 180 440 0 1 {name=pbulk4 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} 930 400 0 0 {name=pbulk5 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} 750 400 0 0 {name=pbulk6 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} 1110 400 0 0 {name=pbulk7 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} -210 750 0 0 {name=pbulk8 sig_type=std_logic lab=GND}
+C {devices/opin.sym} -610 -50 0 0 {name=p_outp lab=outp}
