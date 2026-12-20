@@ -1,5 +1,26 @@
 # Port Audit: `tt_um_mosbius` Migration to Tiny Tapeout IHP 27a (`ihp-sg13cmos5l`)
 
+## 0. TNT 192-bit Signoff Update (2026-12-20, branch `migrate/tnt-layout`)
+
+The design has been migrated from Kang's 196-bit bitstream (preserved at tag `cmos5l-kang-196bit-signoff`) to **TNT's 192-bit bitstream**, using newly built procedural layout generators (`scripts/gen_ota_n_tnt.py`, `scripts/gen_top_tnt.py`).
+
+| Check | Result | Notes |
+| --- | --- | --- |
+| Static bitmap check (`scripts/verify_tnt_bitmap.py`) | **PASS** | 48 config pins, `192/192` bits match `tnt_bits.py` |
+| Magic GDS/LEF build | **PASS** | `0` Calma/CIF errors, `54` LEF pins, `0` `TopMetal1`/`TopVia1` |
+| KLayout DRC (`ihp-sg13cmos5l.drc`, `main`) | **PASS** | **`0` items** |
+| KLayout Antenna DRC (`rule_decks/antenna.drc`) | **PASS** | **`0` items** (fixed `sg13cmos5l_antennanp.mag` GDS ref + `NW.b`/`M1.b` clean) |
+| KLayout Density DRC (`rule_decks/density.drc`) | **PASS (max)** | `Metal4 = 13.41%` (max 60%), `TopMetal1 = 0.00%`; only 7 pre-fill min-density flags |
+| Magic + Netgen LVS (`ota_n_tnt`) | **PASS** | `Circuits match uniquely.` (`73/73` devices, `48/48` nets) |
+| Magic + Netgen LVS (`tt_um_mosbius`) | **PASS*** | **`2729/2729` devices, `1629/1629` nets** (*with `sg13cmos5l_antennanp` excluded; all 37 connected ports match by name) |
+| Bus-row C-PEX (`extract_bus_caps.py`) | **PASS** | `12/12` bus rows, `5` analog pin bonds, `6` `cfg_bus_short`, `6` `cfg_bus_pwr` match `tnt_bits.py` (`213–506 fF`) |
+| Extracted `ngspice` (TT 27 °C, PSP103) | **PASS** | `mosbius_asw_3v3`: `Ron = 105.9 Ω`, `Ioff = 37.9 pA`; `ota_n_tnt` mode `01`: `32.97 dB` diff gain, `86.3 MHz` UGB, `86.2°` PM; mode `10`: `2.4645 V` DC OP, `-0.26 dB` SE / `+5.76 dB` diff; `shift_reg_len6`: shifts cleanly at 10 MHz |
+| `mini-mosbius-configurator` | **PASS** | Merged to `main` (`09c2620`), `cmos5l_device_library.spice` verified, `413 passed` |
+
+---
+
+## Baseline Kang 196-bit Audit (Historical — tag `cmos5l-kang-196bit-signoff`)
+
 **Branch:** `ihp27a-cmos5l` (commit `ae122dd`)  
 **Target Shuttle / PDK:** Tiny Tapeout IHP 27a (`ttihp27a`), `ihp-sg13cmos5l`, `2x2` analog slot (`pgvaa`, `404.16 × 313.74 µm`)  
 **Audit Date:** 2026-12-06

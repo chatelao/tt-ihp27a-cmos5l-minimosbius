@@ -38,14 +38,19 @@ def convert(src: Path, dst: Path) -> None:
                 removed += 1
                 continue
             # 3. Trim long power rails that only fed the removed inverter (keep x <= 11950)
-            if x0 >= 11900 and y0 < 1600 and cur != "metal3":
+            # Keep top VAPWR rail and its corner via2 at y < 100 intact.
+            if x0 >= 11900 and 100 <= y0 < 1600 and cur != "metal3":
                 removed += 1
                 continue
-            if cur == "metal3" and y1 < 1600 and x0 >= 11900:
+            if cur == "metal3" and 100 <= y0 and y1 < 1600 and x0 >= 11900:
                 removed += 1
                 continue
-            if cur == "metal3" and y0 < 1600 and x1 > 11950:
-                pass  # keep full VAPWR rail connectivity
+            if cur == "metal3" and x1 == 12500 and y0 in (478, 528) and y1 - y0 == 10:
+                out.append(f"rect {x0} {y0} 12180 {y1}")
+                continue
+            if cur == "metal3" and x1 == 12500 and y0 in (870, 920) and y1 - y0 == 10:
+                out.append(f"rect {x0} {y0} 12440 {y1}")
+                continue
             out.append(line)
             continue
 
